@@ -49,6 +49,19 @@ class DistributionContractTests(unittest.TestCase):
         import skill_inventory
         skill_inventory.load_scope(ROOT / 'references/figure-scope.json')
 
+    def test_new_user_core_set_precedes_optional_expansion(self):
+        manifest = skill_bundle.load_manifest(ROOT / 'references/skill-sources.json')
+        required = {'make-sci-data-figures', 'easyplot', 'academic-figure-skill',
+                    'StatsVisual-Skill', 'ggplot2-pub', 'journal-ggplot-stylebook',
+                    'r-topjournal-plotting', 'polish-sci-figures'}
+        onboarding = manifest['onboarding']
+        self.assertEqual(set(onboarding['priority_skills']), required)
+        self.assertEqual(onboarding['default_profile'], 'core_figures')
+        self.assertEqual(manifest['profiles']['core_figures']['skills'], onboarding['priority_skills'])
+        automatic = onboarding['automatic_skills']
+        self.assertEqual(manifest['profiles']['all_public']['skills'][:len(automatic)], automatic)
+        self.assertEqual(set(onboarding['manual_skills']), {'journal-ggplot-stylebook', 'r-topjournal-plotting'})
+
 
 if __name__=='__main__':
     unittest.main()

@@ -17,7 +17,12 @@ python "$ROUTER_SKILL/scripts/bootstrap.py" status
 python "$ROUTER_SKILL/scripts/skill_inventory.py"
 ```
 
-初始化默认选择 `all_public`（当前 22 个来源）。每项固定 commit、SKILL SHA-256、
+初始化默认选择 `core_figures`：先安装有核实公开来源的核心项，再报告其余核心缺项。
+八项清单见[核心绘图能力](core-figure-stack.md)。缺少需授权的个人副本时，安装会返回非零，
+并保留已经成功安装的公开项；这表示核心集合尚未完整，不等于全部安装失败。
+`--summary` 显示简短状态，默认 JSON 和 `setup-report.json` 保留完整证据。
+仅想装公开核心项可显式选 `--profile core_public`；需要扩展时用
+`--profile all_public`（当前 22 个公开来源，核心公开项优先）。每项固定 commit、SKILL SHA-256、
 许可证路径，安装器核对下载内容并保存 receipt。优先读取固定版本的 Git 树与所选目录；
 API 不可用时尝试有界 ZIP，不为一个子目录强行下载无限大的综合仓库。
 下载失败、体积超限、身份不符、依赖缺失或安装目标冲突都保留具体原因。
@@ -62,7 +67,7 @@ python "$ROUTER_SKILL/scripts/bootstrap.py" install --profile default \
 
 默认状态目录为 Skill 目标根的同级 `figure-router`。`setup-report.json` 记录：
 
-- 已有、已安装及失败的 Skill，来源版本、许可证和缺项原因；
+- 已有、已安装及失败的 Skill，来源版本、许可证和缺项原因，以及八项优先集合的真实安装覆盖；
 - 实际解释器、包版本、R 库路径与所选环境配置；
 - 字体工具、R、导出软件和 SUMO 是否在 PATH；生成服务需在当前宿主另行验证；
 - 迁移后的能力命中、来源待审阅与缺失的必需资源。

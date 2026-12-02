@@ -1,6 +1,6 @@
 {
   "name": "daxuan-figure-router",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "owner": "Daxuan",
   "author": "Daxuan",
   "github_owner": "DaXuanGarden",
@@ -10,13 +10,6 @@
   "lifecycle_stage": "library",
   "context_budget_tier": "production",
   "review_cadence": "quarterly",
-  "upstream_inspiration": "https://github.com/joeseesun/qiaomu-skill-publisher",
-  "qiaomu_defaults": {
-    "profile_name": "向阳乔木",
-    "website": "https://qiaomu.ai",
-    "x": "https://x.com/vista8",
-    "github": "https://github.com/joeseesun/"
-  },
   "target_platforms": [
     "openai",
     "claude",
@@ -46,5 +39,12 @@
     "reference_images": "style structure only",
     "automatic_skill_self_edit": false,
     "automatic_github_push": false
+  },
+  "documentation": {
+    "default": "README.md",
+    "default_language": "en",
+    "translations": {
+      "zh-CN": "README.zh-CN.md"
+    }
   }
 }

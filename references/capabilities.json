@@ -2592,6 +2592,9 @@
       "portable_paths": {
         "r-topjournal/SKILL.md": [
           "3bdc48c01880c3729f8ea9bec0d4262f9bebcc95d2012de56aa89fc081ec20fb"
+        ],
+        "r-topjournal-plotting/SKILL.md": [
+          "3bdc48c01880c3729f8ea9bec0d4262f9bebcc95d2012de56aa89fc081ec20fb"
         ]
       }
     },

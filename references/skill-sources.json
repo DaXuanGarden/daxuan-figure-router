@@ -941,7 +941,12 @@
       "local_contract_review_required": true,
       "provenance_notes": [
         "No verified_public installer source is claimed for this identity."
-      ]
+      ],
+      "manual_install": {
+        "method": "licensed_local_copy",
+        "instructions": "Book purchasers may supply their own licensed local installation. Place the complete package at <skills-root>/journal-ggplot-stylebook; do not redistribute its templates.",
+        "source_url": null
+      }
     },
     {
       "id": "agent-figure-gallery",
@@ -1209,7 +1214,7 @@
       "name": "r-topjournal-plotting",
       "target_dir": "r-topjournal-plotting",
       "status": "unavailable",
-      "reason": "No authoritative public repository, immutable revision and license were verified for this exact curated identity. Keep the existing local installation or obtain an independently verified source.",
+      "reason": "Author-linked public repository and immutable SKILL source verified, but no package licence was found in the repository or the full resource ZIP. Automatic installation awaits a verified licence; keep existing legitimate local installations.",
       "requires": [],
       "runtime_requirements": [
         "Source availability and any needed runtime must be established before using this skill."
@@ -1219,7 +1224,20 @@
       "local_contract_review_required": true,
       "provenance_notes": [
         "No verified_public installer source is claimed for this identity."
-      ]
+      ],
+      "manual_install": {
+        "method": "author_distribution",
+        "instructions": "Obtain the complete package through its author with appropriate usage rights. The public repository and fixed SKILL are verified; no package licence was found, and full resources are supplied in a separate ZIP.",
+        "source_url": "https://baozl.com/2026/10/30/r-%e8%af%ad%e8%a8%80%e7%bb%98%e5%9b%be%e4%bb%a3%e7%a0%81skill/"
+      },
+      "provenance_review": {
+        "repository": "https://github.com/sunwang115/R-skill",
+        "ref": "b44cd13dbb5e85219f68da7e4195e41cffe89c93",
+        "skill_url": "https://github.com/sunwang115/R-skill/blob/b44cd13dbb5e85219f68da7e4195e41cffe89c93/SKILL.md",
+        "local_skill_matches": true,
+        "licence_state": "not_found_in_repository_or_resource_zip",
+        "source_status": "unavailable_for_automatic_installation"
+      }
     },
     {
       "id": "scientific-visualization",
@@ -2287,19 +2305,19 @@
     "all_public": {
       "description": "All verified public source identities, including explicitly distinct optional skills. Excludes system, unavailable, unlicensed and mismatched identities; installing files does not certify runtime readiness.",
       "skills": [
-        "easyplot",
-        "nature-figure",
-        "ggplot2-pub",
         "make-sci-data-figures",
-        "StatsVisual-Skill",
-        "StatsVisual-Skill-Extension",
+        "easyplot",
         "academic-figure-skill",
+        "StatsVisual-Skill",
+        "ggplot2-pub",
+        "polish-sci-figures",
+        "nature-figure",
+        "StatsVisual-Skill-Extension",
         "paper-figure",
         "ssci-plots",
         "standardize-sci-images",
         "daxuan-journal-palette",
         "sci-color-palettes",
-        "polish-sci-figures",
         "figure-legend-writer",
         "result-figure-consistencycheck",
         "agent-figure-gallery",
@@ -2397,7 +2415,57 @@
         "build-macroscopic-fundamental-diagram",
         "equiflow"
       ]
+    },
+    "core_figures": {
+      "description": "Eight priority drawing Skills: six verified public installations and two licensed/local identities. Missing local identities remain blocked.",
+      "skills": [
+        "make-sci-data-figures",
+        "easyplot",
+        "academic-figure-skill",
+        "StatsVisual-Skill",
+        "ggplot2-pub",
+        "polish-sci-figures",
+        "journal-ggplot-stylebook",
+        "r-topjournal-plotting"
+      ]
+    },
+    "core_public": {
+      "description": "Only the six public priority drawing Skills; skips manual-only identities by explicit choice.",
+      "skills": [
+        "make-sci-data-figures",
+        "easyplot",
+        "academic-figure-skill",
+        "StatsVisual-Skill",
+        "ggplot2-pub",
+        "polish-sci-figures"
+      ]
     }
   },
-  "updated_on": "2026-12-02"
+  "updated_on": "2026-12-02",
+  "onboarding": {
+    "default_profile": "core_figures",
+    "priority_skills": [
+      "make-sci-data-figures",
+      "easyplot",
+      "academic-figure-skill",
+      "StatsVisual-Skill",
+      "ggplot2-pub",
+      "polish-sci-figures",
+      "journal-ggplot-stylebook",
+      "r-topjournal-plotting"
+    ],
+    "automatic_skills": [
+      "make-sci-data-figures",
+      "easyplot",
+      "academic-figure-skill",
+      "StatsVisual-Skill",
+      "ggplot2-pub",
+      "polish-sci-figures"
+    ],
+    "manual_skills": [
+      "journal-ggplot-stylebook",
+      "r-topjournal-plotting"
+    ],
+    "scope": "New-user priority set. Install verified public packages first; preserve existing identities and report licensed/local-only gaps explicitly."
+  }
 }

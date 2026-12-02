@@ -197,6 +197,31 @@ def capabilities(roots, catalog):
             'warnings': warnings, 'runtime_certified_by_catalog': False}
 
 
+def onboarding_status(manifest, target, roots, installation):
+    settings = manifest.get('onboarding')
+    if not settings:
+        return None
+    ids = settings['priority_skills']
+    # Recheck the priority identities after installation. Existing authorized
+    # local copies count as present without pretending they are public sources.
+    plan = bundle.make_plan(manifest, ids, ids, target, roots)
+    installed = {r['id']: r for r in installation['skills']}
+    entries = {s['id']: s for s in manifest['skills']}
+    rows = []
+    for row in plan['skills']:
+        attempted = installed.get(row['id'])
+        effective = row if row['state'] == 'present' or not attempted else attempted
+        entry = entries[row['id']]
+        rows.append({'id': row['id'], 'name': row['name'], 'state': effective['state'],
+                     'public_installable': entry['status'] == 'verified_public',
+                     'action': effective['action'], 'reason': effective['reason'],
+                     'manual_install': entry.get('manual_install')})
+    count = sum(r['state'] in {'present', 'installed'} for r in rows)
+    return {'default_profile': settings['default_profile'], 'priority_count': len(rows),
+            'installed_count': count, 'installation_complete': count == len(rows),
+            'runtime_verified': False, 'skills': rows}
+
+
 def execute(command, *, manifest=bundle.DEFAULT_MANIFEST, catalog=ROOT / 'references/capabilities.json', profile=None,
             skill_ids=None, target=None, roots=None, state_dir=None, python_profile=None, r_profile=None,
             transport=None, runtime_definitions=None, runtime_timeout=None, wheelhouse=None):
@@ -218,8 +243,9 @@ def execute(command, *, manifest=bundle.DEFAULT_MANIFEST, catalog=ROOT / 'refere
     definition = runtime_definitions or profiles()
     if python_profile and python_profile not in definition['python'] or r_profile and r_profile not in definition['r']:
         raise bundle.BundleError('unknown_runtime_profile', 'Unknown Python or R runtime profile')
-    profile = profile if profile is not None else (None if skill_ids else 'all_public')
     source_manifest = bundle.load_manifest(Path(manifest))
+    default_profile = source_manifest.get('onboarding', {}).get('default_profile', 'all_public')
+    profile = profile if profile is not None else (None if skill_ids else default_profile)
     public = sum(s['status'] == 'verified_public' for s in source_manifest['skills'])
     result = {'schema_version': 1, 'command': command, 'read_only': command != 'install',
               'platform': {'system': platform.system(), 'machine': platform.machine(), 'python': platform.python_version()},
@@ -235,6 +261,7 @@ def execute(command, *, manifest=bundle.DEFAULT_MANIFEST, catalog=ROOT / 'refere
     result['skill_files'] = bundle.execute(command, Path(manifest), profile=profile, skill_ids=skill_ids,
                                            target=target, scan_roots=roots, transport=active_transport)
     result['ok'] = result['skill_files']['ok']
+    result['onboarding'] = onboarding_status(source_manifest, target, roots, result['skill_files'])
     result['runtime'] = inspect_runtime(state_dir, definition)
     if command == 'install':
         state_dir.mkdir(parents=True, exist_ok=True)
@@ -275,15 +302,39 @@ def main(argv=None):
     p.add_argument('--prepare-r', choices=sorted(profiles()['r']))
     p.add_argument('--runtime-timeout', type=int, help='Package-manager time budget, 30–3600 seconds per runtime')
     p.add_argument('--wheelhouse', type=Path, help='Offline Python wheels; requires --prepare-python and disables package indexes')
+    p.add_argument('--summary', action='store_true', help='Print a concise setup summary instead of the full JSON report')
     args = p.parse_args(argv)
     try:
         value = execute(args.command, manifest=args.manifest, catalog=args.catalog, profile=args.profile,
                         skill_ids=args.skill, target=args.target, roots=args.scan_root, state_dir=args.state_dir,
                         python_profile=args.prepare_python, r_profile=args.prepare_r,
                         runtime_timeout=args.runtime_timeout, wheelhouse=args.wheelhouse)
-        print(json.dumps(value, ensure_ascii=False, indent=2));return 0 if value['ok'] else 1
+        if args.summary:
+            print(summary(value))
+        else:
+            print(json.dumps(value, ensure_ascii=False, indent=2))
+        return 0 if value['ok'] else 1
     except (bundle.BundleError, ValueError, OSError) as exc:
         print(json.dumps({'ok': False, 'error': getattr(exc, 'code', type(exc).__name__), 'detail': str(exc)}, ensure_ascii=False));return 2
+
+
+def summary(value):
+    heading = 'Setup plan (read-only)' if value['read_only'] else ('Setup result: complete' if value['ok'] else 'Setup result: incomplete')
+    lines = [heading, 'Requested files: ' + ', '.join(f'{k}={v}' for k, v in value['skill_files']['summary'].items())]
+    priority = value.get('onboarding')
+    if priority:
+        lines.append(f"Priority Skill identities installed: {priority['installed_count']}/{priority['priority_count']}")
+        for row in priority['skills']:
+            if row['state'] not in {'present', 'installed'}:
+                instructions = (row.get('manual_install') or {}).get('instructions')
+                lines.append(f"- {row['name']}: {row['state']}" + (f' — {instructions}' if instructions else ''))
+                url = (row.get('manual_install') or {}).get('source_url')
+                if url:
+                    lines.append('  ' + url)
+    if not value['read_only']:
+        lines.append('Report: ' + str(Path(value['runtime_plan']['state_dir']) / 'setup-report.json'))
+    lines.append('Skill files, runtime availability and figure QA are checked separately.')
+    return '\n'.join(lines)
 
 
 if __name__ == '__main__':raise SystemExit(main())

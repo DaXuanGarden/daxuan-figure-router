@@ -31,6 +31,14 @@ description: 发现并路由 Codex 用户、项目与插件中的科研绘图技
 
 ## 找到候选，再读原文
 
+新用户配置优先补齐[八项核心绘图能力](references/core-figure-stack.md)，
+不要先要求安装全部 82 项目录能力。先沿用已有代码；新任务从核心集合选择一个主执行者，
+再按缺口加入风格参考或终检。`make-sci-data-figures`、`easyplot`、
+`academic-figure-skill`、`StatsVisual-Skill`、`ggplot2-pub` 用于匹配的绘图任务；
+`polish-sci-figures` 负责已有成图的终检；`journal-ggplot-stylebook` 与
+`r-topjournal-plotting` 按本机合法副本、资源和实际入口使用。
+当前核心不能覆盖时继续检索完整目录，不以核心名单排除专用 GWAS 或单细胞入口。
+
 使用本技能 `scripts/skill_index.py` 做只读检索，以下命令中的 `<本技能目录>` 为本文件所在目录；在用户项目目录运行，以发现项目技能：
 
 ```text
@@ -241,8 +249,12 @@ python <本技能目录>/scripts/evolution.py check --memory ./figure-memory
 
 用户要求“安装并配置/迁移这个路由器及绘图技能”即授权完成相应初始化；先读取
 `scripts/bootstrap.py plan`，再执行 `install`，不重复询问同一次安装的确认。
-默认补齐 `all_public` 中有固定版本、身份 hash 和许可证的来源，已有匹配身份自动跳过，
-保留本机定制内容。只装特定集合可用 `--profile python_starter`、`r_starter` 或 `--skill 名称`。
+默认执行 `core_figures`，优先检查并补齐八项核心 Skill。公开来源先安装，已有匹配身份
+自动跳过并保留定制内容；需要个人授权副本的缺项明确报告，不擅自分发或用同名包代替。
+核心缺项未解决时，不能把“可路由”或“已安装部分”写成八项已齐备。
+`--summary` 给出简短状态与获取提示，完整结果保存在 `setup-report.json`。
+仅在用户要扩展时选 `--profile all_public`；它把可公开安装的核心项放在其余公开来源前面。
+只装特定集合也可用 `--profile python_starter`、`r_starter` 或 `--skill 名称`。
 单纯绘图、检索、`doctor`、`plan` 和 `status` 不触发下载或环境修改。
 
 需要准备运行环境时，Python 使用 `--prepare-python python_core` 或 `python_scientific`，
@@ -262,3 +274,7 @@ Vivid 需保留父包，FigMirror 另需 Agent 配置，官方插件需对应宿
 不迁移凭据、活动作业，不执行下载 Skill 的安装钩子，不因初始化调用收费生成服务。
 一键命令和完整边界见 [新服务器安装与适配](references/portable-setup.md)；
 底层仅安装文件的接口仍见 [skill-bootstrap.md](references/skill-bootstrap.md)。
+
+维护公开文档时，以英文 `README.md` 为默认入口，中文保持在 `README.zh-CN.md`，
+两份命令与安装范围必须一致。作者署名沿用本仓库实际作者；不自动插入第三方个人介绍、
+打赏二维码或资料页。代码和资源的必要许可证、版权通知及可核实来源单独保留。

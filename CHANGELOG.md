@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0 — 2026-12-02
+
+- Make English the default README and provide a matching Simplified Chinese guide. Remove unrelated biography, donation links, QR assets and inherited profile metadata.
+- Initialize the eight requested core figure Skills first. Install six verified public packages and report the two licensed/local-only gaps explicitly; preserve existing identities.
+- Keep all 82 reviewed capabilities discoverable. Move the 22-source public expansion to an explicit profile and install its core packages first.
+- Add concise setup summaries, complete priority-set coverage and manual acquisition instructions. Preserve read-only planning, runtime isolation and result-protection rules.
+- Verify the author-linked r-topjournal repository and immutable SKILL source; keep automatic installation blocked until package licensing is established.
+
 ## 0.5.0 — 2026-12-02
 
 - Add bounded runtime budgets, explicit offline wheels, isolated pip configuration/cache, durable runtime status and structured venv creation failures.

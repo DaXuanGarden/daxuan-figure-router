@@ -165,6 +165,21 @@ def load_manifest(path: Path) -> dict[str, Any]:
 
     for source_id in entries:
         visit(source_id)
+    onboarding = data.get('onboarding')
+    if onboarding is not None:
+        if not isinstance(onboarding, dict) or onboarding.get('default_profile') not in data['profiles']:
+            raise BundleError('invalid_manifest', 'onboarding needs an existing default_profile')
+        for field in ('priority_skills', 'automatic_skills', 'manual_skills'):
+            ids = onboarding.get(field)
+            if not isinstance(ids, list) or not all(isinstance(sid, str) and sid in entries for sid in ids) or len(set(ids)) != len(ids):
+                raise BundleError('invalid_manifest', 'onboarding needs unique known source IDs: ' + field)
+        automatic, manual, priority = (onboarding[k] for k in ('automatic_skills', 'manual_skills', 'priority_skills'))
+        if set(automatic) & set(manual) or set(automatic + manual) != set(priority):
+            raise BundleError('invalid_manifest', 'onboarding source groups must partition the priority set')
+        if any(entries[sid]['status'] != 'verified_public' for sid in automatic):
+            raise BundleError('invalid_manifest', 'automatic onboarding sources must be verified_public')
+        if data['profiles'][onboarding['default_profile']]['skills'] != priority:
+            raise BundleError('invalid_manifest', 'onboarding default profile must preserve the complete priority order')
     return data
 
 
