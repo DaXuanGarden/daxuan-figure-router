@@ -11,6 +11,18 @@ Route installed scientific figure skills, preserve existing code and language ch
 
 处理本机技能的发现、选择和交接。已有代码的小修改直接沿用；新图按输入状态、语言、领域、图型和输出要求选主技能；配色、模板和终检只在需要时加入。
 
+本版已核验 82 项绘图与辅助能力，并扫描用户、项目和插件中的全部 Skill。
+新服务器可按固定来源补齐公开依赖，保留已有定制版，再准备独立 Python/R 环境。
+[覆盖与安装说明](references/portable-setup.md)区分文件安装、运行环境和实际出图验证；
+[0.5.0 打磨报告](reports/portable-setup-release-20261202.md)记录改动与验证边界。
+
+![Fresh isolated Python environment rendering supplied synthetic estimates](showcase/runtime-smoke.png)
+
+上图由本版新建的独立 Python 环境实际生成，输入为四行明确标注的合成估计及区间。
+同一输入产生三种候选及 PNG/SVG/PDF，并逐项核对绘图值；
+[复现命令与验证记录](showcase/runtime-smoke.md)。它验证基础绘图环境与比较链路，
+不代表所有第三方后端或科研图件已通过审阅。
+
 新装技能或来源更新后，`python scripts/skill_index.py review <名称>` 生成有界、只读的核验包。精读当前来源后再登记能力；检索命中、实际运行和成图审阅分别留证。[核验与回放流程](references/new-skill-review.md)已覆盖新增的 SciPilot 及更新后的配色技能。
 
 同一份数据想看不同画法：先给 3 个差别明确的真实方案，锁定原始数值和统计定义，再让作者选方向精修；支持图型比较，也支持显式的纯样式比较。
@@ -115,19 +127,28 @@ npx skills add DaXuanGarden/daxuan-figure-router --skill daxuan-figure-router --
 
 已有同名目录时不要直接覆盖，先确认它是独立安装副本还是 Git 克隆。新会话中可调用 `$daxuan-figure-router`；也可以直接引用安装目录中的 `SKILL.md`。
 
-**参考清单中的 39 项绘图能力不随本仓库提供，也无需全部安装。** 可按明确的 profile 下载有核实来源的技能文件，已有安装自动跳过。 路由器只选择当前机器上实际存在的技能。它们的模板、图片、运行时和服务按各自技能的安装方式及许可证提供；仓库仅包含本路由器、能力摘要和测试。即使没有清单中的技能，检索仍能运行并报告空结果或缺项。
+**第三方 Skill 源码不随本仓库重新分发。** 能力目录登记 82 项已审阅的绘图及辅助能力，
+来源锁表目前提供 22 个可选公开安装来源；数量与完整状态以 JSON 清单为准。
+路由器选择当前机器上实际存在且适合任务的技能。模板、运行时和服务各自遵循原许可证。
 
 ## 给同事补齐绘图技能
 
-安装路由器后，只需运行一次所需的集合；已有技能会跳过：
+安装后，新服务器可运行以下命令；已有技能会跳过：
 
 ```bash
 ROUTER_SKILL="${CODEX_HOME:-$HOME/.codex}/skills/daxuan-figure-router"
-python "$ROUTER_SKILL/scripts/skill_bundle.py" plan --profile python_starter
-python "$ROUTER_SKILL/scripts/skill_bundle.py" install --profile python_starter
+python "$ROUTER_SKILL/scripts/bootstrap.py" plan
+python "$ROUTER_SKILL/scripts/bootstrap.py" install --prepare-python python_core
 ```
 
-R 使用 `r_starter`；单项可用 `--skill easyplot`。默认不下载全部清单。来源固定到 commit 并核验身份/哈希、保留许可证；没有核实来源的项明确报告，现有目录不覆盖。技能文件安装成功不等于 Python/R 包、字体或外部服务已可用。详见 [安装与来源说明](references/skill-bootstrap.md)。
+这个显式初始化入口默认安装 `all_public`，并可选准备独立 Python 环境；
+R 用户可加 `--prepare-r r_ggplot`（需已有 Rscript）。按需安装使用 `--profile r_starter`
+或 `--skill easyplot`。范围完整检查用 `--profile current_complete`，会明确报告不能安装的项。
+`plan`/`status` 只读。底层 `skill_bundle.py` 仍只装文件、默认不下载，兼容原接口。
+新装公开版本若不同于已核验本地版本，会要求复读来源，不能冒充定制版。
+慢网络可用 `--runtime-timeout 900`；已有兼容 wheel 集合时用 `--wheelhouse` 离线准备，
+环境回执可在后续 `status` 中重新检查。
+详见 [新服务器配置](references/portable-setup.md)和 [底层安装接口](references/skill-bootstrap.md)。
 
 ## 使用示例
 
@@ -291,7 +312,8 @@ python "$ROUTER_SKILL/scripts/check_routes.py" --prompts "$ROUTER_SKILL/test-pro
 
 记录校验会检查主技能、语言、显式选择、禁止动作，以及合理的“直接改原码”路线。自由文本科学条件和真实原文读取仍需独立审阅；通过记录检查不等于模型每次都会重现该路线，更不代表科研图已经渲染。仓库内的 [合成输入示例](examples/fixtures/) 用于编辑/路由演练，全部是模拟值，不包含真实研究数据。
 
-只读检索不执行代码或联网；明确调用 bootstrap 才安装锁表中的技能文件，运行时与外部服务独立检查。只有具体绘图任务进入所选技能后，才按该技能和用户要求执行。
+只读检索不执行代码或联网；明确初始化才下载锁表中的技能文件，带运行环境选项才准备独立包环境。
+实际绘图仍进入所选技能后执行；宿主服务、字体及未审阅的第三方安装脚本不会随初始化自动运行。
 
 本地能力摘要与已知限制见 [capabilities.json](references/capabilities.json)，实际文件和所选技能原文优先。后续只按真实误路由修正规则；视觉灵感、文献检索和项目工作台留待后续需要时开发。
 

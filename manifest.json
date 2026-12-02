@@ -1,6 +1,6 @@
 {
   "name": "daxuan-figure-router",
-  "version": "0.4.0-dev",
+  "version": "0.5.0",
   "owner": "Daxuan",
   "author": "Daxuan",
   "github_owner": "DaXuanGarden",
@@ -35,7 +35,10 @@
     "output_evidence_boundary",
     "human_selection_before_production",
     "bounded_evolution_memory_check",
-    "version_bound_review_cycle"
+    "version_bound_review_cycle",
+    "installed_skill_scope_audit",
+    "pinned_fresh_server_bootstrap",
+    "repeat_install_no_overwrite"
   ],
   "trust_boundary": {
     "remote_code_execution": "forbidden",

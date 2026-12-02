@@ -36,7 +36,7 @@ python "$ROUTER_SKILL/scripts/skill_bundle.py" install --skill sci-color-palette
 
 `verified_public` 表示固定公开来源、身份、文件哈希与许可证得到核验；不是实际绘图能力已验证。`system` 使用宿主提供的技能；`unavailable` 保留不能自动获取的原因。本机定制版本与公开版本的不同在 `local_contract_review_required` 中明示；路由器对新路径继续给出待复读状态。
 
-锁表覆盖当前全部 39 张能力卡，也可包含明确命名的可选新身份。不能把公开的 `scientific-visualization` 当成本机定制的 `auto-inspire-scientific-visualization`。没有核实来源、没有许可证、身份不匹配的项不自动下载；已有本机副本仍可发现并按原文使用。
+锁表覆盖当前全部 82 张能力卡，也可包含明确命名的可选新身份。不能把公开的 `scientific-visualization` 当成本机定制的 `auto-inspire-scientific-visualization`。没有核实来源、没有许可证、身份不匹配的项不自动下载；已有本机副本仍可发现并按原文使用。
 
 安装器不执行第三方脚本、不安装 Python/R/系统包，不配置 API key、字体或服务。每行 `runtime_requirements` 给出这些独立要求。`agent-figure-gallery` 等 wrapper 安装成功仍需外部应用；`figure-spec` 文件存在也不保证实际渲染器存在。需要绘图时再按选中 Skill 原文核对真实入口与环境。
 

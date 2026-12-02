@@ -37,6 +37,18 @@ class DistributionContractTests(unittest.TestCase):
             self.assertLessEqual(float(row['estimate']),float(row['upper']))
             self.assertTrue(row['group'])
 
+    def test_complete_profile_and_portable_catalog_do_not_lose_local_identities(self):
+        catalog = json.loads((ROOT / 'references/capabilities.json').read_text())
+        manifest = skill_bundle.load_manifest(ROOT / 'references/skill-sources.json')
+        self.assertEqual(set(manifest['profiles']['current_complete']['skills']), {c['id'] for c in catalog['entries']})
+        for card in catalog['entries']:
+            self.assertTrue(card['portable_paths'], card['id'])
+            reviewed = set(card['source_hashes'].values())
+            for hashes in card['portable_paths'].values():
+                self.assertTrue(set(hashes) <= reviewed)
+        import skill_inventory
+        skill_inventory.load_scope(ROOT / 'references/figure-scope.json')
+
 
 if __name__=='__main__':
     unittest.main()

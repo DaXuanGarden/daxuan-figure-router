@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-02",
+  "scope": "Version-specific metadata exclusions; excluded workflows remain in unfiltered discovery. Source-reviewed rendering/reference capabilities belong in capabilities.json.",
+  "decisions": [
+    {
+      "name": "analyze-traffic-noise-with-harmonoise",
+      "skill_sha256": "94a5cb9abc2833f758feabbff48159fd6169c1a5ce58c5fca3a61cf8f919bd81",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "appraise-project-alternatives-with-benefit-cost-analysis",
+      "skill_sha256": "d7f451727784dc95f9464418af828a3a01cbbc52a965cb52869214429d0e13c8",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-aequitas",
+      "skill_sha256": "3c46bfbe4d10944d689727b0b83b3be32021eef7fb5100e20bdc3c83b410e932",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-nature-polishing",
+      "skill_sha256": "8290836d7b2c3d7f552a01ada72ac60db92632a973c41e09c57c32021a492cb0",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-nature-reader",
+      "skill_sha256": "19a8862879815a4e3d4ee658775669f547aa68b9a17c8c60ea80f0635dc29886",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-nature-statistics",
+      "skill_sha256": "4cabd5998340e4e1f76c328eb23d0d4feee19b9f13648a90dc3bb790a33d3858",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-nature-writing",
+      "skill_sha256": "88366f8f493992be78ed861e3e15ad7d5af364c6a116866f81776ddf849d1797",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-paper-methods",
+      "skill_sha256": "960d3cf7faccde5d721675f6f05ec352a794f0e6a05855feda152dcdff5a8b43",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-paper-pdf",
+      "skill_sha256": "28cbd57774cb71b52bab08bc9922ee2d02692fbdd2d4cea380a07528d8ddb891",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-paper-results-legends",
+      "skill_sha256": "a0ceea5b7e407dc9a5cbfc95effdf78cdc7d177e55e5e220e39865b9e98514c9",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-paper-study-design",
+      "skill_sha256": "c779eecc241cc8db1a1b04fcc0677711818c5a696eadd7e6f1589691b858cdd7",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-paper-topic-discovery",
+      "skill_sha256": "b46e4d3b6e468e96598eaf01f21f913544cb9b84d4970e4f3486687686d84319",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-peer-review",
+      "skill_sha256": "7b8799b5c74e22892eeb3558444e69f0e65c78c3875da16841cd75735f619752",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-proofread-journal-manuscripts",
+      "skill_sha256": "541850dbd3feb4bd80872eaa47e6a7233171d3c1f477a0350a93e2c5e9e03e36",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-skill",
+      "skill_sha256": "a04b377c361d261d337b869d5e4c10875b0c493fd1edc8491026ad7dfdc51e87",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-inspire-veritas-agent",
+      "skill_sha256": "8f2943b0d5f39ddaacfd074da680c36e47409ab7d82c9f5d655fec75b8cd9c08",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-journal-polishing",
+      "skill_sha256": "a669dee9e4bac9bf525b6ab15014f910f0ba14eca4a04111431d1b06fb7e47ac",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-journal-writing",
+      "skill_sha256": "aa992dc958e42c0d76890858fa2e7765f166863a84d44378b119b6c091eb1a11",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-methods",
+      "skill_sha256": "a747f09cdced4645d88d541a9c11e4c7252e0c2b9ea884a19635541fafd9a043",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-multi-review",
+      "skill_sha256": "c68533adbbd0025d954314678552b0a9aafc43f9f1ce63131aa926bc9114089f",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-paper-reading",
+      "skill_sha256": "f1dc32ce7ca7b2b767dc2c69bc637b4b2064e19e816bc5d4eb4064bb4e8aca85",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-pdf",
+      "skill_sha256": "9ab3bd1298a2d6cf26a1bcd2e5b28d9bad1df9f9f5f1001bd6f496a04cbfd1a0",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-proofreading",
+      "skill_sha256": "240be02ce3a73366dd3e67f1ff64acbaea4a7920bee4f454c34481b5f341f32d",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-results-legends",
+      "skill_sha256": "37f18ffb217309ad8e6e96b3d6ffeedea78e85e25bfd6f59b02f31b211939cf2",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-review-framework",
+      "skill_sha256": "aeb9d67b1d92b4e49990405fc7c8338807accfbd9071e7df04b8cc31ae738309",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-revision-audit",
+      "skill_sha256": "b0076adbf26b273a9f5affa8c9fbe984d5f1f65561cd76d07d0d9c4a0ea8ef5b",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-skill",
+      "skill_sha256": "9980c4c5bcf1c2695f92ae101d75f83969faeebd5bd84c9c49481ff118801c68",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-statistics-review",
+      "skill_sha256": "6b6c5bce22caaff04cf26652647411960874018de922722c14aece792b9a704b",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-study-design",
+      "skill_sha256": "c359df64bcccac8e3e7c8c05d647ed92d2aa9af70732bcee46450bed2348d6e3",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-mover-topic-discovery",
+      "skill_sha256": "e27f4065e3a3a36a15b7ec59bf73df1f07159784dbfbe3db197e77691f3d9535",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "auto-review-loop-llm",
+      "skill_sha256": "6ba0c18e04f8171803ddbd7748873e135234db27175639fbad31b0f9ed0f6440",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "bidirectional-multi-phenotype-mr-research-planner",
+      "skill_sha256": "a4653f7ead416c31f2f59e537f2e8c905621b7e025893d4c92407903bc08888e",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "build-atspm-pipeline-and-retime-arterial",
+      "skill_sha256": "0d248dff0748d12946337fae10e58753db12b3b4a8753baad7df76c6ad83464f",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "cell-review",
+      "skill_sha256": "d701c4205350e56feecf7ff18b563f2bb6eb160cae3017a2eef8fe1c0e4e49be",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "cell-reviewer-response",
+      "skill_sha256": "7f67de48b7b67e5a6195bc88feb8f53f2ac88ca622be2574bbb4fa453fd7548c",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "cell-submission",
+      "skill_sha256": "9959101defd782e316741b4ffcddbf951a8f21503237b3c14ec91c4de5842db9",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "characterize-pedestrian-flow-and-striping-model-artifacts",
+      "skill_sha256": "dfc14f84e6c56c98030a33b135847615766a94c89750cf01e6557ab96340a2dd",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "consistency-checker-across-manuscript",
+      "skill_sha256": "4fe833baa57fb1beb493cc7def80264740c2a32b543a718e96148b0eed2d01d4",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "create-roundabout-network",
+      "skill_sha256": "42b93c32a1a05426644619640dfe0c9c81a024d2c92c113fa4441401def5aee0",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "data-wrangling",
+      "skill_sha256": "2eb679e2cb7a8a97b9429f74fede30e7617209bc6d27f4b786e8416512d54b54",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "demonstrate-and-stabilize-phantom-traffic-jams",
+      "skill_sha256": "7e461f40be8127819975ccf05d8124b871c9496e4ee66a3e804fa0ffbccafc29",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "estimate-stochastic-freeway-capacity-and-breakdown-probability",
+      "skill_sha256": "3af8d6d3f617b173ae5f372fda605b66cfef4921b9bfb953d68a646eb3141c71",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "figure-description",
+      "skill_sha256": "4c69bc650a67d1688f44c909c49be98ffe74ea427b3859edb3c3357ec5730136",
+      "decision": "excluded",
+      "reason": "Outside scientific figure production: patent figure description.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "gwas-for-paper",
+      "skill_sha256": "c4dc87380b5a44e903343cdee1c30bf8bf1da4efd0721661c3b5cdfc87280bd6",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "gwas-methods-writing",
+      "skill_sha256": "8d2f3a1495e58ad0d11f35e713f17aa390235520e2a533e036e8b11d206840f5",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "gwas-results-writing",
+      "skill_sha256": "8ed7d22bfb2e369ca8e31582aa7f5e68705a8847272cd55ba0b2303519671300",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "imaging-data-commons",
+      "skill_sha256": "89af648d53a8aff31bb217c4207a0e8a166cf1ad8f719e4e9f1bd71e895bb1b9",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "implement-mfd-based-perimeter-gating",
+      "skill_sha256": "56781d6908c54a96c28b747805da510038365865ec09558b2380d5a515e31cb3",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "implement-variable-speed-limits",
+      "skill_sha256": "65ea5f3a4333779b37fda0913f85f3655e1d59deae8ee2845007fbfbf9d1b891",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "improve-journal-acceptance",
+      "skill_sha256": "a27baf58cabce56a498907be7b429b03abba69e3e4479308842321827bccddba",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "m4-setup",
+      "skill_sha256": "c1b61ae8ceea7813d4c27a1e6e80bdec22d2cbd5b46997a2a08b4cb708ead17e",
+      "decision": "excluded",
+      "reason": "Host-specific M4 display/setup API, not a standalone publication figure renderer; inspect only when the user requests that host.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "mendelian-randomization-protocol-designer",
+      "skill_sha256": "bba7c3be76ec1cd42f427204de651729469201ea1d16a55a84e4de48f4e2e81f",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "model-capacity-constrained-transit-passenger-loading",
+      "skill_sha256": "25c781d1d9e9069a5a4edd33999caf4efeb4a99725ef117698fae52b53ce039b",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "model-freeway-weaving-segment",
+      "skill_sha256": "d5807be31e5a4f41cfd6169200ea226c91e695376a2f36d4c879621136b6a9fb",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "nature-reader",
+      "skill_sha256": "999a5c1b116558133d0389ce6c1bbc3dc9cf5242d1be2870358789769d97a84e",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "nature-shared",
+      "skill_sha256": "3d914e73f023cab4f247d82f906a948307de8a867fd6c33df999badf67c5d5f2",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "nature-statistics",
+      "skill_sha256": "89d2a101fc45d7adf8ca327a6da4bda4a696d6364d7c36ead4f53413627a9b6f",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "openai-docs",
+      "skill_sha256": "208bb19dcdfa7cdcae5e6766ff3fd6bf7268d235c12a426869c8151a33e5c3ab",
+      "decision": "excluded",
+      "reason": "Outside scientific figure production: API documentation.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "paper-to-claim-verifier",
+      "skill_sha256": "85393ab27d38f4977477145dc581bda9c2eb6e2c0ed6d9245ab0e3f421634e9c",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "pixel-art",
+      "skill_sha256": "96ccea96d27140be68dd934e6af1d0d576450226152e1d20df6f9d3dc5b0ef23",
+      "decision": "excluded",
+      "reason": "Outside scientific figure production: decorative README pixel art.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "qiaomu-skill-sync",
+      "skill_sha256": "b3fbbf38797c3db38e8b8a459ea09d91c76f9d15bf07de1d06a40fe86f416e14",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "qtl-colocalization-study-planner",
+      "skill_sha256": "041b192045d9fefac611c861669c43c2e32e6c07ff4a795d1a1079cbe21ff9d3",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "results-section-writer",
+      "skill_sha256": "073579e47859474a6e697049ccc6c5d9124fc66b7adfa7bb9c8d9f814e180e00",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "review-response-docx",
+      "skill_sha256": "d655ed526cc3db25b4e6503c332b93c6b3ac7b0cf22e21f31d6135338d2e3d99",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "sci-extract",
+      "skill_sha256": "f0f21b25693a396ee5b97c97e3e97e913caa82419e2d77e67a281f6b13504df4",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "simulate-emergency-evacuation",
+      "skill_sha256": "05ca8155ca6b3f95ca55b215af1f7fbfcf015aa745a209463788a43f1279aa16",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "simulate-fleet-emissions",
+      "skill_sha256": "30b3aaa459c01d4c917eae06019b7235f6d466e00a766740a1c2bc9ad4be0bf4",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "tte-report",
+      "skill_sha256": "aef1f4b3611fefb8167a9154517f9a97ada27ab18dc37394d1d802d67e2cfc84",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "two-sample-mr-exposure-screening-reference-grounded",
+      "skill_sha256": "ef352fdfa54c0d7a5599f724dfd80763953baa9f23907c5a91bfd87ccc1d017c",
+      "decision": "excluded",
+      "reason": "Metadata scope only: writing, review, planning, data extraction or research workflow mentioning figures; no dedicated figure renderer is registered. Explicit requests remain discoverable for source review.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "validate-kinematic-wave-theory-across-car-following-models",
+      "skill_sha256": "9d09716c8da03b349f91e8d5f381c6a5f5d9a19416c102a4fc9b1333e3243fe8",
+      "decision": "excluded",
+      "reason": "Metadata scope only: simulation/analysis workflow with downstream plots. Use reviewed SUMO visualization entries for existing outputs; do not rerun a simulation solely to draw.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "ventilation-classification",
+      "skill_sha256": "c24141faa10d1aded7f54b97ee3c6570538f3aa095abaac4470887bce7e883e7",
+      "decision": "excluded",
+      "reason": "Outside scientific figure production: clinical charting terminology, not charts.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "visual-pr",
+      "skill_sha256": "89df56774d8ec522bd0d0f03cd553dae5d70bff9364749874b5a0c0ae390eec0",
+      "decision": "excluded",
+      "reason": "Outside scientific figure production: explicit-only pull-request presentation.",
+      "evidence_level": "metadata_scope_screen"
+    },
+    {
+      "name": "vitrine-api",
+      "skill_sha256": "40966eda933dda9d06c6f130f1fe17680593c00c34584e9465ffa3f98c535397",
+      "decision": "excluded",
+      "reason": "Host-specific M4 display/setup API, not a standalone publication figure renderer; inspect only when the user requests that host.",
+      "evidence_level": "metadata_scope_screen"
+    }
+  ]
+}

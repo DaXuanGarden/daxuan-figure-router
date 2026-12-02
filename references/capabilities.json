@@ -113,7 +113,12 @@
           ],
           "source_sha256": "b41cd1301cdbd72b01706c49845e0ca2055eb20c6a51963527d42572a9257a42"
         }
-      ]
+      ],
+      "portable_paths": {
+        "easyplot/SKILL.md": [
+          "30b88a8c7d3c219369eb0afb65ee5cef4e83b74bc618c873b8b15f5ce4091610"
+        ]
+      }
     },
     {
       "id": "nature-figure",
@@ -172,7 +177,12 @@
         "edit",
         "choose",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "nature-figure/SKILL.md": [
+          "46f2cf74d473604ff9ad884893bbe2360b3431fec631009fce5c487945acf652"
+        ]
+      }
     },
     {
       "id": "ggplot2-pub",
@@ -233,7 +243,12 @@
         "create",
         "edit",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "ggplot2-pub/SKILL.md": [
+          "bda884c3b3d0e776ca2d5939aa4199139442cc87e50bef3c13b198928be30e2d"
+        ]
+      }
     },
     {
       "id": "make-sci-data-figures",
@@ -341,7 +356,12 @@
           ],
           "source_sha256": "a24680698761c4374946da5022c3ada462f6e46c97bdeee9d9f7f71a6ee958a6"
         }
-      ]
+      ],
+      "portable_paths": {
+        "make-sci-data-figures/SKILL.md": [
+          "93eda83b3d4ae9868c01f6162f951770b438563a4ecc8d13b6c01bc4c1dc53ab"
+        ]
+      }
     },
     {
       "id": "StatsVisual-Skill",
@@ -475,7 +495,12 @@
           ],
           "source_sha256": "9210063cc9e7f880b2dcafdf9594199de7b64379258d1475929e74bc4a29c9bc"
         }
-      ]
+      ],
+      "portable_paths": {
+        "StatsVisual-Skill/SKILL.md": [
+          "36b78080e75956e06f9949cc04b77f91db05a8008a89bc59a55e1b09e98c5b31"
+        ]
+      }
     },
     {
       "id": "StatsVisual-Skill-Extension",
@@ -513,7 +538,12 @@
       ],
       "intents": [
         "maintenance"
-      ]
+      ],
+      "portable_paths": {
+        "StatsVisual-Skill-Extension/SKILL.md": [
+          "20950e7d1ab280581b91360a97ff49147540379ef846ddadcd5923ab4f1d7753"
+        ]
+      }
     },
     {
       "id": "academic-figure-skill",
@@ -570,7 +600,12 @@
         "edit",
         "choose",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "academic-figure-skill/SKILL.md": [
+          "ae592d4f514af1d18d7b900bea2e7591815424d906cd3a151f90ff8a5b0fdec3"
+        ]
+      }
     },
     {
       "id": "plot-from-data",
@@ -624,7 +659,12 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "plot-from-data/SKILL.md": [
+          "5073579e21648de5edb75c59aefdf9ba13be0cc02c7e4532f99ab74cf5b94b50"
+        ]
+      }
     },
     {
       "id": "plot-from-image",
@@ -673,7 +713,12 @@
         "create",
         "edit",
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "plot-from-image/SKILL.md": [
+          "9479938cfaae779a5023c191c3e1910d6cf80d23d098f35654e7d54196478877"
+        ]
+      }
     },
     {
       "id": "cell-visualization-code",
@@ -739,7 +784,12 @@
         "create",
         "edit",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "cell-visualization-code/SKILL.md": [
+          "4cbc1a92a23c0fafaf1f4ca5f72ab2517081ca42a679b0d657e90d2dd90d0a41"
+        ]
+      }
     },
     {
       "id": "cell-data-figure",
@@ -797,7 +847,12 @@
       "intents": [
         "create",
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "cell-data-figure/SKILL.md": [
+          "b93cdc198725bda5540824290059bde6e4ce8e38725120c8b99c45012ea41482"
+        ]
+      }
     },
     {
       "id": "paper-figure",
@@ -839,7 +894,12 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "paper-figure/SKILL.md": [
+          "f010f03366a89bce3fba6c07c6c9d1c831f16fb1ce946d1eb678eb3518c94c07"
+        ]
+      }
     },
     {
       "id": "ssci-plots",
@@ -901,7 +961,12 @@
         "create",
         "edit",
         "diagram"
-      ]
+      ],
+      "portable_paths": {
+        "ssci-plots/SKILL.md": [
+          "514790baffc7f7cafdbf18e69a9a559ef608bac4356697de5e39221e3d3a2d27"
+        ]
+      }
     },
     {
       "id": "gwas-figure",
@@ -1038,7 +1103,12 @@
           ],
           "source_sha256": "8bba5cda09d02a649b84fddaca6f62eff179c260e754fe21570a2069fed9a740"
         }
-      ]
+      ],
+      "portable_paths": {
+        "gwas-figure/SKILL.md": [
+          "e37311e016c7f3a9c967c3c49369f51d906f552dddb5b2fecb1ccfcf4a787529"
+        ]
+      }
     },
     {
       "id": "gwas-scrna",
@@ -1074,11 +1144,19 @@
           "path": "references/workflow-contract.md",
           "exists": true,
           "required": true
+        },
+        {
+          "path": "references/celltype-figures.md",
+          "required": true
+        },
+        {
+          "path": "scripts/plot_celltype_basics.R",
+          "required": true
         }
       ],
       "notes": "绘图和计算分开，基础对象与元数据须匹配；已有绘图脚本优先。",
       "source_hashes": {
-        ".agents/skills/gwas-for-paper/gwas-scrna/SKILL.md": "4795a203150f60952bd61f52452b5b13b2bdf89feccf3657750c98cd3161658a"
+        ".agents/skills/gwas-for-paper/gwas-scrna/SKILL.md": "f6b25baf43728efc54de359220c0f0767f8c2d471b9d90876ce452c10dcd0a36"
       },
       "backends": [
         "R"
@@ -1089,7 +1167,42 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "reviewed_on": "2026-12-02",
+      "entry_points": [
+        {
+          "id": "accepted-celltype-basics",
+          "entry_path": "scripts/plot_celltype_basics.R",
+          "backend": "R",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Annotated Seurat RDS/qs with accepted coordinates, labels, donor IDs",
+            "celltype/colour palette and existing marker_by_donor.tsv",
+            "Explicit reduction, group fields and output directory"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "library_function",
+          "outputs": [
+            "PDF",
+            "PNG",
+            "displayed proportions/marker values"
+          ],
+          "constraints": [
+            "Source script then call plot_celltype_basics(); does not recompute QC, clusters, UMAP or scPagwas.",
+            "Count/proportion and display aggregations are documented; preserve donor denominators and original marker statistics.",
+            "Other generate/run workspace branches execute analysis; do not invoke for plot-only work."
+          ],
+          "source_sha256": "be4d651e16641d1c9e5a5a22525a9b481d78eab1e2d34c587e73248470bf7dec"
+        }
+      ],
+      "portable_paths": {
+        "gwas-for-paper/gwas-scrna/SKILL.md": [
+          "f6b25baf43728efc54de359220c0f0767f8c2d471b9d90876ce452c10dcd0a36"
+        ],
+        "gwas-scrna/SKILL.md": [
+          "f6b25baf43728efc54de359220c0f0767f8c2d471b9d90876ce452c10dcd0a36"
+        ]
+      }
     },
     {
       "id": "auto-inspire-survival-epi",
@@ -1139,7 +1252,15 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-survival-epi/SKILL.md": [
+          "e37dff9d2175a50bb241dd287caa2f1657f1c17542993584cb837c977f258a54"
+        ],
+        "auto-inspire-survival-epi/SKILL.md": [
+          "e37dff9d2175a50bb241dd287caa2f1657f1c17542993584cb837c977f258a54"
+        ]
+      }
     },
     {
       "id": "auto-inspire-scikit-survival",
@@ -1191,7 +1312,15 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-scikit-survival/SKILL.md": [
+          "34dae4e1a6dd486f6db99c6e029e8c3e96ed6ea4fd0ebb5fb249995de46b16be"
+        ],
+        "auto-inspire-scikit-survival/SKILL.md": [
+          "34dae4e1a6dd486f6db99c6e029e8c3e96ed6ea4fd0ebb5fb249995de46b16be"
+        ]
+      }
     },
     {
       "id": "auto-inspire-shap",
@@ -1242,7 +1371,15 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-shap/SKILL.md": [
+          "216fbb9a6afc0ed6e584ddf00cedffdbf26a87d08bd2f4f81b74e7a204f8f909"
+        ],
+        "auto-inspire-shap/SKILL.md": [
+          "216fbb9a6afc0ed6e584ddf00cedffdbf26a87d08bd2f4f81b74e7a204f8f909"
+        ]
+      }
     },
     {
       "id": "standardize-sci-images",
@@ -1295,7 +1432,12 @@
       "intents": [
         "edit",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "standardize-sci-images/SKILL.md": [
+          "95787941184fadff7f2835e33709f963c20124bf184969db5d6c79cbef95c783"
+        ]
+      }
     },
     {
       "id": "daxuan-journal-palette",
@@ -1350,7 +1492,12 @@
       ],
       "intents": [
         "palette"
-      ]
+      ],
+      "portable_paths": {
+        "daxuan-journal-palette/SKILL.md": [
+          "7a55ec4d1d3767b196c50f88971d9f12026cbb2a453edc949b59791c127395a8"
+        ]
+      }
     },
     {
       "id": "sci-color-palettes",
@@ -1403,7 +1550,12 @@
       ],
       "intents": [
         "palette"
-      ]
+      ],
+      "portable_paths": {
+        "sci-color-palettes/SKILL.md": [
+          "f1ae9990024a7603420058fd69924bbcf758c100fc59c27efed695355f1ae533"
+        ]
+      }
     },
     {
       "id": "polish-sci-figures",
@@ -1473,7 +1625,12 @@
       "intents": [
         "qa",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "polish-sci-figures/SKILL.md": [
+          "9655bbe92752f5bf85a69399d0256c521eff79ddd3d900e9fb055dcf749a9af1"
+        ]
+      }
     },
     {
       "id": "figure-legend-writer",
@@ -1519,7 +1676,12 @@
       "intents": [
         "create",
         "edit"
-      ]
+      ],
+      "portable_paths": {
+        "figure-legend-writer/SKILL.md": [
+          "75694893a34247e25920678ceb6c58425534eb143c75dbbe734b5862200206cb"
+        ]
+      }
     },
     {
       "id": "result-figure-consistencycheck",
@@ -1563,7 +1725,12 @@
       ],
       "intents": [
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "result-figure-consistencycheck/SKILL.md": [
+          "f31244a665a2f49067c06b7263e9436408d6e055162f5f095464ce013c7e1298"
+        ]
+      }
     },
     {
       "id": "auto-inspire-figures",
@@ -1618,7 +1785,15 @@
         "edit",
         "palette",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-figures/SKILL.md": [
+          "5d0aae9c1e220ce7db9ed7674c2307ce2a19a65b9f1970197ac61929c5975a5c"
+        ],
+        "auto-inspire-figures/SKILL.md": [
+          "5d0aae9c1e220ce7db9ed7674c2307ce2a19a65b9f1970197ac61929c5975a5c"
+        ]
+      }
     },
     {
       "id": "auto-mover-figures",
@@ -1675,7 +1850,15 @@
         "palette",
         "qa",
         "reconstruct"
-      ]
+      ],
+      "portable_paths": {
+        "auto-mover-skill/skills/auto-mover-figures/SKILL.md": [
+          "321f9baac4fbe683b729e35a2547457dfe80f6aae206dee6b5fe18605b397f58"
+        ],
+        "auto-mover-figures/SKILL.md": [
+          "321f9baac4fbe683b729e35a2547457dfe80f6aae206dee6b5fe18605b397f58"
+        ]
+      }
     },
     {
       "id": "auto-inspire-plot-library",
@@ -1730,7 +1913,15 @@
         "edit",
         "choose",
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-plot-library/SKILL.md": [
+          "d25a799d362ecea6ab27dafce2376ae0814c7e41edf33ef857523a2fd4371258"
+        ],
+        "auto-inspire-plot-library/SKILL.md": [
+          "d25a799d362ecea6ab27dafce2376ae0814c7e41edf33ef857523a2fd4371258"
+        ]
+      }
     },
     {
       "id": "auto-mover-plot-library",
@@ -1787,7 +1978,15 @@
         "choose",
         "reference",
         "reconstruct"
-      ]
+      ],
+      "portable_paths": {
+        "auto-mover-skill/skills/auto-mover-plot-library/SKILL.md": [
+          "6df9258eefcd80b92e4a242087a23242cce689b5279ca5cde9013a2542a90390"
+        ],
+        "auto-mover-plot-library/SKILL.md": [
+          "6df9258eefcd80b92e4a242087a23242cce689b5279ca5cde9013a2542a90390"
+        ]
+      }
     },
     {
       "id": "auto-inspire-scientific-visualization",
@@ -1849,7 +2048,15 @@
         "create",
         "edit",
         "qa"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-scientific-visualization/SKILL.md": [
+          "558675ebd5a5ec3322bc8a452f43315b99b42bf3c98f0747148be4f6fcaf50c9"
+        ],
+        "auto-inspire-scientific-visualization/SKILL.md": [
+          "558675ebd5a5ec3322bc8a452f43315b99b42bf3c98f0747148be4f6fcaf50c9"
+        ]
+      }
     },
     {
       "id": "journal-ggplot-stylebook",
@@ -1907,7 +2114,12 @@
       ],
       "intents": [
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "journal-ggplot-stylebook/SKILL.md": [
+          "e63cb91227496092828a0205bc1e601e03eff4e196ba36139731ce6e69ee0d39"
+        ]
+      }
     },
     {
       "id": "agent-figure-gallery",
@@ -1946,7 +2158,12 @@
       ],
       "intents": [
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "agent-figure-gallery/SKILL.md": [
+          "8be0dfeba25697cc3456ef8615b07c379fe904dd3569bbe2ed7d73cbc7f28cfb"
+        ]
+      }
     },
     {
       "id": "figure-spec",
@@ -1994,7 +2211,12 @@
       "intents": [
         "diagram",
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "figure-spec/SKILL.md": [
+          "f7f69413608eeeb7670800579e119b1b0f1e63881300d4977fc3a0e9b148c76d"
+        ]
+      }
     },
     {
       "id": "mermaid-diagram",
@@ -2038,7 +2260,12 @@
       ],
       "intents": [
         "diagram"
-      ]
+      ],
+      "portable_paths": {
+        "mermaid-diagram/SKILL.md": [
+          "2d9eab0a8b1cc94e43799171287ed85455d8cfa2b75d4f19269bad168d8bb1dd"
+        ]
+      }
     },
     {
       "id": "imagegen",
@@ -2089,7 +2316,15 @@
         "create",
         "edit",
         "diagram"
-      ]
+      ],
+      "portable_paths": {
+        ".system/imagegen/SKILL.md": [
+          "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba"
+        ],
+        "imagegen/SKILL.md": [
+          "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba"
+        ]
+      }
     },
     {
       "id": "paper-illustration",
@@ -2129,7 +2364,12 @@
       ],
       "intents": [
         "diagram"
-      ]
+      ],
+      "portable_paths": {
+        "paper-illustration/SKILL.md": [
+          "1c876e39d880781bc5d6f51c616e02f4e5858750867f027968d5b91564179643"
+        ]
+      }
     },
     {
       "id": "nature-image2ppt",
@@ -2175,7 +2415,12 @@
       ],
       "intents": [
         "reconstruct"
-      ]
+      ],
+      "portable_paths": {
+        "nature-image2ppt/SKILL.md": [
+          "0b49331f7b97e0751248c84506cada638f29ff44bb3023686f89a9f858748e9e"
+        ]
+      }
     },
     {
       "id": "auto-inspire-image-to-editable-ppt",
@@ -2225,7 +2470,15 @@
       ],
       "intents": [
         "reconstruct"
-      ]
+      ],
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-image-to-editable-ppt/SKILL.md": [
+          "8afbd5a7b60db0e43e7aebec4c19c955c53ba8847360c915ad9ab39c9a7a0613"
+        ],
+        "auto-inspire-image-to-editable-ppt/SKILL.md": [
+          "8afbd5a7b60db0e43e7aebec4c19c955c53ba8847360c915ad9ab39c9a7a0613"
+        ]
+      }
     },
     {
       "id": "auto-mover-editable-slides",
@@ -2273,7 +2526,18 @@
       ],
       "intents": [
         "reconstruct"
-      ]
+      ],
+      "portable_paths": {
+        "auto-mover-skill/skills/auto-mover-figures/skills/auto-mover-editable-slides/SKILL.md": [
+          "f6fc827f5290420960422037a47402bb04e0627fb5892d04c8bedcf34c0e54a4"
+        ],
+        "auto-mover-editable-slides/SKILL.md": [
+          "f6fc827f5290420960422037a47402bb04e0627fb5892d04c8bedcf34c0e54a4"
+        ],
+        "auto-mover-skill/skills/auto-mover-plot-library/skills/auto-mover-editable-slides/SKILL.md": [
+          "f6fc827f5290420960422037a47402bb04e0627fb5892d04c8bedcf34c0e54a4"
+        ]
+      }
     },
     {
       "id": "r-topjournal-plotting",
@@ -2324,7 +2588,12 @@
       ],
       "intents": [
         "reference"
-      ]
+      ],
+      "portable_paths": {
+        "r-topjournal/SKILL.md": [
+          "3bdc48c01880c3729f8ea9bec0d4262f9bebcc95d2012de56aa89fc081ec20fb"
+        ]
+      }
     },
     {
       "id": "scipilot-figure-skill",
@@ -2491,8 +2760,4297 @@
           ],
           "source_kind": "generic_template"
         }
-      ]
+      ],
+      "portable_paths": {
+        "scipilot-figure-skill/SKILL.md": [
+          "79e7438109306d40638728ba8adaadf7312d486215189b320e157ab2e382adcc"
+        ]
+      }
+    },
+    {
+      "id": "auto-inspire-statsvisual-skill",
+      "name": "auto-inspire-statsvisual-skill",
+      "role": "primary",
+      "family": "auto-inspire-statsvisual-skill",
+      "domains": [
+        "general",
+        "medical",
+        "biostatistics"
+      ],
+      "task_tags": [
+        "new-plot",
+        "ggplot2",
+        "forest",
+        "survival",
+        "heatmap",
+        "multi-panel",
+        "journal-style"
+      ],
+      "outputs": [
+        "PDF",
+        "SVG",
+        "TIFF",
+        "PNG",
+        "R-script"
+      ],
+      "when": "医学/生统R图型选型、模板适配、多面板、期刊样式和导出；继承已确认问题与授权。",
+      "avoid": "不是所有模板都能绘制已验收结果；森林模板会重拟合Cox和交互检验，不得为只画图任务直接运行。包内默认样式依赖同包auto-inspire-figures。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-statsvisual-skill/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-statsvisual-skill/SKILL.md": "69893bbdf92582bc789745b155a05123115f5b59fe529f21ace96fed43712c3d"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "choose",
+        "palette",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "PORTABLE.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "SOURCE.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/chart-index.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/readability-qa.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/design-rules.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/styles",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "assets/templates",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/setup_r_library.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/export_publication_figures.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../auto-inspire-figures/SKILL.md",
+          "required": true,
+          "notes": "包内个人视觉系统；不可跳到全局旧版本"
+        },
+        {
+          "path": "../../00_版权声明与使用警示.md",
+          "required": false,
+          "notes": "SKILL授权通知中的链接在本机缺失；迁移前核对授权正文"
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "export-publication-figures",
+          "entry_path": "scripts/export_publication_figures.R",
+          "backend": "R",
+          "input_kind": "existing_ggplot_object",
+          "required_inputs": [
+            "ggplot object p",
+            "project-local figures_dir and name",
+            "agreed physical width/height in inches",
+            "selected ggplot2/ragg/svglite dependencies"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "export_helper",
+          "outputs": [
+            "PDF",
+            "SVG",
+            "TIFF",
+            "PNG"
+          ],
+          "constraints": [
+            "Source and call export_publication_figures(); it does not fit a model.",
+            "700 DPI and sub-1-MB target do not prove readability or acceptance; inspect actual exports."
+          ],
+          "source_sha256": "6a93e2fbb71dc31ef0ac03493b756b03ef6c88f08f4d386705b2ce743f42ddd8"
+        },
+        {
+          "id": "subgroup-forest",
+          "entry_path": "assets/templates/forest_plot/subgroup_forest.R",
+          "backend": "R",
+          "input_kind": "individual_level_survival_data",
+          "required_inputs": [
+            "Trial-specific Excel schema and event/censoring definitions",
+            "treatment and subgroup definitions",
+            "explicit authorization to refit Cox and interaction tests"
+          ],
+          "analysis_effect": "refit_or_test",
+          "source_kind": "case_template",
+          "outputs": [
+            "forest plot"
+          ],
+          "constraints": [
+            "Contains fixed example path and trial fields; adapt only after scientific review.",
+            "Calls survival::coxph, confint and pchisq; not an accepted-results-only renderer."
+          ],
+          "source_sha256": "c9bff8088a7fa6d99fa1211b8fd7f7d02ca3f5925f8d4ebf52dc2f5b01013c5e"
+        }
+      ],
+      "notes": "R dependencies are chart-specific; do not install the full list by default. Do not substitute original StatsVisual-Skill for this renamed, locally adapted package component.",
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only; upstream license not presumed",
+          "local_notice": "SKILL.md distribution-notice",
+          "missing_link": "../../00_版权声明与使用警示.md"
+        },
+        "migration_policy": "retain authorized same-package local copy and its notices; do not substitute standalone StatsVisual-Skill or assume redistributable licensing"
+      },
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-statsvisual-skill/SKILL.md": [
+          "69893bbdf92582bc789745b155a05123115f5b59fe529f21ace96fed43712c3d"
+        ],
+        "auto-inspire-statsvisual-skill/SKILL.md": [
+          "69893bbdf92582bc789745b155a05123115f5b59fe529f21ace96fed43712c3d"
+        ]
+      }
+    },
+    {
+      "id": "auto-inspire-statsvisual-skill-extension",
+      "name": "auto-inspire-statsvisual-skill-extension",
+      "role": "maintenance",
+      "family": "auto-inspire-statsvisual-skill-extension",
+      "domains": [
+        "general",
+        "medical",
+        "biostatistics"
+      ],
+      "task_tags": [
+        "skill-extension",
+        "chart-registry",
+        "template-maintenance"
+      ],
+      "outputs": [
+        "updated-references",
+        "updated-templates",
+        "updated-registry"
+      ],
+      "when": "用户明确要求扩充或修订包内StatsVisual图型、模板或登记表。",
+      "avoid": "不接普通新图/改图；只维护同包兄弟目录，不能修改全局StatsVisual或其他技能。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-statsvisual-skill-extension/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-statsvisual-skill-extension/SKILL.md": "c899519a0f956aa04012dc1e28d997a6b249159e7f37ea0564f82afcdae8e87b"
+      },
+      "intents": [
+        "maintenance"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "PORTABLE.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "SOURCE.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/statsvisual_skill_registry.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/extension_rules.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../auto-inspire-statsvisual-skill/SKILL.md",
+          "required": true,
+          "notes": "唯一允许维护的绘图组件"
+        }
+      ],
+      "entry_points": [],
+      "notes": "Prompt-only maintenance workflow; no executable renderer bundled. Explicit user authorization for concrete maintenance scope remains required; no modifications performed in this review.",
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only; upstream license not presumed",
+          "local_notice": "SKILL.md distribution-notice",
+          "missing_link": "../../00_版权声明与使用警示.md"
+        },
+        "migration_policy": "retain authorized same-package local copy and its notices; do not substitute standalone StatsVisual-Skill or assume redistributable licensing"
+      },
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-statsvisual-skill-extension/SKILL.md": [
+          "c899519a0f956aa04012dc1e28d997a6b249159e7f37ea0564f82afcdae8e87b"
+        ],
+        "auto-inspire-statsvisual-skill-extension/SKILL.md": [
+          "c899519a0f956aa04012dc1e28d997a6b249159e7f37ea0564f82afcdae8e87b"
+        ]
+      }
+    },
+    {
+      "id": "cell-cns-figure",
+      "name": "cell-cns-figure",
+      "role": "helper",
+      "family": "cell-cns-figure",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "remote-figure",
+        "editable-redraw",
+        "SVG-export",
+        "PPTX-export",
+        "Illustrator-import"
+      ],
+      "outputs": [
+        "SVG",
+        "PPTX",
+        "AI"
+      ],
+      "when": "用户明确选择Cell收费远程绘图/识别路径，并接受相应客户端、账户和输出要求。",
+      "avoid": "不能当成本地统计绘图后端；Linux服务器不具备文档要求的Windows桌面/DPAPI/唤醒条件。审阅或安装不提交收费订单，不运行自动更新。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/cell-cns-figure/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/cell-cns-figure/SKILL.md": "1eb0950295806e3ef18c55f49f05117414d09df45cacb486901c4146b8666c95"
+      },
+      "intents": [
+        "create",
+        "reconstruct",
+        "diagram"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "backends/fig1/WORKFLOW.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "backends/fig2/WORKFLOW.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "backends/fig1/scripts",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "backends/fig2/scripts",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/auto_update.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "requirements.txt",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "docs/INSTALL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "client",
+          "entry_path": "backends/fig1/scripts/client.py",
+          "backend": "Python",
+          "input_kind": "explicitly_authorized_remote_drawing_request",
+          "required_inputs": [
+            "image or text file",
+            "authorized credits and current service selection",
+            "user-provided credential configured via documented secure path",
+            "persistent job-dir and Codex thread binding"
+          ],
+          "analysis_effect": "unknown",
+          "source_kind": "remote_client",
+          "outputs": [
+            "received SVG",
+            "optional editable PPTX/AI derivatives"
+          ],
+          "constraints": [
+            "Paid remote submission sends user material to xiaomiao-ai.com; server-side analysis is not reviewed.",
+            "Supports Windows + Codex desktop + Python 3.11–3.14; Node app-tools/DPAPI and optional Office/Illustrator are distinct prerequisites.",
+            "Preserve original request ID on recovery; no resubmission as a migration test."
+          ],
+          "source_sha256": "1d7ffbd1c13af17f3787997be20d3606cd6604ae7b5aff9ca7d655997f91e63d"
+        }
+      ],
+      "notes": "backends=[] because Python is a client/orchestration language here; actual server renderer is unverified. Public pinned SKILL differs from installed SKILL; preserve installed custom content. Do not move an active job or credential blob between machines blindly; DPAPI is Windows-user scoped.",
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "16465c97602141f641832731132313a403b0d023",
+        "commit_date": "2026-11-24T15:55:01Z",
+        "skill_repository_path": "skills/cell-cns-figure/SKILL.md",
+        "package_repository_path": "skills/cell-cns-figure",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/16465c97602141f641832731132313a403b0d023/skills/cell-cns-figure/SKILL.md",
+        "public_skill_sha256": "a9a7d93352ed2472a8715e2c455a6c68935a90d5ce988a64cebb7268d3f54840",
+        "license": {
+          "id": "MIT",
+          "path": "skills/cell-cns-figure/LICENSE",
+          "url": "https://github.com/yrui-cmd/Cell/blob/16465c97602141f641832731132313a403b0d023/skills/cell-cns-figure/LICENSE",
+          "sha256": "366d0d47c31d1ab551b3e1f51a59fcb0918b76b68c3b9b49a0b7360a5040aec1"
+        },
+        "migration_policy": "preserve_existing; any public installation is a separate pinned source, never overwrite this local installation"
+      },
+      "portable_paths": {
+        "cell-cns-figure/SKILL.md": [
+          "1eb0950295806e3ef18c55f49f05117414d09df45cacb486901c4146b8666c95"
+        ]
+      }
+    },
+    {
+      "id": "daxuan-r-writing",
+      "name": "daxuan-r-writing",
+      "role": "helper",
+      "family": "daxuan-r-writing",
+      "domains": [
+        "general",
+        "medical",
+        "genetics",
+        "omics",
+        "single-cell"
+      ],
+      "task_tags": [
+        "R-code",
+        "edit-code",
+        "data-preparation",
+        "object-alignment",
+        "ggplot2-handoff"
+      ],
+      "outputs": [
+        "R-script",
+        "derived-table",
+        "adapted-objects"
+      ],
+      "when": "R脚本编写/修复、真实表格或组学对象适配及绘图前必要数据整理；纯R图形交给ggplot2-pub。",
+      "avoid": "不是独立出版绘图规范或固定分析引擎；不因只要求图形就启动队列/差异/回归分析。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/daxuan-r-writing/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/daxuan-r-writing/SKILL.md": "e7cbe35bc042bddb29036e705090e1b7355eba679cba210d7ae60750cc0f7066"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "references/skill-routing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/script-template.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "No fixed plotting executable. references/script-template.md is an adaptation scaffold, not a ready plotting entry. Runtime-selected helpers are external optional installations; preserve project object types, identifiers and matrix orientation.",
+      "provenance_review": {
+        "status": "verified_exact_skill",
+        "repository": "https://github.com/DaXuanGarden/daxuan-r-writing",
+        "ref": "d4eeb765cdc8f3b8ec9a781a3292512b015c99ee",
+        "commit_date": null,
+        "skill_repository_path": "SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/DaXuanGarden/daxuan-r-writing/blob/d4eeb765cdc8f3b8ec9a781a3292512b015c99ee/SKILL.md",
+        "public_skill_sha256": "e7cbe35bc042bddb29036e705090e1b7355eba679cba210d7ae60750cc0f7066",
+        "license": {
+          "id": "MIT",
+          "path": "LICENSE",
+          "url": "https://github.com/DaXuanGarden/daxuan-r-writing/blob/d4eeb765cdc8f3b8ec9a781a3292512b015c99ee/LICENSE",
+          "sha256": "d5069ba6d38de63fb78da8a7e68e7080d36cbb2f84dac4ac0cc1b947fb1e6d47"
+        },
+        "migration_policy": "preserve_existing; any public installation is a separate pinned source, never overwrite this local installation"
+      },
+      "portable_paths": {
+        "daxuan-r-writing/SKILL.md": [
+          "e7cbe35bc042bddb29036e705090e1b7355eba679cba210d7ae60750cc0f7066"
+        ]
+      }
+    },
+    {
+      "id": "daxuan-science-assets",
+      "name": "daxuan-science-assets",
+      "role": "primary",
+      "family": "daxuan-science-assets",
+      "domains": [
+        "general",
+        "medical"
+      ],
+      "task_tags": [
+        "scientific-illustration",
+        "anatomy",
+        "methodology",
+        "image-generation",
+        "asset-refinement",
+        "visual-audit"
+      ],
+      "outputs": [
+        "PNG",
+        "JPEG",
+        "optional-SVG-derivative",
+        "source-manifests",
+        "QA-records"
+      ],
+      "when": "源事实支持的科学插图/方法示意素材、已有素材美观评审、图内插入及明确请求的可编辑重建。",
+      "avoid": "明确排除统计结果图、无证据机制与全稿图件统筹；新素材必须由真实图像模型生成或编辑，SVG渲染不能冒充模型执行。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/daxuan-science-assets/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/daxuan-science-assets/SKILL.md": "72ec020addb2e16e15ceda4af40f4642b3df06650ce2ad4bda4aa74bbeeddf21"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "diagram",
+        "reconstruct",
+        "palette",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "references/scene-composition.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/art-direction.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/aesthetic-review.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/visual-audit.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/codex-image.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/trust.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/image_backend.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/asset_tool.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/raster_asset_qa.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "requirements.txt",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "image-backend",
+          "entry_path": "scripts/image_backend.py",
+          "backend": "Python",
+          "input_kind": "approved_image_prompt_and_optional_reference",
+          "required_inputs": [
+            "scientifically scoped prompt-file",
+            "approved active host image tool or configured official/relay route",
+            "fresh output/report paths",
+            "explicit execute authorization when a billed model call is intended"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "image_model_adapter",
+          "outputs": [
+            "generated PNG",
+            "generation evidence JSON"
+          ],
+          "constraints": [
+            "--doctor/dry_run are not generation evidence. --execute may send a billed external request.",
+            "External model is the image renderer; Python is an adapter, not a quantitative plotting backend.",
+            "No credentials or host auth/config files are copied as migration assets."
+          ],
+          "source_sha256": "d25af7248af66eec8c31ae22ccbb66bc5377deed74397ad09a9e81717602a55c"
+        }
+      ],
+      "notes": "backends=[] for statistical drawing filters; actual image-model route depends on the new host. MIT code; attributed scientific excerpts and third-party material keep their own notices. Public pinned SKILL differs from installed custom SKILL; retain local branch during migration.",
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/DaXuanGarden/daxuan-science-assets",
+        "ref": "15509a8e59dde492d9f549edfcd7327efa3511a3",
+        "commit_date": "2026-11-25T13:14:02Z",
+        "skill_repository_path": "SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/DaXuanGarden/daxuan-science-assets/blob/15509a8e59dde492d9f549edfcd7327efa3511a3/SKILL.md",
+        "public_skill_sha256": "75c9b7711da4d98f9c3381fc2a67ccbfebd02894a2d0c38104f2b22d6baad812",
+        "license": {
+          "id": "MIT",
+          "path": "LICENSE",
+          "url": "https://github.com/DaXuanGarden/daxuan-science-assets/blob/15509a8e59dde492d9f549edfcd7327efa3511a3/LICENSE",
+          "sha256": "d5069ba6d38de63fb78da8a7e68e7080d36cbb2f84dac4ac0cc1b947fb1e6d47"
+        },
+        "migration_policy": "preserve_existing; any public installation is a separate pinned source, never overwrite this local installation"
+      },
+      "portable_paths": {
+        "daxuan-science-assets/SKILL.md": [
+          "72ec020addb2e16e15ceda4af40f4642b3df06650ce2ad4bda4aa74bbeeddf21"
+        ]
+      }
+    },
+    {
+      "id": "figmirror",
+      "name": "figmirror",
+      "role": "primary",
+      "family": "figmirror",
+      "domains": [
+        "general",
+        "machine-learning"
+      ],
+      "task_tags": [
+        "reference-style-transfer",
+        "matplotlib",
+        "review-loop",
+        "3D-reference",
+        "self-contained-script"
+      ],
+      "outputs": [
+        "Python-script",
+        "PNG",
+        "PDF",
+        "review-evidence"
+      ],
+      "when": "用用户真实数据匹配参考截图的图型与视觉风格，含确有三维证据的3D图；要求独立Drawer/Reviewer循环。",
+      "avoid": "不从截图臆造数据，不把参考变成普通换色；审阅器看不到原始数据/源码，因此视觉通过不能替代科学数据核对。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/figmirror/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/figmirror/SKILL.md": "444c3472ddb7a4a931c7373bb6968c1708de8de26420fa9689a5ee4aa5e3006e"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "references/preprocessor.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/orchestrator-codex.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/drawer.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/reviewer.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/aesthetic-library.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/figannot.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/three-d-prompting.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/three-d",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../agents/figmirror-drawer.toml",
+          "required": true,
+          "notes": "包外宿主角色配置，迁移时单独处理并保留已有配置"
+        },
+        {
+          "path": "../../agents/figmirror-reviewer.toml",
+          "required": true,
+          "notes": "包外宿主角色配置，不能仅复制Skill目录"
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "figannot",
+          "entry_path": "scripts/figannot.py",
+          "backend": "Python",
+          "input_kind": "rendered_reference_and_draft_images",
+          "required_inputs": [
+            "--ref reference PNG/JPG",
+            "--draft actual rendered PNG",
+            "--out-dir audit-view directory",
+            "optional --reviewer-md prompt"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "review_helper",
+          "outputs": [
+            "comparison composite PNG",
+            "review prompt",
+            "pixel-layout diagnostics"
+          ],
+          "constraints": [
+            "Use compose subcommand to stage audit evidence; it does not generate the scientific plot.",
+            "Actual renderer is a generated matplotlib script from the named Drawer.",
+            "Imports fcntl, matplotlib, numpy and Pillow; do not claim native Windows compatibility without an adapter."
+          ],
+          "source_sha256": "0016e2668d113975a02663f5606525575a67256bd82a2a4d0a0ff21577042175"
+        }
+      ],
+      "notes": "Requires host custom-agent support and actual attached-image review; tool/API compatibility must be checked on the new host. Outside-Skill profiles are present locally and present in the pinned public tree. No package-wide public license verified; do not infer MIT from icon notices.",
+      "provenance_review": {
+        "status": "verified_exact_skill_license_unverified",
+        "repository": "https://github.com/VILA-Lab/FigMirror",
+        "ref": "11631cc31a3ff9f39e0db661c8e08eb480489803",
+        "commit_date": "2026-09-30T14:57:14Z",
+        "skill_repository_path": ".codex/skills/figmirror/SKILL.md",
+        "package_repository_path": ".codex/skills/figmirror",
+        "skill_url": "https://github.com/VILA-Lab/FigMirror/blob/11631cc31a3ff9f39e0db661c8e08eb480489803/.codex/skills/figmirror/SKILL.md",
+        "public_skill_sha256": "444c3472ddb7a4a931c7373bb6968c1708de8de26420fa9689a5ee4aa5e3006e",
+        "license": {
+          "id": null,
+          "path": null,
+          "url": null,
+          "sha256": null,
+          "notes": "Pinned recursive GitHub tree contains only docs/assets/icons/LICENSE-lucide.txt; no package-wide license file verified. Root LICENSE fetch returned 404. Lucide icon licensing does not license this Skill."
+        },
+        "migration_policy": "preserve existing local copy; package redistribution or automatic public install needs a verified package-wide license; separately retain named agent profiles"
+      },
+      "portable_paths": {
+        "figmirror/SKILL.md": [
+          "444c3472ddb7a4a931c7373bb6968c1708de8de26420fa9689a5ee4aa5e3006e"
+        ]
+      }
+    },
+    {
+      "id": "vivid-figure-skill",
+      "name": "vivid-figure-skill",
+      "role": "primary",
+      "family": "vivid-figure-skill",
+      "domains": [
+        "general",
+        "machine-learning",
+        "geospatial"
+      ],
+      "task_tags": [
+        "recipe-library",
+        "template-fidelity",
+        "new-plot",
+        "multi-panel",
+        "prediction",
+        "SHAP",
+        "spatial-data"
+      ],
+      "outputs": [
+        "Python-script",
+        "PNG",
+        "PDF",
+        "SVG"
+      ],
+      "when": "按真实数据和科学表达选择145个配方或3套组合模板，保留完整源码、图层、配色和统计口径做适配与实际成图检查。",
+      "avoid": "不是所有配方都属于结果只读；拟合、聚类、SEM等必须检查具体代码和授权。SHAP需真实特征及对应SHAP值，演示数据不可交付。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/vivid-illustration-skill/channels/vivid-figure-skill/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/vivid-illustration-skill/channels/vivid-figure-skill/SKILL.md": "c975ab68dda998209d46a8ea7ab225afa8d2f4b8a548ae58dec74e29e4dd6f00"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "choose",
+        "palette",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "../../figure-selection.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../template-fidelity.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../host-adapter.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../color-selection.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../original/drawing-guide.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../original/review-policy.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../original/resources/references/paper-figure.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../original/resources/assets/shared-scripts",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../catalog",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../templates",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../requirements.txt",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../LICENSE",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "get-recipe",
+          "entry_path": "../../original/resources/assets/shared-scripts/get_recipe.py",
+          "backend": "Python",
+          "input_kind": "selected_recipe_and_task_workspace",
+          "required_inputs": [
+            "stable --id (e.g. empirical.prediction_ci) or figure plan",
+            "--script destination or --scripts-dir",
+            "whole matching recipe registry and source bundle"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "source_extractor",
+          "outputs": [
+            "exact working Python source",
+            "source baseline and provenance"
+          ],
+          "constraints": [
+            "Initial bootstrap copies this helper into workspace _utils; do not execute inside installed Skill to write task outputs.",
+            "Source extraction is not plot execution and does not certify the selected recipe has no analysis.",
+            "Requires sibling template_sources.py and recipe_registry.json plus full recipe markdown and complete-template source assets."
+          ],
+          "source_sha256": "b399bf34c16afa7c43beb149c6072480c427ebed559929897fc4839c5d2808c4"
+        }
+      ],
+      "notes": "Local registry count independently read: 145 ordinary recipes. Three complete compositions are sem_violin_pearson, shap_dependence and shap_contribution. Package root is ../../ from this SKILL directory. Preserve whole parent package; do not install child alone. Local data-channel SKILL differs from public pin even though parent root matches; root hash alone cannot authorize replacement.",
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yjz211/vivid-illustration-skill",
+        "ref": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8",
+        "commit_date": "2026-11-22T04:03:29Z",
+        "skill_repository_path": "channels/vivid-figure-skill/SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/channels/vivid-figure-skill/SKILL.md",
+        "public_skill_sha256": "cae5157ec53dc2d2f0b1bc4d282444ae25fb7841d39124517512eabbb85d8fdc",
+        "license": {
+          "id": "Vivid Illustration Skill Personal Non-Commercial License 1.0",
+          "path": "LICENSE",
+          "url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/LICENSE",
+          "sha256": "22398fdf34a77dac7cfbc423bb81813684be8abcd0757cefe3f6831d08fa93cc",
+          "notes": "Personal non-commercial use only. LICENSE prohibits modification, derivatives, secondary development and redistribution without prior written permission, except a private backup copy. Third-party asset/font licenses remain separate."
+        },
+        "migration_policy": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices"
+      },
+      "portable_paths": {
+        "vivid-illustration-skill/channels/vivid-figure-skill/SKILL.md": [
+          "c975ab68dda998209d46a8ea7ab225afa8d2f4b8a548ae58dec74e29e4dd6f00"
+        ]
+      }
+    },
+    {
+      "id": "vivid-architecture-diagram-skill",
+      "name": "vivid-architecture-diagram-skill",
+      "role": "primary",
+      "family": "vivid-architecture-diagram-skill",
+      "domains": [
+        "general",
+        "machine-learning"
+      ],
+      "task_tags": [
+        "architecture",
+        "method-framework",
+        "SVG-source-edit",
+        "A-B-candidates",
+        "editable-PPTX",
+        "diagram-export"
+      ],
+      "outputs": [
+        "SVG",
+        "PNG",
+        "PDF",
+        "PPTX",
+        "font-bundle",
+        "structure-parts-manifest"
+      ],
+      "when": "以实际SVG资产适配系统/模型/技术路线；新文件任务独立A/B候选、实际验收、作者选定后交同版可编辑PPTX/SVG/PDF。",
+      "avoid": "不将原资产拓扑/示例曲线当当前事实；已有图修改不重启A/B；网页工作台仍为单候选，不能宣称支持文件型双候选调度。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/vivid-illustration-skill/channels/vivid-architecture-diagram-skill/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/vivid-illustration-skill/channels/vivid-architecture-diagram-skill/SKILL.md": "07452487eb0f3b6bca6933fe027fa61c024d47363240216279c1795c5553b5ad"
+      },
+      "intents": [
+        "diagram",
+        "create",
+        "edit",
+        "choose",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../../architecture/WORKFLOW.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../architecture/COMMON.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../architecture/catalog.json",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../architecture/lib",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../architecture/fonts",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../architecture/PPTX.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../architecture/ATTRIBUTION.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../scripts/prepare_architecture.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../scripts/render_architecture.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../scripts/export_architecture_pptx.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../scripts/pptx_runtime",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../original/resources/assets/shared-scripts/vivid_config.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../original/resources/assets/shared-scripts/palettes.json",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../requirements-architecture.txt",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../LICENSE",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "render-architecture",
+          "entry_path": "../../scripts/render_architecture.py",
+          "backend": "Python",
+          "input_kind": "authored_SVG_and_local_font_resources",
+          "required_inputs": [
+            "authored local SVG path",
+            "Playwright Chromium",
+            "PyMuPDF and actual fonts",
+            "explicit final physical display width"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "render_and_geometry_QA",
+          "outputs": [
+            "PNG",
+            "PDF",
+            "checks.json",
+            "geometry.json",
+            "conditional fonts.json"
+          ],
+          "constraints": [
+            "Uses browser pixels and measured bounds; does not certify scientific semantics or visual fidelity.",
+            "PNG/PDF are outputs, SVG is editable source; Python here orchestrates assets/render/export, not quantitative data plotting.",
+            "Editable PPTX is a separate exporter; actual Office save/reopen is an additional environment-dependent verification."
+          ],
+          "source_sha256": "edd8e9c49e8a4a7de847391d56ac2d08d5976632f64c130a0e1aa40ee3977d3f"
+        }
+      ],
+      "notes": "backends=[] because the primary path edits native SVG assets rather than a quantitative language backend; Python helper entry is separately typed. Draw.io/TikZ/HTML/Mermaid are conditional alternative routes, not asserted as independently verified backends by this card. Local architecture catalog count independently read: 196. Parent package, sources, fonts and attribution must travel together.",
+      "provenance_review": {
+        "status": "verified_exact_skill",
+        "repository": "https://github.com/yjz211/vivid-illustration-skill",
+        "ref": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8",
+        "commit_date": "2026-11-22T04:03:29Z",
+        "skill_repository_path": "channels/vivid-architecture-diagram-skill/SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/channels/vivid-architecture-diagram-skill/SKILL.md",
+        "public_skill_sha256": "07452487eb0f3b6bca6933fe027fa61c024d47363240216279c1795c5553b5ad",
+        "license": {
+          "id": "Vivid Illustration Skill Personal Non-Commercial License 1.0",
+          "path": "LICENSE",
+          "url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/LICENSE",
+          "sha256": "22398fdf34a77dac7cfbc423bb81813684be8abcd0757cefe3f6831d08fa93cc",
+          "notes": "Personal non-commercial use only. LICENSE prohibits modification, derivatives, secondary development and redistribution without prior written permission, except a private backup copy. Third-party asset/font licenses remain separate."
+        },
+        "migration_policy": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices"
+      },
+      "portable_paths": {
+        "vivid-illustration-skill/channels/vivid-architecture-diagram-skill/SKILL.md": [
+          "07452487eb0f3b6bca6933fe027fa61c024d47363240216279c1795c5553b5ad"
+        ]
+      }
+    },
+    {
+      "id": "vivid-illustration-skill",
+      "name": "vivid-illustration-skill",
+      "role": "helper",
+      "family": "vivid-illustration-skill",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "data-vs-diagram-routing",
+        "figure-set-plan",
+        "mixed-figure-set"
+      ],
+      "outputs": [
+        "FIGURE_PLAN",
+        "FIGURE_MANIFEST",
+        "child-skill-handoff"
+      ],
+      "when": "区分数值证据与对象关系，混合/完整图集规划后分派到数据图或架构图通道。",
+      "avoid": "本入口只识别任务与分派；不能据父入口声称所有脚本或子通道均已适配新服务器。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/vivid-illustration-skill/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/vivid-illustration-skill/SKILL.md": "126d4400c7b4de351329284576539f4cf0c51f6b39f8c8ac0010c8cef881779f"
+      },
+      "intents": [
+        "choose"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "channels/vivid-figure-skill/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "channels/vivid-architecture-diagram-skill/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "original/upstream-planning.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "original/resources/ENTRYPOINT.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "docs/INSTALL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Only install one complete parent package; nested entries refer to it rather than duplicating resources. Root SKILL matches public pin, but local data-channel SKILL does not; preserve local custom package. Do not copy installed .venv to a new server; recreate only the selected route environment under actual authorization.",
+      "provenance_review": {
+        "status": "verified_exact_skill",
+        "repository": "https://github.com/yjz211/vivid-illustration-skill",
+        "ref": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8",
+        "commit_date": "2026-11-22T04:03:29Z",
+        "skill_repository_path": "SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/SKILL.md",
+        "public_skill_sha256": "126d4400c7b4de351329284576539f4cf0c51f6b39f8c8ac0010c8cef881779f",
+        "license": {
+          "id": "Vivid Illustration Skill Personal Non-Commercial License 1.0",
+          "path": "LICENSE",
+          "url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/LICENSE",
+          "sha256": "22398fdf34a77dac7cfbc423bb81813684be8abcd0757cefe3f6831d08fa93cc",
+          "notes": "Personal non-commercial use only. LICENSE prohibits modification, derivatives, secondary development and redistribution without prior written permission, except a private backup copy. Third-party asset/font licenses remain separate."
+        },
+        "migration_policy": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices"
+      },
+      "portable_paths": {
+        "vivid-illustration-skill/SKILL.md": [
+          "126d4400c7b4de351329284576539f4cf0c51f6b39f8c8ac0010c8cef881779f"
+        ]
+      }
+    },
+    {
+      "id": "paper-illustration-image2",
+      "name": "paper-illustration-image2",
+      "role": "primary",
+      "family": "paper-illustration-image2",
+      "domains": [
+        "scientific-schematic",
+        "method-architecture",
+        "general"
+      ],
+      "task_tags": [
+        "architecture",
+        "host-dependent",
+        "image-generation",
+        "raster",
+        "schematic",
+        "workflow-illustration"
+      ],
+      "outputs": [
+        "PNG",
+        "LaTeX-include",
+        "review-log"
+      ],
+      "when": "作者明确需要方法/架构/概念的栅格科研示意图，且原生图像生成服务已实际确认可用。",
+      "avoid": "统计数据图、精确数值编码、要求原生矢量可编辑的拓扑图；不得用 shell/Python 伪造 imageGeneration 回执。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/paper-illustration-image2/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/paper-illustration-image2/SKILL.md": "ed99bfb0e1a98b3acf17d00178bb03e4e5d8775ab737141a6b59a0549765a726"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../shared-references/review-tracing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/paper_illustration_image2.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../shared-references/integration-contract.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-1",
+          "entry_path": "scripts/paper_illustration_image2.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "PNG",
+            "LaTeX-include",
+            "review-log"
+          ],
+          "constraints": [
+            "Verified argparse subcommands by reading code. preflight only invokes Codex app-server ping; it does not demonstrate imageGeneration capability."
+          ],
+          "source_sha256": "bc97f5b1ae14ffaff10c24240b6e93f3c1282ffd340d4756ea80477649f32890"
+        }
+      ],
+      "notes": "Local SKILL differs from both pinned mainline and Codex mirror. Do not silently overwrite it from upstream or claim a reproducible exact reinstall from the upstream commit alone. Helper is present; bridge/service is a separate dependency. app-server ping and PNG signature checks do not prove native image origin or publication quality. 1–10 visual scores and target 9 are heuristic reviewer opinions, not objective aesthetic certification. Output is raster PNG; a LaTeX include is not an editable vector reconstruction.",
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-illustration-image2/SKILL.md",
+        "upstream_skill_sha256": "b259aef1df0780f95c9103c4739d80829b52bcc8d5ad581c46f66749c289912f",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "paper-illustration-image2/SKILL.md": [
+          "ed99bfb0e1a98b3acf17d00178bb03e4e5d8775ab737141a6b59a0549765a726"
+        ]
+      }
+    },
+    {
+      "id": "paper-poster-html",
+      "name": "paper-poster-html",
+      "role": "reference",
+      "family": "paper-poster-html",
+      "domains": [
+        "academic-presentations",
+        "conference-poster"
+      ],
+      "task_tags": [
+        "composite-deliverable",
+        "figure-provenance",
+        "layout",
+        "poster",
+        "print"
+      ],
+      "outputs": [
+        "HTML",
+        "PDF",
+        "GATE_REPORT.json"
+      ],
+      "when": "研究会议海报的版式、真实论文图件组合和打印交付。",
+      "avoid": "独立统计图主绘图器；缺 gate 脚本时不得临时编造替代 gate 并宣称 print verified。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/paper-poster-html/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/paper-poster-html/SKILL.md": "7d9e3dfce9f84e037718c48909a438916adfa178043eea546e5caea213111cfe"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "qa",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../shared-references/review-tracing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_gates.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/poster_check.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/render_preview.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/preprocess_figures.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "templates",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "NOTICE.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSES/posterly-MIT.txt",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Local SKILL differs from both pinned mainline and Codex mirror. Do not silently overwrite it from upstream or claim a reproducible exact reinstall from the upstream commit alone. Local directory contains only SKILL.md. Required scripts/templates/NOTICE are absent, so final poster pipeline is blocked, not quality-failed or author-rejected. Two-hue discipline is this poster workflow policy, not a universal scientific figure aesthetic rule.",
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-poster-html/SKILL.md",
+        "upstream_skill_sha256": "7b05cbaa334e59bb9ac3ea290d91e2ccc96eef3f1deb3e8f70fcc310be4a6d13",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed",
+        "third_party_notice_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/paper-poster-html/NOTICE.md",
+        "third_party_license": "posterly MIT; preserve NOTICE and LICENSES/posterly-MIT.txt from mainline owner"
+      },
+      "portable_paths": {
+        "paper-poster-html/SKILL.md": [
+          "7d9e3dfce9f84e037718c48909a438916adfa178043eea546e5caea213111cfe"
+        ]
+      }
+    },
+    {
+      "id": "paper-slides",
+      "name": "paper-slides",
+      "role": "reference",
+      "family": "paper-slides",
+      "domains": [
+        "academic-presentations",
+        "conference-talk"
+      ],
+      "task_tags": [
+        "beamer",
+        "pptx",
+        "slides",
+        "speaker-notes"
+      ],
+      "outputs": [
+        "LaTeX",
+        "PDF",
+        "PPTX",
+        "speaker-notes",
+        "talk-script"
+      ],
+      "when": "从已完成论文构建汇报幻灯片和演讲稿，作为图件组合的下游能力。",
+      "avoid": "单张论文数据图；不得把幻灯片导出承诺当成已附带通用 PPTX 生成器。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/paper-slides/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/paper-slides/SKILL.md": "19f19bcec2a015c48fd725e2fc8ee224e1c589bdf0350af288cb2df7df13c90b"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "qa",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../shared-references/review-tracing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "generate_pptx.py",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Local SKILL differs from both pinned mainline and Codex mirror. Do not silently overwrite it from upstream or claim a reproducible exact reinstall from the upstream commit alone. Only SKILL.md is bundled locally; generation code is authored per task. Beamer requires LaTeX; PPTX export is explicitly conditional on python-pptx. Deck generation is not a new statistical analysis.",
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-slides/SKILL.md",
+        "upstream_skill_sha256": "2874fc750a60e847f15e19b2cfd4626687c5aeb2c0042e3bc08da0c634042daf",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "paper-slides/SKILL.md": [
+          "19f19bcec2a015c48fd725e2fc8ee224e1c589bdf0350af288cb2df7df13c90b"
+        ]
+      }
+    },
+    {
+      "id": "paper-talk",
+      "name": "paper-talk",
+      "role": "reference",
+      "family": "paper-talk",
+      "domains": [
+        "academic-presentations",
+        "conference-talk"
+      ],
+      "task_tags": [
+        "assurance",
+        "citation-audit",
+        "claim-audit",
+        "slides",
+        "talk-pipeline"
+      ],
+      "outputs": [
+        "PDF",
+        "PPTX",
+        "talk-script",
+        "audit-JSON",
+        "assurance-report"
+      ],
+      "when": "作者请求完整学术报告产物，包含幻灯片、精修、内容/引文/匿名性审查。",
+      "avoid": "当作单张图绘制器；未审查或环境阻塞不能自动降格为 PASS。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/paper-talk/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/paper-talk/SKILL.md": "5d55889df72fef0f1f9c11057d82e1200a33ea7ba8d54163fef413b0f5e08c4a"
+      },
+      "intents": [
+        "create",
+        "qa",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../shared-references/review-tracing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../paper-slides/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../slides-polish/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../citation-audit/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../paper-claim-audit/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../shared-references/assurance-contract.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Local SKILL differs from both pinned mainline and Codex mirror. Do not silently overwrite it from upstream or claim a reproducible exact reinstall from the upstream commit alone. Full workflow has several independent tool/model prerequisites; presence of sub-skill files does not establish their service availability. conference-ready is a workflow assurance label, not a conference acceptance claim.",
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-talk/SKILL.md",
+        "upstream_skill_sha256": "92010297a6bf7295c6128b8fc17a10390eada5c23de3721a50cd3c05aa61e69c",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "paper-talk/SKILL.md": [
+          "5d55889df72fef0f1f9c11057d82e1200a33ea7ba8d54163fef413b0f5e08c4a"
+        ]
+      }
+    },
+    {
+      "id": "slides-polish",
+      "name": "slides-polish",
+      "role": "reference",
+      "family": "slides-polish",
+      "domains": [
+        "academic-presentations"
+      ],
+      "task_tags": [
+        "content-locked",
+        "layout",
+        "slides",
+        "typography",
+        "visual-review"
+      ],
+      "outputs": [
+        "PPTX",
+        "PDF",
+        "polish-changelog",
+        "review-traces"
+      ],
+      "when": "已有 PPTX/Beamer 和明确参考 PDF，需要逐页布局与字体精修。",
+      "avoid": "重写结论、数值、引文、图件或公式内容；缺参考或页图不能声称完成逐页视觉验收。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/slides-polish/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/slides-polish/SKILL.md": "6c61a3d9885916a2151a8c1b20df52c491d1b859d176f206f0392559b2b816f6"
+      },
+      "intents": [
+        "edit",
+        "qa",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../shared-references/review-tracing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../shared-references/reviewer-routing.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../shared-references/reviewer-independence.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Local SKILL differs from both pinned mainline and Codex mirror. Do not silently overwrite it from upstream or claim a reproducible exact reinstall from the upstream commit alone. Only SKILL.md bundled. Fixed model and spawn_agent assumptions require runtime adaptation; model-name text is not availability evidence. Layout only; original, notes and scientific contents must remain unchanged.",
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/slides-polish/SKILL.md",
+        "upstream_skill_sha256": "e496783d0ba09233ffccf9cce4bb933f62523989746120a52861078d7f453b8d",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "slides-polish/SKILL.md": [
+          "6c61a3d9885916a2151a8c1b20df52c491d1b859d176f206f0392559b2b816f6"
+        ]
+      }
+    },
+    {
+      "id": "nature-paper2ppt",
+      "name": "nature-paper2ppt",
+      "role": "reference",
+      "family": "nature-paper2ppt",
+      "domains": [
+        "academic-presentations",
+        "general"
+      ],
+      "task_tags": [
+        "figure-assets",
+        "narrative",
+        "paper-to-pptx",
+        "slides",
+        "terminology"
+      ],
+      "outputs": [
+        "PPTX",
+        "QA-report",
+        "asset-manifest"
+      ],
+      "when": "论文或研究笔记转中文学术 PPTX，继承来源图件、术语及演讲备注。",
+      "avoid": "统计图主渲染器；结构 QA 不能替代真实幻灯片像素验收。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/nature-paper2ppt/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/nature-paper2ppt/SKILL.md": "a8d0fd14ca0863602cfc76305467d0f5a6ac2c104abedd7f7e86dfcf46bf04cf"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "qa",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "manifest.yaml",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../nature-shared/core/terminology-ledger.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "static/core/principles.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "static/core/toolchain.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "static/core/workflow.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "static/core/output-and-quality.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "static/fragments/paper_type",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/self-review.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/audit_pptx_quality.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/figure-assets.md",
+          "required": false,
+          "notes": "on-demand manifest reference"
+        },
+        {
+          "path": "references/design-and-layout.md",
+          "required": false,
+          "notes": "on-demand manifest reference"
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-2",
+          "entry_path": "scripts/audit_pptx_quality.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "PPTX",
+            "QA-report",
+            "asset-manifest"
+          ],
+          "constraints": [
+            "Stdlib zip/XML package audit; flags structure, text density and bounds; no rendering engine bundled."
+          ],
+          "source_sha256": "019601dd790975e1cfac7fde5d97519dc6a3316f39033e1853d3ae42e0fff513"
+        }
+      ],
+      "notes": "Rendering via LibreOffice is optional in source; if unavailable record rendered-preview QA skipped, not passed. New-server installation must include nature-shared and selected manifest fragments, not only this directory.",
+      "provenance_review": {
+        "repository_url": "https://github.com/Yuan1z0825/nature-skills",
+        "commit": "3f036d8db022eadd1efb3058a432d69a3f3debad",
+        "skill_source_url": "https://github.com/Yuan1z0825/nature-skills/blob/3f036d8db022eadd1efb3058a432d69a3f3debad/skills/nature-paper2ppt/SKILL.md",
+        "upstream_skill_sha256": "a8d0fd14ca0863602cfc76305467d0f5a6ac2c104abedd7f7e86dfcf46bf04cf",
+        "license": "Apache-2.0",
+        "license_source_url": "https://github.com/Yuan1z0825/nature-skills/blob/3f036d8db022eadd1efb3058a432d69a3f3debad/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "nature-paper2ppt/SKILL.md": [
+          "a8d0fd14ca0863602cfc76305467d0f5a6ac2c104abedd7f7e86dfcf46bf04cf"
+        ]
+      }
+    },
+    {
+      "id": "sci-figure",
+      "name": "sci-figure",
+      "role": "reference",
+      "family": "sci-figure",
+      "domains": [
+        "paper-figure-extraction",
+        "general"
+      ],
+      "task_tags": [
+        "figure-extraction",
+        "pdf-crop",
+        "raster",
+        "source-assets",
+        "subfigure"
+      ],
+      "outputs": [
+        "PNG",
+        "JPEG",
+        "figure-metadata"
+      ],
+      "when": "从已有论文 PDF 取原图/子图作为参考或报告素材，保留来源和裁剪记录。",
+      "avoid": "把提取出的 PNG 当作从本项目数据重新绘制、原生矢量或可编辑图件。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/sci-figure/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/sci-figure/SKILL.md": "d459a19e524ed6c354ab03c278789cf8a020394a875ccf1f81b4b328a2f59b53"
+      },
+      "intents": [
+        "reference",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "setup.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "requirements.txt",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "sci_figure/cli.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "sci_figure/figure_extractor.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Local metadata disagrees on version (setup 2.0.0 vs _meta 1.0.0); content SHA is the reviewed identity. SKILL footer MIT/no-reproduction wording conflicts with AGPL module license. Preserve module LICENSE and clarify attribution before redistribution. Default Tesseract path needs executable availability; OCR failures can return entire figure, so extraction requires visual crop QA.",
+      "provenance_review": {
+        "repository_url": "https://github.com/ShZhao27208/Aut_Sci_Write",
+        "commit": "357766f90bd42f4f982d054be55c687c27202f22",
+        "skill_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-figure/SKILL.md",
+        "upstream_skill_sha256": "d459a19e524ed6c354ab03c278789cf8a020394a875ccf1f81b4b328a2f59b53",
+        "license": "AGPL-3.0-or-later per module LICENSE and setup.py; contradictory MIT footer in SKILL",
+        "license_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-figure/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "sci-figure/SKILL.md": [
+          "d459a19e524ed6c354ab03c278789cf8a020394a875ccf1f81b4b328a2f59b53"
+        ]
+      }
+    },
+    {
+      "id": "sci-html",
+      "name": "sci-html",
+      "role": "reference",
+      "family": "sci-html",
+      "domains": [
+        "academic-presentations"
+      ],
+      "task_tags": [
+        "figure-assets",
+        "html-deck",
+        "offline-report",
+        "paper-to-html"
+      ],
+      "outputs": [
+        "HTML-directory",
+        "deck.json",
+        "CSS",
+        "JavaScript",
+        "asset-files"
+      ],
+      "when": "论文、Markdown/JSON、大纲或研究笔记转离线浏览器汇报。",
+      "avoid": "单张科研数据图的默认主路由；HTML 成功输出不等于页面已真实渲染验收。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/sci-html/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/sci-html/SKILL.md": "966b961de980d04ff46359c301d8b578ccaaf60a6d50467e495995ead10120ad"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "pyproject.toml",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/generate_html_deck.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "src/sci_html",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "templates",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "themes",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../sci-figure/sci_figure/figure_extractor.py",
+          "required": true,
+          "notes": "PDF figure extraction"
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-1",
+          "entry_path": "scripts/generate_html_deck.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "HTML-directory",
+            "deck.json",
+            "CSS",
+            "JavaScript",
+            "asset-files"
+          ],
+          "constraints": [
+            "Source inspected; dependencies and actual outputs have not been tested."
+          ],
+          "source_sha256": "4af265dc4ce415ab1c25d4bc25b8a66e4503a0ff3f0f9505b5ccb54dafbfd6f4"
+        },
+        {
+          "id": "inspected-entry-2",
+          "entry_path": "scripts/generate_html_deck.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "HTML-directory",
+            "deck.json",
+            "CSS",
+            "JavaScript",
+            "asset-files"
+          ],
+          "constraints": [
+            "paper_pipeline imports installed sci_figure at runtime. Contrary to SKILL wording it is not fully bundled in this module."
+          ],
+          "source_sha256": "4af265dc4ce415ab1c25d4bc25b8a66e4503a0ff3f0f9505b5ccb54dafbfd6f4"
+        }
+      ],
+      "notes": "Core generation is stdlib/offline. PDF paper workflow requires extraction dependencies; sci-figure is imported externally, not bundled. CLI still contains hidden --single-file, but SKILL contract requires directory output. No paid API required in reviewed generation/PDF code. No rendered browser smoke test was run.",
+      "provenance_review": {
+        "repository_url": "https://github.com/ShZhao27208/Aut_Sci_Write",
+        "commit": "357766f90bd42f4f982d054be55c687c27202f22",
+        "skill_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-html/SKILL.md",
+        "upstream_skill_sha256": "966b961de980d04ff46359c301d8b578ccaaf60a6d50467e495995ead10120ad",
+        "license": "MIT core; PDF path requires separately installed AGPL-3.0-or-later sci-figure and PyMuPDF licensing",
+        "license_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-html/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "sci-html/SKILL.md": [
+          "966b961de980d04ff46359c301d8b578ccaaf60a6d50467e495995ead10120ad"
+        ]
+      }
+    },
+    {
+      "id": "sci-ppt",
+      "name": "sci-ppt",
+      "role": "reference",
+      "family": "sci-ppt",
+      "domains": [
+        "academic-presentations"
+      ],
+      "task_tags": [
+        "figure-extraction",
+        "formula-rendering",
+        "paper-to-ppt",
+        "pptx"
+      ],
+      "outputs": [
+        "PPTX",
+        "formula-PNG",
+        "extracted-figure-assets"
+      ],
+      "when": "PDF 或结构化提纲生成可编辑学术 PowerPoint。",
+      "avoid": "统计分析、数值重估；不能把本地图件打包当作投影可读性或全矢量验收。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/sci-ppt/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/sci-ppt/SKILL.md": "72af5a87e6aefdcc92b3c0547c56c6fe0f5abb98f927e18b91fd7869482a8e61"
+      },
+      "intents": [
+        "create",
+        "edit",
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "pyproject.toml",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "requirements.txt",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "LICENSE",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "src/aut_sci_ppt/__init__.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "src/aut_sci_ppt/paper_workflow.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "src/aut_sci_ppt/generator/formula_renderer.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "SKILL says formula rendering requires network, but code tries local pdflatex/poppler first; declare this conditional fallback accurately. Default local PDF workflow requires no API key; optional AI routes must be separately authorized and configured. Native deck shapes coexist with raster formulas/extracted figures.",
+      "provenance_review": {
+        "repository_url": "https://github.com/ShZhao27208/Aut_Sci_Write",
+        "commit": "357766f90bd42f4f982d054be55c687c27202f22",
+        "skill_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-ppt/SKILL.md",
+        "upstream_skill_sha256": "72af5a87e6aefdcc92b3c0547c56c6fe0f5abb98f927e18b91fd7869482a8e61",
+        "license": "MIT module; PyMuPDF and optional dependencies have separate terms",
+        "license_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-ppt/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "sci-ppt/SKILL.md": [
+          "72af5a87e6aefdcc92b3c0547c56c6fe0f5abb98f927e18b91fd7869482a8e61"
+        ]
+      }
+    },
+    {
+      "id": "show-me",
+      "name": "show-me",
+      "role": "reference",
+      "family": "show-me",
+      "domains": [
+        "technical-explanation",
+        "software-architecture"
+      ],
+      "task_tags": [
+        "diagram",
+        "explain",
+        "html",
+        "manual-only"
+      ],
+      "outputs": [
+        "Markdown",
+        "Mermaid",
+        "HTML"
+      ],
+      "when": "作者明确调用，解释当前主题/代码结构，作为说明性参考。",
+      "avoid": "不自动加入论文绘图提案池；尊重 disable-model-invocation=true。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/show-me/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/show-me/SKILL.md": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100"
+      },
+      "intents": [
+        "reference",
+        "create"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "agents/openai.yaml",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Source uses Bash(open ...) for HTML presentation, which needs a platform adapter on headless Linux. No bundled renderer or statistical plotting contract; explanatory diagrams only.",
+      "provenance_review": {
+        "repository_url": "https://github.com/humanlayer/skills",
+        "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+        "skill_source_url": "https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md",
+        "upstream_skill_sha256": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100",
+        "license": "MIT",
+        "license_source_url": "https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      },
+      "portable_paths": {
+        "show-me/SKILL.md": [
+          "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100"
+        ]
+      }
+    },
+    {
+      "id": "visualize",
+      "name": "visualize",
+      "role": "reference",
+      "family": "visualize",
+      "domains": [
+        "interactive-explanation",
+        "data-exploration"
+      ],
+      "task_tags": [
+        "host-adapter",
+        "inline",
+        "interactive",
+        "not-static-scientific-figures",
+        "proprietary"
+      ],
+      "outputs": [
+        "inline-HTML-fragment",
+        "standalone-HTML-on-request"
+      ],
+      "when": "仅在兼容 Codex 宿主中交互解释、探索或预览；普通科研静态图转交标准绘图库。",
+      "avoid": "把专有插件文件复制到普通服务器并承诺 Codex 内嵌显示；把 HTML 片段当作期刊静态图交付。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/plugins/cache/openai-bundled/visualize/1.0.114/skills/visualize/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/plugins/cache/openai-bundled/visualize/1.0.114/skills/visualize/SKILL.md": "4a24dd004e9a255b96ef03bfc854e0f0f74a0d8d9e7166b0f880658b47d8e7bb"
+      },
+      "intents": [
+        "reference",
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "scripts/render.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "assets/visualize.html",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "assets/standalone-host-bridge.js",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "charts/instructions.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "charts/public-api.d.ts",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../.codex-plugin/plugin.json",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-2",
+          "entry_path": "scripts/render.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "inline-HTML-fragment",
+            "standalone-HTML-on-request"
+          ],
+          "constraints": [
+            "Standalone wrapper/export path; inspectable source, not a license grant to redistribute the plugin."
+          ],
+          "source_sha256": "9a735762742beccf9f85c1f48664c2cfbe9305d411b9a87d33bc124028c8341a"
+        }
+      ],
+      "notes": "Installing SKILL alone does not provide the host content renderer, theme, component runtime or window.openai interactions. Export wrapper offers a standalone path, but host-only interactions must be replaced and proprietary installation/distribution terms respected. App/plugin metadata is not evidence that the remote host feature is live or tested.",
+      "provenance_review": {
+        "publisher": "OpenAI",
+        "plugin_version": "1.0.114",
+        "license": "Proprietary",
+        "homepage_url": "https://openai.com/",
+        "support_url": "https://help.openai.com/",
+        "repository_url": null,
+        "commit": null,
+        "verification": "local official bundled plugin metadata read; public repository path could not be fetched and is not asserted"
+      },
+      "portable_paths": {
+        "openai-bundled/visualize/1.0.114/skills/visualize/SKILL.md": [
+          "4a24dd004e9a255b96ef03bfc854e0f0f74a0d8d9e7166b0f880658b47d8e7bb"
+        ]
+      }
+    },
+    {
+      "id": "visualize-network-congestion-heatmap",
+      "name": "visualize-network-congestion-heatmap",
+      "role": "primary",
+      "family": "visualize-network-congestion-heatmap",
+      "domains": [
+        "transportation",
+        "traffic-simulation",
+        "SUMO"
+      ],
+      "task_tags": [
+        "congestion",
+        "edgeData",
+        "fixed-color-scale",
+        "network",
+        "spatial-heatmap"
+      ],
+      "outputs": [
+        "PNG",
+        "per-interval-XML",
+        "numeric-hotspot-check"
+      ],
+      "when": "已有 SUMO network 与 edgeData，按实际网络几何生成拥堵热图并核对原数值。",
+      "avoid": "把缺失指标的默认颜色当成真实拥堵；不得为改善画面擅自改实际网络几何或重跑仿真。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/visualize-network-congestion-heatmap/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/visualize-network-congestion-heatmap/SKILL.md": "247ae6d88c06ea3c5f09153e8b5a9eb528ebf60911ea6771f2d3ea036df2bbbd"
+      },
+      "intents": [
+        "create",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/render_congestion_heatmaps.sh",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/split_intervals.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/verify_hotspot.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-1",
+          "entry_path": "scripts/render_congestion_heatmaps.sh",
+          "backend": "Shell",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "shell_script",
+          "outputs": [
+            "PNG",
+            "per-interval-XML",
+            "numeric-hotspot-check"
+          ],
+          "constraints": [
+            "Source inspected; dependencies and actual outputs have not been tested."
+          ],
+          "source_sha256": "dc403e1c85c86208c1d1afa67287aabf5460f47dc5996c7ed638f910f2837147"
+        },
+        {
+          "id": "inspected-entry-2",
+          "entry_path": "scripts/verify_hotspot.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "PNG",
+            "per-interval-XML",
+            "numeric-hotspot-check"
+          ],
+          "constraints": [
+            "Source inspected; dependencies and actual outputs have not been tested."
+          ],
+          "source_sha256": "cc61b28e49345946ae24bb51d45ad77ea282ad32d9953013e817860a7b97ead4"
+        }
+      ],
+      "notes": "SUMO_HOME is unset and sumo is absent from PATH in this environment. No third-party plotting/simulation code was executed; runtime is untested, not author-rejected. Plot-only pathway consumes existing results; collecting missing edgeData requires a separately approved simulation workflow. Metric normalization and fixed color breaks affect interpretation; preserve metric/breaks across candidate comparisons. Numeric ranking is a cross-check, not proof of causal bottleneck identification. Bundled shell helper recommends speedRelative in older comments while SKILL warns about mixed-speed confounding; review metric choice rather than treating helper defaults as universal.",
+      "provenance_review": {
+        "skill_repository_url": null,
+        "commit": null,
+        "license": "unknown for local SKILL/helper bundle",
+        "verification": "local SKILL and scripts inspected; exact-name web searches did not establish authoritative skill upstream",
+        "backend_docs_url": "https://sumo.dlr.de/docs/Tools/Visualization.html",
+        "backend_repository_url": "https://github.com/eclipse-sumo/sumo",
+        "backend_license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
+        "backend_license_note": "SUMO root LICENSE read as EPL-2.0; this is not a license grant for the local skill bundle. Backend version not pinned/tested in this review."
+      },
+      "portable_paths": {
+        "visualize-network-congestion-heatmap/SKILL.md": [
+          "247ae6d88c06ea3c5f09153e8b5a9eb528ebf60911ea6771f2d3ea036df2bbbd"
+        ]
+      }
+    },
+    {
+      "id": "visualize-trajectories-and-timeseries",
+      "name": "visualize-trajectories-and-timeseries",
+      "role": "primary",
+      "family": "visualize-trajectories-and-timeseries",
+      "domains": [
+        "transportation",
+        "traffic-simulation",
+        "SUMO"
+      ],
+      "task_tags": [
+        "FCD",
+        "signal-overlay",
+        "time-space",
+        "timeseries",
+        "trajectory"
+      ],
+      "outputs": [
+        "PNG",
+        "signal-window-JSON"
+      ],
+      "when": "从已有 SUMO FCD/summary 绘制轨迹、时空图或时间序列；信号窗口可由已接受记录提供。",
+      "avoid": "把带 TraCI 的抽取脚本当作只读绘图；曲线路线不可用 x/y 代替沿程距离；不得把案例采样阈值当成所有仿真的定律。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/visualize-trajectories-and-timeseries/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/visualize-trajectories-and-timeseries/SKILL.md": "44757d991aced8620e0ef591cce163a1222ff7f99efcfa69d7155754d117b4ad"
+      },
+      "intents": [
+        "create",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/plot_annotated_timespace.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/extract_green_windows.py",
+          "required": false,
+          "notes": "new signal-window simulation"
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-2",
+          "entry_path": "scripts/plot_annotated_timespace.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "PNG",
+            "signal-window-JSON"
+          ],
+          "constraints": [
+            "Source inspected; dependencies and actual outputs have not been tested."
+          ],
+          "source_sha256": "b643f5728dda067d7772777f122eda1c595c488164d0922a10a8e7849b51217d"
+        },
+        {
+          "id": "inspected-entry-3",
+          "entry_path": "scripts/extract_green_windows.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "refit_or_test",
+          "source_kind": "python_cli",
+          "outputs": [
+            "PNG",
+            "signal-window-JSON"
+          ],
+          "constraints": [
+            "Starts SUMO simulation; require separate analysis/data-generation authorization. Do not invoke automatically for figure-only request."
+          ],
+          "source_sha256": "27f86856f25b9bcf2aade583da69364eb6295ef41b6cc3a12e410de8163ff2f7"
+        }
+      ],
+      "notes": "SUMO_HOME is unset and sumo is absent from PATH in this environment. No third-party plotting/simulation code was executed; runtime is untested, not author-rejected. User-authorized plot-only dispatch should select existing FCD/summary inputs and exclude the simulation-producing branch. Scientific differences require same-run numerical cross-check; visual green-wave pattern alone is not effect estimation.",
+      "provenance_review": {
+        "skill_repository_url": null,
+        "commit": null,
+        "license": "unknown for local SKILL/helper bundle",
+        "verification": "local SKILL and scripts inspected; exact-name web searches did not establish authoritative skill upstream",
+        "backend_docs_url": "https://sumo.dlr.de/docs/Tools/Visualization.html",
+        "backend_repository_url": "https://github.com/eclipse-sumo/sumo",
+        "backend_license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
+        "backend_license_note": "SUMO root LICENSE read as EPL-2.0; this is not a license grant for the local skill bundle. Backend version not pinned/tested in this review."
+      },
+      "portable_paths": {
+        "visualize-trajectories-and-timeseries/SKILL.md": [
+          "44757d991aced8620e0ef591cce163a1222ff7f99efcfa69d7155754d117b4ad"
+        ]
+      }
+    },
+    {
+      "id": "publish-georeferenced-and-animated-results",
+      "name": "publish-georeferenced-and-animated-results",
+      "role": "primary",
+      "family": "publish-georeferenced-and-animated-results",
+      "domains": [
+        "transportation",
+        "traffic-simulation",
+        "SUMO"
+      ],
+      "task_tags": [
+        "FCD",
+        "WGS84",
+        "animation",
+        "geojson",
+        "georeference",
+        "headless",
+        "map"
+      ],
+      "outputs": [
+        "GeoJSON",
+        "local-ENU-JSON",
+        "MP4/GIF (recipe only)",
+        "HTML map (recipe only)"
+      ],
+      "when": "从已完成 SUMO 输出做地理坐标图层、地图及动画交付；明确区分附带代码和需项目实现的动画配方。",
+      "avoid": "无投影时伪造 WGS84；不把局部米制坐标包成 RFC 7946 合规 GeoJSON；不把外部 episodic-memory 的测量数字算成本机已验证性能。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/publish-georeferenced-and-animated-results/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/publish-georeferenced-and-animated-results/SKILL.md": "07a7260ccc8e37661e4186c897d7838bc0ff624cd38978f45bdee0787ab35d7d"
+      },
+      "intents": [
+        "create",
+        "qa"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/sumo_geo.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "inspected-entry-1",
+          "entry_path": "scripts/sumo_geo.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "Inspect the selected entry contract and task-specific parameters in SKILL.md before execution."
+          ],
+          "analysis_effect": "none",
+          "source_kind": "python_cli",
+          "outputs": [
+            "GeoJSON",
+            "local-ENU-JSON",
+            "MP4/GIF (recipe only)",
+            "HTML map (recipe only)"
+          ],
+          "constraints": [
+            "CLI prints projection and OSM validation stats; it does not render animations or export the whole layer set."
+          ],
+          "source_sha256": "2162a078d1b8667fdff7abc36a9d6437b1656f8a6382afc6a2ccdda6e7bff3f4"
+        }
+      ],
+      "notes": "SUMO_HOME is unset and sumo is absent from PATH in this environment. No third-party plotting/simulation code was executed; runtime is untested, not author-rejected. Only sumo_geo.py is bundled. Full OSM/layers/animation/HTML viewer implementation points to an external episodic-memory path; no standalone animation command supplied. Unprojected local ENU data are not RFC 7946 WGS84 coordinates even if crs is omitted and metadata is added; clearly label a local-frame non-RFC artifact. Sampling thresholds, 6-decimal recommendation and frame timing are case-specific observations; calibrate to actual spatial/temporal scale. Fresh FCD collection, simulation reruns or wave-speed fitting are separate analysis_effect=refit_or_test tasks; default export consumes existing accepted inputs.",
+      "provenance_review": {
+        "skill_repository_url": null,
+        "commit": null,
+        "license": "unknown for local SKILL/helper bundle",
+        "verification": "local SKILL and scripts inspected; exact-name web searches did not establish authoritative skill upstream",
+        "backend_docs_url": "https://sumo.dlr.de/docs/Tools/Visualization.html",
+        "backend_repository_url": "https://github.com/eclipse-sumo/sumo",
+        "backend_license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
+        "backend_license_note": "SUMO root LICENSE read as EPL-2.0; this is not a license grant for the local skill bundle. Backend version not pinned/tested in this review."
+      },
+      "portable_paths": {
+        "publish-georeferenced-and-animated-results/SKILL.md": [
+          "07a7260ccc8e37661e4186c897d7838bc0ff624cd38978f45bdee0787ab35d7d"
+        ]
+      }
+    },
+    {
+      "id": "auto-inspire-paper-graphical-abstract",
+      "name": "auto-inspire-paper-graphical-abstract",
+      "role": "reference",
+      "family": "auto-inspire-paper-graphical-abstract",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "graphical-abstract",
+        "visual-abstract",
+        "evidence-to-layout"
+      ],
+      "outputs": [
+        "image-generation-plan",
+        "English-label-manifest",
+        "conditional-PNG-or-JPEG"
+      ],
+      "when": "科学摘要图的事实表、英文标签、布局、箭头证据与实际成图核查规则参考。",
+      "avoid": "无独立绘图脚本或固定宿主图像后端；不能用图像模型画精确数值点。确认方案或已有明确授权后才可在另行可用的宿主图像工具上执行。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-writing/skills/auto-inspire-paper-graphical-abstract/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-writing/skills/auto-inspire-paper-graphical-abstract/SKILL.md": "6081e78d941b0fb899fa00cb5250862050c3f17eb99d7de397a06e0421212fdb"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../../references/shared-rules.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../auto-inspire-paper-research-artifacts/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../../../00_版权声明与使用警示.md",
+          "required": false,
+          "notes": "linked parent authorization notice; absence is a packaging/licensing issue"
+        }
+      ],
+      "entry_points": [],
+      "notes": "Read complete SKILL. Directory contains SKILL.md only; no bundled executable template. Dedicated conceptual workflow does not establish a callable renderer on a new server. No original course PDF is required; document explicitly says it is not distributed.",
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false,
+          "local_notice": "SKILL.md distribution-notice"
+        },
+        "migration_policy": "retain complete authorized parent package, shared rules and notices; do not substitute a public same-name graphical-abstract prompt"
+      },
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-writing/skills/auto-inspire-paper-graphical-abstract/SKILL.md": [
+          "6081e78d941b0fb899fa00cb5250862050c3f17eb99d7de397a06e0421212fdb"
+        ],
+        "auto-inspire-paper-graphical-abstract/SKILL.md": [
+          "6081e78d941b0fb899fa00cb5250862050c3f17eb99d7de397a06e0421212fdb"
+        ]
+      }
+    },
+    {
+      "id": "auto-mover-graphical-abstract",
+      "name": "auto-mover-graphical-abstract",
+      "role": "reference",
+      "family": "auto-mover-graphical-abstract",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "graphical-abstract",
+        "visual-abstract",
+        "evidence-to-layout"
+      ],
+      "outputs": [
+        "image-generation-plan",
+        "English-label-manifest",
+        "conditional-PNG-or-JPEG"
+      ],
+      "when": "科学摘要图的事实表、英文标签、布局、箭头证据与实际成图核查规则参考。",
+      "avoid": "无独立绘图脚本或固定宿主图像后端；不能用图像模型画精确数值点。确认方案或已有明确授权后才可在另行可用的宿主图像工具上执行。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/auto-mover-skill/skills/auto-mover-writing/skills/auto-mover-graphical-abstract/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/auto-mover-skill/skills/auto-mover-writing/skills/auto-mover-graphical-abstract/SKILL.md": "56ba2650e25494610ff016cb9a19fe632f55d81b68c6bda299d33416117660d2"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [
+        {
+          "path": "../../references/shared-rules.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../auto-mover-artifacts/SKILL.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../../../00_版权声明与使用警示.md",
+          "required": false,
+          "notes": "linked parent authorization notice; absence is a packaging/licensing issue"
+        }
+      ],
+      "entry_points": [],
+      "notes": "Read complete SKILL. Directory contains SKILL.md only; no bundled executable template. Dedicated conceptual workflow does not establish a callable renderer on a new server. No original course PDF is required; document explicitly says it is not distributed.",
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false,
+          "local_notice": "SKILL.md distribution-notice"
+        },
+        "migration_policy": "retain complete authorized parent package, shared rules and notices; do not substitute a public same-name graphical-abstract prompt"
+      },
+      "portable_paths": {
+        "auto-mover-skill/skills/auto-mover-writing/skills/auto-mover-graphical-abstract/SKILL.md": [
+          "56ba2650e25494610ff016cb9a19fe632f55d81b68c6bda299d33416117660d2"
+        ],
+        "auto-mover-graphical-abstract/SKILL.md": [
+          "56ba2650e25494610ff016cb9a19fe632f55d81b68c6bda299d33416117660d2"
+        ]
+      }
+    },
+    {
+      "id": "auto-inspire-paper-research-artifacts",
+      "name": "auto-inspire-paper-research-artifacts",
+      "role": "reference",
+      "family": "auto-inspire-paper-research-artifacts",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "research-artifacts",
+        "data-figure-guidance",
+        "editable-presentation",
+        "evidence-workbook"
+      ],
+      "outputs": [
+        "figure-specification",
+        "conditional-figures",
+        "XLSX",
+        "PPTX",
+        "HTML"
+      ],
+      "when": "真实研究数据图、表格、PPT、交互解释的制作与验收约束参考。",
+      "avoid": "唯一内置脚本render_paper_reader.py是论文阅读HTML呈现，不是绘图入口；不得把网页模板当可执行科研图模板。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-writing/skills/auto-inspire-paper-research-artifacts/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/auto-inspire-skill/skills/auto-inspire-writing/skills/auto-inspire-paper-research-artifacts/SKILL.md": "3287503824e9673d81e263d6328ef9d0bc9b5dc671c7185409f2627b83e1ffd9"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R",
+        "Python"
+      ],
+      "languages": [
+        "R",
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "../../references/shared-rules.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../references/dependencies.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../auto-inspire-paper-graphical-abstract/SKILL.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Quantitative figure instructions explicitly name R/ggplot2 and Python/Matplotlib but provide no independent figure renderer. Preserve units, sample/replicate meaning and uncertainty. Existing results do not authorize a fresh analysis. Parent package authorization and protected authored figures remain applicable.",
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false
+        },
+        "migration_policy": "preserve complete locally authorized package; no public same-name replacement"
+      },
+      "portable_paths": {
+        "auto-inspire-skill/skills/auto-inspire-writing/skills/auto-inspire-paper-research-artifacts/SKILL.md": [
+          "3287503824e9673d81e263d6328ef9d0bc9b5dc671c7185409f2627b83e1ffd9"
+        ],
+        "auto-inspire-paper-research-artifacts/SKILL.md": [
+          "3287503824e9673d81e263d6328ef9d0bc9b5dc671c7185409f2627b83e1ffd9"
+        ]
+      }
+    },
+    {
+      "id": "auto-mover-artifacts",
+      "name": "auto-mover-artifacts",
+      "role": "reference",
+      "family": "auto-mover-artifacts",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "research-artifacts",
+        "data-figure-guidance",
+        "editable-presentation",
+        "evidence-workbook"
+      ],
+      "outputs": [
+        "figure-specification",
+        "conditional-figures",
+        "XLSX",
+        "PPTX",
+        "HTML"
+      ],
+      "when": "真实研究数据图、表格、PPT、交互解释的制作与验收约束参考。",
+      "avoid": "唯一内置脚本render_paper_reader.py是论文阅读HTML呈现，不是绘图入口；不得把网页模板当可执行科研图模板。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/auto-mover-skill/skills/auto-mover-writing/skills/auto-mover-artifacts/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/auto-mover-skill/skills/auto-mover-writing/skills/auto-mover-artifacts/SKILL.md": "4542b1e4be6e053da0781fd7206f2b4c75fd19b840d57d74e8624d08f8d86efe"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R",
+        "Python"
+      ],
+      "languages": [
+        "R",
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "../../references/shared-rules.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../../references/dependencies.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../auto-mover-graphical-abstract/SKILL.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Quantitative figure instructions explicitly name R/ggplot2 and Python/Matplotlib but provide no independent figure renderer. Preserve units, sample/replicate meaning and uncertainty. Existing results do not authorize a fresh analysis. Parent package authorization and protected authored figures remain applicable.",
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false
+        },
+        "migration_policy": "preserve complete locally authorized package; no public same-name replacement"
+      },
+      "portable_paths": {
+        "auto-mover-skill/skills/auto-mover-writing/skills/auto-mover-artifacts/SKILL.md": [
+          "4542b1e4be6e053da0781fd7206f2b4c75fd19b840d57d74e8624d08f8d86efe"
+        ],
+        "auto-mover-artifacts/SKILL.md": [
+          "4542b1e4be6e053da0781fd7206f2b4c75fd19b840d57d74e8624d08f8d86efe"
+        ]
+      }
+    },
+    {
+      "id": "cell",
+      "name": "cell",
+      "role": "reference",
+      "family": "cell",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "Cell-family-dispatch",
+        "data-or-diagram-routing"
+      ],
+      "outputs": [
+        "member-skill-handoff"
+      ],
+      "when": "明确使用Cell系列但未指定成员时，参考其业务分流规则。",
+      "avoid": "总入口不绘图；绘图代码、论文图复现、可编辑重建与收费远程图由不同成员执行，不能据总入口声称成员已运行。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/cell/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/cell/SKILL.md": "4056c252ece102e8b32723ee74a704b4dab500c2a07521dc96784d22f1cd25a0"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [],
+      "entry_points": [],
+      "notes": "Full SKILL is a dispatcher. Actual members must be read and available separately. Exclude writing, research brainstorming and folk entertainment members from automatic scientific-figure execution.",
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "d2984a3c5526119d33d5816495da2326670fd3eb",
+        "commit_date": "2026-12-02T06:02:06Z",
+        "skill_repository_path": "skills/cell/SKILL.md",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/skills/cell/SKILL.md",
+        "public_skill_sha256": "6e8d99e7450162bd72072a10a63abf17429db8e1254c39c1abedb3f15a195fec",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/LICENSE",
+          "sha256": "cf3cf1d74569900e5704377f0ea1330c1071e4e626985f360ae36e08055c2c71"
+        },
+        "migration_policy": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review"
+      },
+      "portable_paths": {
+        "cell/SKILL.md": [
+          "4056c252ece102e8b32723ee74a704b4dab500c2a07521dc96784d22f1cd25a0"
+        ]
+      }
+    },
+    {
+      "id": "cell_su7",
+      "name": "cell_su7",
+      "role": "helper",
+      "family": "cell_su7",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "editable-reconstruction",
+        "SVG-to-PPTX",
+        "native-text",
+        "compound-path"
+      ],
+      "outputs": [
+        "PPTX",
+        "conditional-AI-and-PNG"
+      ],
+      "when": "已有获准SVG的原生可编辑PPTX转换；其他图像重建路线需另行满足模型、收费识别和桌面条件。",
+      "avoid": "不是统计数据图后端；不得为只转换已有SVG提交收费图像订单。Mac Illustrator仅有mock桥接证据，Windows路径播放不等同于跨平台真实验收。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/cell_su7/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/cell_su7/SKILL.md": "e2afeb0eb887ff891964d221fa20650e3cbc248d5ccd6a34a3dd5d312714047a"
+      },
+      "intents": [
+        "reconstruct",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "references/text-workflow.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/backends.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/platform-contract.json",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_from_svg.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/validate_vector_svg.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/prepare_geometry_cache.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/cull_hidden_geometry.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_cell_ppt_ooxml.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/allocate_shibielujing_name.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "../cell_no_ai/SKILL.md",
+          "required": true,
+          "notes": "SKILL requires this independent sibling and a sync check for new tasks; no sync executed in this audit"
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "approved-svg-to-editable-pptx",
+          "entry_path": "scripts/run_from_svg.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "approved native-vector SVG with live text already restored",
+            "fresh --output-root",
+            "optional existing --input-pptx and --slide-index",
+            "fontTools and python-pptx runtime"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "plot_only_cli",
+          "outputs": [
+            "native-editable PPTX",
+            "geometry cache",
+            "drawing state"
+          ],
+          "constraints": [
+            "Invoke --input-svg and --output-root; this utility validates/caches geometry and writes PPTX without sending an image-recognition request.",
+            "Only the supported SVG subset is accepted: gradients, clipping, masks, embedded images, tspan and several other elements are rejected by the parser. It is not a universal SVG converter.",
+            "Compound contours, text baseline and source order require actual native-app visual inspection; file/XML checks do not prove appearance.",
+            "The user-facing Skill may require dependency sync or auto-update; this review executed neither and grants no future network or charge authorization."
+          ],
+          "source_sha256": "9d31bbfe3073048c2d37b349060e8daa7f2b8d180cdb32c1da3519b0223936d2"
+        }
+      ],
+      "notes": "Pure converter source was read through validator/cache/export call chain; no program was run. Full image workflow includes optional billed watermark treatment and remote vectorization; those routes are outside the verified pure entry.",
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "d2984a3c5526119d33d5816495da2326670fd3eb",
+        "commit_date": "2026-12-02T06:02:06Z",
+        "skill_repository_path": "skills/cell_su7/SKILL.md",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/skills/cell_su7/SKILL.md",
+        "public_skill_sha256": "8fc48569afc1c662333fe6183df05deae4666784e900328ee10e2469ba6a9d19",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/LICENSE",
+          "sha256": "cf3cf1d74569900e5704377f0ea1330c1071e4e626985f360ae36e08055c2c71"
+        },
+        "migration_policy": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review"
+      },
+      "portable_paths": {
+        "cell_su7/SKILL.md": [
+          "e2afeb0eb887ff891964d221fa20650e3cbc248d5ccd6a34a3dd5d312714047a"
+        ]
+      }
+    },
+    {
+      "id": "cell_su8",
+      "name": "cell_su8",
+      "role": "helper",
+      "family": "cell_su8",
+      "domains": [
+        "general"
+      ],
+      "task_tags": [
+        "editable-reconstruction",
+        "SVG-to-PPTX",
+        "native-text",
+        "compound-path"
+      ],
+      "outputs": [
+        "PPTX",
+        "conditional-AI-and-PNG"
+      ],
+      "when": "已有获准SVG的原生可编辑PPTX转换；其他图像重建路线需另行满足模型、收费识别和桌面条件。",
+      "avoid": "不是统计数据图后端；不得为只转换已有SVG提交收费图像订单。Mac Illustrator仅有mock桥接证据，Windows路径播放不等同于跨平台真实验收。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/cell_su8/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/cell_su8/SKILL.md": "27885e05177c7fe69df83bd3f4ab27b0e7da71669b1ebbd21617990856c99645"
+      },
+      "intents": [
+        "reconstruct",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "references/text-workflow.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/backends.md",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/platform-contract.json",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_from_svg.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/validate_vector_svg.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/prepare_geometry_cache.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/cull_hidden_geometry.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_cell_ppt_ooxml.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/allocate_shibielujing_name.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/update_gate.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/auto_update.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "approved-svg-to-editable-pptx",
+          "entry_path": "scripts/run_from_svg.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "approved native-vector SVG with live text already restored",
+            "fresh --output-root",
+            "optional existing --input-pptx and --slide-index",
+            "fontTools and python-pptx runtime"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "plot_only_cli",
+          "outputs": [
+            "native-editable PPTX",
+            "geometry cache",
+            "drawing state"
+          ],
+          "constraints": [
+            "Invoke --input-svg and --output-root; this utility validates/caches geometry and writes PPTX without sending an image-recognition request.",
+            "Only the supported SVG subset is accepted: gradients, clipping, masks, embedded images, tspan and several other elements are rejected by the parser. It is not a universal SVG converter.",
+            "Compound contours, text baseline and source order require actual native-app visual inspection; file/XML checks do not prove appearance.",
+            "The user-facing Skill may require dependency sync or auto-update; this review executed neither and grants no future network or charge authorization."
+          ],
+          "source_sha256": "9d31bbfe3073048c2d37b349060e8daa7f2b8d180cdb32c1da3519b0223936d2"
+        }
+      ],
+      "notes": "Pure converter source was read through validator/cache/export call chain; no program was run. Full image workflow includes optional billed watermark treatment and remote vectorization; those routes are outside the verified pure entry.",
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "d2984a3c5526119d33d5816495da2326670fd3eb",
+        "commit_date": "2026-12-02T06:02:06Z",
+        "skill_repository_path": "skills/cell_su8/SKILL.md",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/skills/cell_su8/SKILL.md",
+        "public_skill_sha256": "884d197f251d8156b26fb57609cc1dfc70b035a399b3e8703aed8752a9105d4f",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/LICENSE",
+          "sha256": "cf3cf1d74569900e5704377f0ea1330c1071e4e626985f360ae36e08055c2c71"
+        },
+        "migration_policy": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review"
+      },
+      "portable_paths": {
+        "cell_su8/SKILL.md": [
+          "27885e05177c7fe69df83bd3f4ab27b0e7da71669b1ebbd21617990856c99645"
+        ]
+      }
+    },
+    {
+      "id": "gwas-csea",
+      "name": "gwas-csea",
+      "role": "helper",
+      "family": "gwas-csea",
+      "domains": [
+        "GWAS",
+        "genetics"
+      ],
+      "task_tags": [
+        "WebCSEA",
+        "cell-type-enrichment",
+        "evidence-matrix",
+        "accepted-results"
+      ],
+      "outputs": [
+        "PNG",
+        "PDF",
+        "SVG",
+        "source-data"
+      ],
+      "when": "完整且已审计的WebCSEA下载导入结果，绘制固定基因集规则与统计口径的细胞类型证据矩阵。",
+      "avoid": "不要用plot请求触发prepare_gene_lists或import_webcsea中的上游选择/补充校正；P值不提供森林图/火山图所需效应量。",
+      "aliases": [],
+      "relative_paths": [
+        ".agents/skills/gwas-csea/SKILL.md"
+      ],
+      "source_hashes": {
+        ".agents/skills/gwas-csea/SKILL.md": "de7ddd31cc4b85a93b90edea112a8c35c0636bb9f2d31247d5b085dc5bb6dcb1"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/plot_csea.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/common.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/statistics-and-boundaries.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "webcsea-evidence-matrix",
+          "entry_path": "scripts/plot_csea.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "complete imported CSEA_all_results.tsv",
+            "explicit --gene-set",
+            "preserved adjusted-P statistic/correction scope",
+            "fresh --out-dir; optional --metric and --max-features"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "plot_only_cli",
+          "outputs": [
+            "PNG",
+            "PDF",
+            "SVG",
+            "figure_source_data.tsv",
+            "figure_manifest.json"
+          ],
+          "constraints": [
+            "Draws only import_status=complete rows; across-returned-query metrics require a complete gene-set family.",
+            "Uses supplied adjusted P values without recomputing enrichment or corrections; feature ranking/filtering is a declared display selection.",
+            "No significant features yields NO_SIGNIFICANT_RESULTS.txt and figure_created=False.",
+            "This plot mode neither submits WebCSEA nor reruns GWAS, gene selection or BH correction."
+          ],
+          "source_sha256": "7925020845aa6866e0123cfce1e92f7f8eb62505a931a02e22126568f3cfe146"
+        }
+      ],
+      "notes": "Two installations of this exact SKILL are enumerated; neither was overwritten or deduplicated.",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "Locally authored workflow; no public immutable repository was identified in the inspected SKILL/README.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "gwas-csea/SKILL.md": [
+          "de7ddd31cc4b85a93b90edea112a8c35c0636bb9f2d31247d5b085dc5bb6dcb1"
+        ]
+      }
+    },
+    {
+      "id": "gokegg-analysis",
+      "name": "gokegg-analysis",
+      "role": "helper",
+      "family": "gokegg-analysis",
+      "domains": [
+        "omics"
+      ],
+      "task_tags": [
+        "GO",
+        "KEGG",
+        "enrichment-dot-chart",
+        "accepted-results"
+      ],
+      "outputs": [
+        "PDF",
+        "PNG",
+        "SVG",
+        "plot-source-data"
+      ],
+      "when": "使用既有完整GO/KEGG结果对象制作组合点图；按明确的函数入口接入任务脚本。",
+      "avoid": "不能把main.R的--go_input/--kegg_input误当跳过富集的开关；只画图不重新富集，不自动放宽显著性阈值。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/gokegg/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/gokegg/SKILL.md": "cbfbdd15464819bc566abbc9b8d2d85aa5ee213c4e1377379358875896af6510"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/dochart.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/utils.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/functions.R",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "go-kegg-dot-chart-from-results",
+          "entry_path": "scripts/dochart.R",
+          "backend": "R",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "existing GO .rda with GO_list$ego_df and/or KEGG .rda with KEGG_list$kk_df",
+            "Description and p.adjust columns",
+            "complete opt plotting-options list matching main.R defaults",
+            "agreed go_top_n/kegg_top_n, colours, labels, output format/dimensions"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "library_function",
+          "outputs": [
+            "PDF-or-PNG-or-SVG",
+            "gokegg_dot_chart_data.csv",
+            "plot-bundle RDA"
+          ],
+          "constraints": [
+            "Source scripts/utils.R, scripts/functions.R and scripts/dochart.R; call generate_dot_chart(opt). Do not invoke main.R for plot-only tasks.",
+            "main.R always requires --feature and calls run_gokegg_analysis even when result-file options are supplied; it has no --plot_only gate.",
+            "Only stored p.adjust is transformed/ranked. Missing, nonfinite or nonpositive adjusted P rows are dropped by prepare_plot_df; audit those removals.",
+            "The whole functions.R module is not analysis-free: enrichment functions are defined there. Only the named plotting call was reviewed as no-refit."
+          ],
+          "source_sha256": "a8f93c96e52cdf5ec12e37130200f830ac79ef41a0a29c5227b452e6f8c4621e",
+          "callable": "generate_dot_chart"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/gokegg/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/gokegg/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      },
+      "portable_paths": {
+        "gokegg/SKILL.md": [
+          "cbfbdd15464819bc566abbc9b8d2d85aa5ee213c4e1377379358875896af6510"
+        ]
+      }
+    },
+    {
+      "id": "gsea",
+      "name": "gsea",
+      "role": "helper",
+      "family": "gsea",
+      "domains": [
+        "omics"
+      ],
+      "task_tags": [
+        "GSEA",
+        "enrichment-curve",
+        "running-score",
+        "accepted-results"
+      ],
+      "outputs": [
+        "PDF",
+        "PNG"
+      ],
+      "when": "匹配的已验收富集表与running-score表重新绘制富集曲线。",
+      "avoid": "不得为缺少运行分数而从DE列表重跑GSEA；那是新的分析任务，不是样式修改。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/gsea/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/gsea/SKILL.md": "f8dfcb232500578409ede54ab90e4c063b37cc8e7c78709b4f1547922fab1d4f"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/main.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/utils.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/functions.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_analysis.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/plot_functions.R",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "gsea-existing-score-plot-mode",
+          "entry_path": "scripts/main.R",
+          "backend": "R",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "--running_file existing gsea_running_scores.csv",
+            "--enrich_file matching enrichGSEA.csv",
+            "--plot_output destination and agreed --geneSetID or --top_n",
+            "same original pathway IDs, ranking and statistic scope"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "plot_only_cli",
+          "outputs": [
+            "PDF-or-PNG enrichment curve"
+          ],
+          "constraints": [
+            "Both --running_file and --enrich_file activate the actual plotting branch. --input alone runs GSEA and must not be used for a plot-only request.",
+            "When both analysis and plot inputs are supplied, main.R explicitly disables analysis_mode; prefer omitting --input to make intent clear.",
+            "run_gsea_plotting reads stored enrichment and running-score tables and calls myGSEA; no GSEA/fgsea computation occurs on this branch.",
+            "Plot packages are data.table, ggplot2, RColorBrewer, gtable, plus optional gridExtra for the p-value table."
+          ],
+          "source_sha256": "ada06ceba914f2e6128ded76feba52eb6b859bd27696a43ebd312615dc903a6a"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/gsea/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/gsea/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      },
+      "portable_paths": {
+        "gsea/SKILL.md": [
+          "f8dfcb232500578409ede54ab90e4c063b37cc8e7c78709b4f1547922fab1d4f"
+        ]
+      }
+    },
+    {
+      "id": "ppi-network-analysis",
+      "name": "ppi-network-analysis",
+      "role": "helper",
+      "family": "ppi-network-analysis",
+      "domains": [
+        "omics"
+      ],
+      "task_tags": [
+        "PPI",
+        "STRING",
+        "network-layout",
+        "accepted-results"
+      ],
+      "outputs": [
+        "PDF"
+      ],
+      "when": "已有ppi_result.rds或经明确适配的固定STRING边表网络重排与外观修改。",
+      "avoid": "不能把重绘请求变成重新映射基因、改变STRING版本或降低阈值扩充边；布局变化不是生物学变化。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/ppi-network-analysis/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/ppi-network-analysis/SKILL.md": "80a91b540ff6e65bc9a0430c0e399ab56613f10ea1d7fb9936766399d612a4c4"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/main.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/run_analysis.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/visualization.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/path_utils.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/option_validation.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/cli_options.R",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "ppi-existing-bundle-plot-only",
+          "entry_path": "scripts/main.R",
+          "backend": "R",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "--plot_only TRUE",
+            "existing output_dir/data/ppi_result.rds with accepted interactions",
+            "agreed seed and visual mappings",
+            "--output_dir accepted by this Skill path validator"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "plot_only_cli",
+          "outputs": [
+            "PDF network plot",
+            "session-info/logs"
+          ],
+          "constraints": [
+            "run_analysis.R directly readRDS in plot_only branch and skips read_gene_list/cache mapping/run_ppi_analysis.",
+            "Renderer reconstructs a graph from accepted edges, computes graph degree for visual size, and generates layout coordinates; no new STRING evidence or significance test is produced.",
+            "Current CLI restricts output_dir to inside the installed Skill root. Do not silently pretend it is a project-local generic CLI; preserve originals and inspect output policy before use.",
+            "Pure direct callable generate_network_plot(bundle,options,save_path) is in scripts/visualization.R if adapting an explicit project script."
+          ],
+          "source_sha256": "c3f9a5c581cd38197e232821962a74b030a2f217b8455e0ce970bf7891856382"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/ppi-network-analysis/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/ppi-network-analysis/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      },
+      "portable_paths": {
+        "ppi-network-analysis/SKILL.md": [
+          "80a91b540ff6e65bc9a0430c0e399ab56613f10ea1d7fb9936766399d612a4c4"
+        ]
+      }
+    },
+    {
+      "id": "differential-expression-analysis",
+      "name": "differential-expression-analysis",
+      "role": "helper",
+      "family": "differential-expression-analysis",
+      "domains": [
+        "omics"
+      ],
+      "task_tags": [
+        "volcano",
+        "bulk-expression",
+        "accepted-DE-results"
+      ],
+      "outputs": [
+        "PDF",
+        "plot-data-CSV"
+      ],
+      "when": "从已验收完整差异表达结果表重绘火山图；函数调用不重新差异分析。",
+      "avoid": "不是GWAS P值火山图，也不支持把单细胞、非表达数据交给默认bulk DE主流程。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/differential-expression-analysis/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/differential-expression-analysis/SKILL.md": "efb2b7100c1d2ab3aedb87f93ae99b054d58291c8f989444c91753e30f7d15dd"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/diff_visualization.R",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "scripts/utils.R",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "de-volcano-from-accepted-table",
+          "entry_path": "scripts/diff_visualization.R",
+          "backend": "R",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "existing full DE CSV with gene_id (or first-column ID), logFC and Padj",
+            "fixed p_threshold and logfc_threshold from accepted protocol",
+            "output_dir",
+            "R packages dplyr,data.table,ggplot2,ggrepel"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "library_function",
+          "outputs": [
+            "volcano_plot.pdf",
+            "volcano_data.csv"
+          ],
+          "constraints": [
+            "Source scripts/utils.R and scripts/diff_visualization.R; load dplyr so %>% and case_when resolve; call generate_volcano(...).",
+            "This function classifies and renders existing results; do not invoke main.R, which performs DESeq2/edgeR/limma/t/Wilcoxon analysis.",
+            "Verify finite logFC and positive finite Padj, and preserve adjusted-P meaning/thresholds.",
+            "Heatmap generation applies row scaling and row clustering; it is not included in this narrow volcano no-refit entry."
+          ],
+          "source_sha256": "53703358737a0c5ad19aaa76dc743c9fd31fc54e0b97a888e8875b42b7f09d1a",
+          "callable": "generate_volcano"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/differential-expression-analysis/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/differential-expression-analysis/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      },
+      "portable_paths": {
+        "differential-expression-analysis/SKILL.md": [
+          "efb2b7100c1d2ab3aedb87f93ae99b054d58291c8f989444c91753e30f7d15dd"
+        ]
+      }
+    },
+    {
+      "id": "wgcna-analysis",
+      "name": "wgcna-analysis",
+      "role": "helper",
+      "family": "wgcna-analysis",
+      "domains": [
+        "omics"
+      ],
+      "task_tags": [
+        "WGCNA",
+        "module-trait-heatmap",
+        "accepted-results"
+      ],
+      "outputs": [
+        "PDF"
+      ],
+      "when": "从已有模块-性状相关与P矩阵绘制热图，不重新建网。",
+      "avoid": "不要为重排/换色而重选软阈值、重新过滤MAD、建模块或重做相关检验；只登记所核实的热图函数。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/wgcna-analysis/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/wgcna-analysis/SKILL.md": "9b087bf97049de780dd97f657446c31e63da8e836e5bc0ffeb856e5713c93347"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/plotting.R",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "wgcna-stored-module-trait-heatmap",
+          "entry_path": "scripts/plotting.R",
+          "backend": "R",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "accepted stats_out$mod_trait_cor matrix",
+            "matching accepted stats_out$mod_trait_p matrix",
+            "trait_data with matching columns in the same order",
+            "output_file with existing writable parent; WGCNA package"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "library_function",
+          "outputs": [
+            "module-trait-relationship PDF"
+          ],
+          "constraints": [
+            "Source scripts/plotting.R and call plot_module_trait_heatmap(stats_out,trait_data,output_file). Only stored correlation and P matrices are displayed.",
+            "Do not invoke main.R or WGCNA network construction for a plot task.",
+            "Do not mark all plotting.R as no-analysis: plot_module_membership_scatter recalculates cor and corPvalueStudent, and sample clustering performs hclust.",
+            "Preserve tested modules/traits and original correction interpretation; displayed correlations do not prove causal regulation."
+          ],
+          "source_sha256": "81843c617102da82b37865d038c6f4c11c45012d614c1415c50e74cc5293207f",
+          "callable": "plot_module_trait_heatmap"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/wgcna-analysis/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/wgcna-analysis/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      },
+      "portable_paths": {
+        "wgcna-analysis/SKILL.md": [
+          "9b087bf97049de780dd97f657446c31e63da8e836e5bc0ffeb856e5713c93347"
+        ]
+      }
+    },
+    {
+      "id": "cellchat-cell-communication",
+      "name": "cellchat-cell-communication",
+      "role": "reference",
+      "family": "cellchat-cell-communication",
+      "domains": [
+        "single-cell",
+        "omics"
+      ],
+      "task_tags": [
+        "CellChat",
+        "cell-communication",
+        "chord",
+        "network-heatmap",
+        "bubble"
+      ],
+      "outputs": [
+        "conditional-PDF-or-PNG"
+      ],
+      "when": "已完成CellChat对象的可视化函数用法及输入对象合同参考。",
+      "avoid": "本机只有SKILL.md，无独立绘图脚本。Step7的netVisual_*示例不能自动连带运行computeCommunProb、过表达检验、NMF或Step8的do.stat=TRUE比较。",
+      "aliases": [],
+      "relative_paths": [
+        ".agents/skills/sciagent-skills/cellchat-cell-communication/SKILL.md"
+      ],
+      "source_hashes": {
+        ".agents/skills/sciagent-skills/cellchat-cell-communication/SKILL.md": "dd6a2dac906e0b3cdbd7ac909414681a5987e92953eaba474b16894e4e992996"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "R"
+      ],
+      "languages": [
+        "R"
+      ],
+      "resource_checks": [],
+      "entry_points": [],
+      "notes": "Complete SKILL read; upstream registry classifies it as a pipeline. Inline netVisual_circle/netVisual_heatmap/netVisual_aggregate/netVisual_bubble examples are guidance, not a packaged plot-only entry. Analysis and visual examples must be separated in a future explicit task script. Public source URL in local SciAgent README returned API 404 during this review; package-level MIT/third-party notices exist locally but immutable remote identity was not verified.",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "Local .sciagent-skills registry and installed copy inspected. https://github.com/jaechang-hits/SciAgent-Skills is named by README; commits API returned 404, so no remote pin is asserted.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "sciagent-skills/cellchat-cell-communication/SKILL.md": [
+          "dd6a2dac906e0b3cdbd7ac909414681a5987e92953eaba474b16894e4e992996"
+        ],
+        "cellchat-cell-communication/SKILL.md": [
+          "dd6a2dac906e0b3cdbd7ac909414681a5987e92953eaba474b16894e4e992996"
+        ]
+      }
+    },
+    {
+      "id": "earthquake-mc",
+      "name": "earthquake-mc",
+      "role": "helper",
+      "family": "earthquake-mc",
+      "domains": [
+        "geophysics"
+      ],
+      "task_tags": [
+        "magnitude-completeness",
+        "normalized-cumulative-curve",
+        "earthquake-catalog"
+      ],
+      "outputs": [
+        "PNG"
+      ],
+      "when": "重绘已有阈值族的归一化累积地震发生曲线。",
+      "avoid": "不能为改图重新选择Mc或把论文示例2.5当新目录常数；目录完整性推断不是通用统计图绘制。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/earthquake-mc/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/earthquake-mc/SKILL.md": "834cd3e356cecf2232d54e2b1f39cfb5986b86d99dc1de1b7488705b5d55bf56"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/estimate_mc_normalized.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "mc-precomputed-curve-renderer",
+          "entry_path": "scripts/estimate_mc_normalized.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "precomputed curves dict: threshold -> list of (POSIX time, normalized proportion, auxiliary label) tuples",
+            "explicit output PNG path with existing parent",
+            "matplotlib; declared timestamp/timezone interpretation"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "library_function",
+          "outputs": [
+            "PNG"
+          ],
+          "constraints": [
+            "Load module without executing main and call maybe_plot(curves,out_path). It only draws the supplied normalized curves.",
+            "No plot-only CLI is supplied. The documented CLI recomputes catalog curves, separation metrics and an Mc recommendation, so it is not the redraw entry.",
+            "maybe_plot returns False if matplotlib cannot load; verify the actual output file.",
+            "datetime.fromtimestamp uses local timezone; preserve the accepted time interpretation in the adapting task script."
+          ],
+          "source_sha256": "2214575b19fa06ac38dcb2e552f94007e73cd07b46a8e36009a2efd0963980a5",
+          "callable": "maybe_plot"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "earthquake-mc/SKILL.md": [
+          "834cd3e356cecf2232d54e2b1f39cfb5986b86d99dc1de1b7488705b5d55bf56"
+        ]
+      }
+    },
+    {
+      "id": "locflow",
+      "name": "locflow",
+      "role": "reference",
+      "family": "locflow",
+      "domains": [
+        "geophysics"
+      ],
+      "task_tags": [
+        "LOC-FLOW",
+        "earthquake-QC",
+        "PyGMT-map-specification"
+      ],
+      "outputs": [
+        "QC-figure-specification",
+        "stage-retention-report"
+      ],
+      "when": "地震目录分阶段质控图、同区域地图和留存统计的输入与验收要求参考。",
+      "avoid": "本机只有SKILL.md，未提供任何可独立调用的地图/绘图脚本；不得为制图启动PhaseNet、REAL、VELEST、hypoDD或FDTCC。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/locflow/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/locflow/SKILL.md": "868f198130c17e5a36450fa578d4b6a796404353cf417c336b037ab6e3671e55"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [],
+      "languages": [],
+      "resource_checks": [],
+      "entry_points": [],
+      "notes": "All 615 lines of workflow read. PyGMT is prescribed for maps but no installed renderer entry is supplied. Project YAML paths, external executables, velocity models and actual accepted stage outputs are task inputs, not bundled assets. Do not invent missing script/template paths or substitute another region/time-period configuration.",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "locflow/SKILL.md": [
+          "868f198130c17e5a36450fa578d4b6a796404353cf417c336b037ab6e3671e55"
+        ]
+      }
+    },
+    {
+      "id": "analyze-simulation-outputs",
+      "name": "analyze-simulation-outputs",
+      "role": "helper",
+      "family": "analyze-simulation-outputs",
+      "domains": [
+        "transportation"
+      ],
+      "task_tags": [
+        "SUMO",
+        "simulation-comparison",
+        "accepted-metrics",
+        "bar-comparison"
+      ],
+      "outputs": [
+        "PNG"
+      ],
+      "when": "已验收的SUMO多运行指标比较条形图；沿用固定指标与单位。",
+      "avoid": "不能为重画而重新运行交通仿真；主CLI还会重新聚合原始XML，不能把它叫plot-only。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/analyze-simulation-outputs/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/analyze-simulation-outputs/SKILL.md": "77e0c196a2b8132801995ea6ed9a66619eafadb89d8fd3296de95f52f694fb2f"
+      },
+      "intents": [
+        "create",
+        "edit"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/analyze_outputs.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "sumo-stored-metrics-bar-renderer",
+          "entry_path": "scripts/analyze_outputs.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "metrics_by_run dictionary with Mean travel time (s), Mean waiting time (s), Mean time loss (s), Mean trip speed (m/s)",
+            "explicit existing output directory",
+            "matplotlib"
+          ],
+          "analysis_effect": "none",
+          "source_kind": "library_function",
+          "outputs": [
+            "metrics_bar_comparison.png"
+          ],
+          "constraints": [
+            "Import without main and call save_bar_chart(metrics_by_run,out_dir); it reads already accepted metrics, not raw simulation inputs.",
+            "No --plot_only CLI exists; main parses XML and recomputes summary metrics, though it does not run SUMO.",
+            "Seconds and speed share the implementation common axis; keep units explicit and assess whether aligned separate panels are scientifically clearer before reuse.",
+            "Only the stated bar function is the accepted-metrics pure entry. The separate save_timeseries_chart reads summary XML and filters meanSpeed=-1 sentinel."
+          ],
+          "source_sha256": "2b952046221e35d0091a7f65865d09540f4471755905b3c8aab696b1ce05247a",
+          "callable": "save_bar_chart"
+        }
+      ],
+      "notes": "",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "analyze-simulation-outputs/SKILL.md": [
+          "77e0c196a2b8132801995ea6ed9a66619eafadb89d8fd3296de95f52f694fb2f"
+        ]
+      }
+    },
+    {
+      "id": "build-macroscopic-fundamental-diagram",
+      "name": "build-macroscopic-fundamental-diagram",
+      "role": "reference",
+      "family": "build-macroscopic-fundamental-diagram",
+      "domains": [
+        "transportation"
+      ],
+      "task_tags": [
+        "SUMO",
+        "fundamental-diagram",
+        "flow-density-speed"
+      ],
+      "outputs": [
+        "conditional-PNG",
+        "MFD-CSV",
+        "summary-JSON"
+      ],
+      "when": "已有交通基本图结果的科学单位、测量与图型解释参考。",
+      "avoid": "脚本绘图全部内嵌main，主流程重读E1、重算流密速、拥堵状态、容量与外推；没有独立纯plot函数/开关，不能为重绘触发分析或需求扫描。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/build-macroscopic-fundamental-diagram/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/build-macroscopic-fundamental-diagram/SKILL.md": "40614a400fa8d8f03b6143396f626cabd18c1a83b42b2aa44fe43b6efb55997c"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/build_fundamental_diagram.py",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Complete script read: only parse_args, analyze_run and main are defined; no --plot_only or CSV-only rendering entry. Existing mfd_points.csv is an output, not an accepted input mode in this script. A future accepted-results renderer would require explicit new implementation; no such entry is fabricated here.",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "build-macroscopic-fundamental-diagram/SKILL.md": [
+          "40614a400fa8d8f03b6143396f626cabd18c1a83b42b2aa44fe43b6efb55997c"
+        ]
+      }
+    },
+    {
+      "id": "equiflow",
+      "name": "equiflow",
+      "role": "reference",
+      "family": "equiflow",
+      "domains": [
+        "medical",
+        "epidemiology"
+      ],
+      "task_tags": [
+        "cohort-flow",
+        "selection-bias",
+        "SMD",
+        "CONSORT-style"
+      ],
+      "outputs": [
+        "conditional-cohort-flow-PDF"
+      ],
+      "when": "队列排除与公平性变量追踪的流程图要求及接口参考。",
+      "avoid": "wrapper的CohortFlow.plot调用未审计的外部EquiFlow.plot_flows；当前Python环境无equiflow发行包，不能把该调用认证为纯绘图，也不能为流程图重构队列或重算SMD。",
+      "aliases": [],
+      "relative_paths": [
+        ".codex/skills/equiflow/SKILL.md"
+      ],
+      "source_hashes": {
+        ".codex/skills/equiflow/SKILL.md": "eba1eef8c6f402e23c9cd7be72aba40cb23f04d400946cc4ed82b7ec68b471ed"
+      },
+      "intents": [
+        "reference"
+      ],
+      "reviewed_on": "2026-12-02",
+      "verification_level": "source_and_selected_entry_read; runtime_untested",
+      "backends": [
+        "Python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "resource_checks": [
+        {
+          "path": "scripts/cohort_flow.py",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "path": "references/smd_interpretation.md",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "entry_points": [],
+      "notes": "Source constructor/exclusion/plot method read. No accepted-counts/table-only renderer or plot-only CLI is bundled. importlib.metadata reported no equiflow distribution; no third-party import, install or script execution was performed. PROVENANCE.yaml identifies a methodology paper and CC-BY-4.0 source attribution; that does not establish the wrapper code license.",
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "PROVENANCE.yaml cites the paper DOI; no immutable public source and license for this installed wrapper were verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      },
+      "portable_paths": {
+        "equiflow/SKILL.md": [
+          "eba1eef8c6f402e23c9cd7be72aba40cb23f04d400946cc4ed82b7ec68b471ed"
+        ]
+      }
     }
   ],
-  "reviewed_on": "2026-11-17"
+  "reviewed_on": "2026-12-02"
 }

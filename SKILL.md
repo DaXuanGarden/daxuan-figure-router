@@ -1,6 +1,6 @@
 ---
 name: daxuan-figure-router
-description: 为科研绘图和改图选择、协调本机已安装的技能；支持同数据的多图型或样式比较，以及分工评审、建议采纳和修改后复核。当需要选图型、比较候选或综合多种绘图能力打磨论文图时使用；保留用户指定技能、现有代码和语言，小改图沿用短路线。
+description: 发现并路由 Codex 用户、项目与插件中的科研绘图技能；支持多方案比较、分工评审、修改复核，以及新服务器初始化时补齐有核实来源的缺项和隔离绘图环境。用于科研选图、出图、改图、综合打磨或配置绘图 Skill；保留用户指定技能、现有代码和语言，小改图沿用短路线。
 ---
 
 # Daxuan Figure Router
@@ -45,6 +45,14 @@ python <本技能目录>/scripts/skill_index.py doctor
 脚本只找候选、核对文件，不替代任务判断，也不执行被选技能。优先提取图型、领域和当前缺口的短关键词；常见中文图词可归一化，但不能假定脚本理解整句请求。`search` 默认返回少量摘要和命中依据，`show` 或 `--details` 展开。先看摘要；只完整读取选中技能的 `SKILL.md` 和它明确要求的 `PORTABLE.md`、unit 配方或模板。候选不能满足条件时再读备选，不把所有绘图技能加载一遍。得分不是正确率，也不能代替语言、输入和输出核验。
 
 检索覆盖用户技能、Agent 技能、当前项目技能和本机插件技能。精读过的能力见 [references/capabilities.json](references/capabilities.json)。带过滤的 `candidates` 使用当前已核验摘要；新装、迁移或源变更后命中的未知能力在有界 `review_candidates` 中等待复读，不能当成已兼容。旧卡片不再证明当前语言或能力。点名技能时先无过滤 `show` 找真实入口，再读原文判断。同名条目或同家族变体按项目上下文选定准确路径；不要仅凭同名套用卡片或互换不同包。
+
+首次配置、检查覆盖或更新本机清单时，运行 `python <本技能目录>/scripts/skill_inventory.py`。
+它扫描全部已安装 Skill 的元数据，列出已审阅路由、待审阅的新版本、缺失资源和范围外项目。
+当前目录含 82 张来源核验卡，覆盖通用统计图、GWAS/单细胞、Vivid、FigMirror、
+机制与架构图、地图与交通可视化，以及配色、QA 和可编辑展示助手。
+写作、仿真与分析流程中提到“图”不等于独立绘图者；这些条目仍可无过滤检索。
+新增或变更项不能仅凭名称自动继承能力。精读后维护卡片，不在普通绘图时自动改写 Skill。
+迁移时只接受明确登记的扫描根相对路径与来源 hash；嵌套包保留相互引用关系。
 
 新技能或源变更时，使用 `review <准确名称或ID>` 生成只读核验包：列出同名来源的当前 hash、正文标题、有限资源清单和待核验项；输出带总数与截断标记，不保证一次展示全部来源。它不执行脚本、不自动登记，也不把旧卡片当新能力。读原文并核对具体入口后，维护者可更新能力卡；只读检索时保持原样。把“来源已核验”“当前任务已运行”“实际图已读图审阅”分开记录。具体闭环与回放示例见 [新技能核验](references/new-skill-review.md)。
 
@@ -231,6 +239,26 @@ python <本技能目录>/scripts/evolution.py check --memory ./figure-memory
 
 ## 同事安装与缺失技能
 
-检索、doctor、依赖 `plan`/`status` 保持只读。用户明确要求安装/初始化某个 profile 或缺失技能时，可执行本技能 `scripts/skill_bundle.py install --profile python_starter`（R 可用 `r_starter`），已有匹配身份的技能自动跳过。未明确请求下载时，先报告当前任务的缺项；不要为扩大覆盖而擅自装全部技能。
+用户要求“安装并配置/迁移这个路由器及绘图技能”即授权完成相应初始化；先读取
+`scripts/bootstrap.py plan`，再执行 `install`，不重复询问同一次安装的确认。
+默认补齐 `all_public` 中有固定版本、身份 hash 和许可证的来源，已有匹配身份自动跳过，
+保留本机定制内容。只装特定集合可用 `--profile python_starter`、`r_starter` 或 `--skill 名称`。
+单纯绘图、检索、`doctor`、`plan` 和 `status` 不触发下载或环境修改。
 
-先看 `plan`，只用 [skill-sources.json](references/skill-sources.json) 中固定公开来源；不能把同名或相似的公开包替换成本机定制技能。安装器不覆盖已有目录，不执行下载代码，不安装 Python/R/服务依赖。新装版本继续由检索器列为待复读，读实际 SKILL 和入口后再路由。完整安装命令、来源状态和运行时边界见 [skill-bootstrap.md](references/skill-bootstrap.md)。
+需要准备运行环境时，Python 使用 `--prepare-python python_core` 或 `python_scientific`，
+R 使用 `--prepare-r r_ggplot`。只安装到路由器管理的独立 venv/用户库；检查新环境的
+实际包和解释器，输出 `setup-report.json`。任务按报告中的解释器或 R 库执行，
+继续检查所选模板的附加包、字体、导出工具与宿主服务。
+包下载受网络和平台限制；失败保留为 `blocked_environment`，不能记成已适配。
+网络慢时使用有界的 `--runtime-timeout`；离线计算节点可显式给 `--wheelhouse`，
+关闭包索引，仅安装兼容二进制轮包。已有环境在 `status` 中重新核实，不因未请求重装而丢失。
+
+公开版本与本机同名定制版本可能不同。新装后先读当前 `SKILL.md` 与入口再使用；
+hash 不符保持待审阅。受限授权、来源未核实或宿主专用的内容不冒充可公开安装包。
+初始化后按报告中的 `routing.review_queue` 读取当前任务相关的来源和入口，完成新服务器的
+实际选择与交接；不要让用户逐个手动找目录。读取结果可用于当前任务，只有维护者审阅后
+才持久更新公共能力卡。历史卡片里的资源缺项不能当成不同公开版本的实际缺陷。
+Vivid 需保留父包，FigMirror 另需 Agent 配置，官方插件需对应宿主；不要只复制子目录。
+不迁移凭据、活动作业，不执行下载 Skill 的安装钩子，不因初始化调用收费生成服务。
+一键命令和完整边界见 [新服务器安装与适配](references/portable-setup.md)；
+底层仅安装文件的接口仍见 [skill-bootstrap.md](references/skill-bootstrap.md)。

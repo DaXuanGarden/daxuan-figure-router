@@ -142,6 +142,16 @@ def validate_catalog(catalog: Any) -> list[str]:
         hashes = entry.get("source_hashes", {})
         if not isinstance(hashes, dict) or any(not nonempty(key) or not isinstance(value, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", value) for key, value in hashes.items()):
             errors.append(f"{label}: source_hashes must map paths to hexadecimal SHA-256 digests")
+        portable = entry.get("portable_paths", {})
+        if not isinstance(portable, dict):
+            errors.append(f"{label}: portable_paths must map scan-root-relative paths to reviewed hashes")
+        else:
+            for path, digests in portable.items():
+                if (not nonempty(path) or path.startswith(("/", "\\")) or "\\" in path
+                        or any(part in {"", ".", ".."} for part in path.split("/"))
+                        or ":" in path or not strings(digests, allow_empty=False)
+                        or any(not re.fullmatch(r"[0-9a-f]{64}", item) for item in digests)):
+                    errors.append(f"{label}: invalid portable path or source hash mapping")
         for field in ("languages", "backends", "outputs", "intents"):
             if field in entry and not strings(entry[field]):
                 errors.append(f"{label}: {field} must be a string array")

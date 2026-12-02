@@ -3,8 +3,8 @@
   "reviewed_on": "2026-11-02",
   "scope": "Verified optional Skill-file sources for colleague installation. No source mapping authorizes package managers, setup hooks, model calls or replacement of existing skills.",
   "curated_catalog": "references/capabilities.json",
-  "curated_entry_count": 40,
-  "curated_installed_path_count": 41,
+  "curated_entry_count": 82,
+  "curated_installed_path_count": 83,
   "provenance_notes": [
     "Sources are pinned public upstream packages. Exact local SKILL matches and upstream variants are distinguished explicitly.",
     "Root license/attribution files in include_repo_files are preserved by the installer beneath .skill-bundle/repository without replacing a skill-owned license.",
@@ -1320,6 +1320,930 @@
         "installation_verified": false,
         "local_review_date": "2026-11-17"
       }
+    },
+    {
+      "id": "daxuan-r-writing",
+      "name": "daxuan-r-writing",
+      "target_dir": "daxuan-r-writing",
+      "status": "verified_public",
+      "reason": "Exact locally reviewed SKILL at a pinned MIT-licensed public source. Runtime helpers remain optional.",
+      "repository": "DaXuanGarden/daxuan-r-writing",
+      "ref": "d4eeb765cdc8f3b8ec9a781a3292512b015c99ee",
+      "path": ".",
+      "skill_sha256": "e7cbe35bc042bddb29036e705090e1b7355eba679cba210d7ae60750cc0f7066",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "url": "https://github.com/DaXuanGarden/daxuan-r-writing/blob/d4eeb765cdc8f3b8ec9a781a3292512b015c99ee/LICENSE",
+        "sha256": "d5069ba6d38de63fb78da8a7e68e7080d36cbb2f84dac4ac0cc1b947fb1e6d47"
+      },
+      "include_repo_files": [
+        "LICENSE"
+      ],
+      "requires": [],
+      "runtime_requirements": [
+        "R for project adaptation; select task-specific plotting and data packages separately."
+      ],
+      "upstream_variant": false
+    },
+    {
+      "id": "auto-inspire-statsvisual-skill",
+      "name": "auto-inspire-statsvisual-skill",
+      "target_dir": "auto-inspire-statsvisual-skill",
+      "status": "unavailable",
+      "reason": "retain authorized same-package local copy and its notices; do not substitute standalone StatsVisual-Skill or assume redistributable licensing",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only; upstream license not presumed",
+          "local_notice": "SKILL.md distribution-notice",
+          "missing_link": "../../00_版权声明与使用警示.md"
+        },
+        "migration_policy": "retain authorized same-package local copy and its notices; do not substitute standalone StatsVisual-Skill or assume redistributable licensing"
+      }
+    },
+    {
+      "id": "auto-inspire-statsvisual-skill-extension",
+      "name": "auto-inspire-statsvisual-skill-extension",
+      "target_dir": "auto-inspire-statsvisual-skill-extension",
+      "status": "unavailable",
+      "reason": "retain authorized same-package local copy and its notices; do not substitute standalone StatsVisual-Skill or assume redistributable licensing",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only; upstream license not presumed",
+          "local_notice": "SKILL.md distribution-notice",
+          "missing_link": "../../00_版权声明与使用警示.md"
+        },
+        "migration_policy": "retain authorized same-package local copy and its notices; do not substitute standalone StatsVisual-Skill or assume redistributable licensing"
+      }
+    },
+    {
+      "id": "cell-cns-figure",
+      "name": "cell-cns-figure",
+      "target_dir": "cell-cns-figure",
+      "status": "unavailable",
+      "reason": "preserve_existing; any public installation is a separate pinned source, never overwrite this local installation",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "16465c97602141f641832731132313a403b0d023",
+        "commit_date": "2026-11-24T15:55:01Z",
+        "skill_repository_path": "skills/cell-cns-figure/SKILL.md",
+        "package_repository_path": "skills/cell-cns-figure",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/16465c97602141f641832731132313a403b0d023/skills/cell-cns-figure/SKILL.md",
+        "public_skill_sha256": "a9a7d93352ed2472a8715e2c455a6c68935a90d5ce988a64cebb7268d3f54840",
+        "license": {
+          "id": "MIT",
+          "path": "skills/cell-cns-figure/LICENSE",
+          "url": "https://github.com/yrui-cmd/Cell/blob/16465c97602141f641832731132313a403b0d023/skills/cell-cns-figure/LICENSE",
+          "sha256": "366d0d47c31d1ab551b3e1f51a59fcb0918b76b68c3b9b49a0b7360a5040aec1"
+        },
+        "migration_policy": "preserve_existing; any public installation is a separate pinned source, never overwrite this local installation"
+      }
+    },
+    {
+      "id": "figmirror",
+      "name": "figmirror",
+      "target_dir": "figmirror",
+      "status": "unavailable",
+      "reason": "preserve existing local copy; package redistribution or automatic public install needs a verified package-wide license; separately retain named agent profiles",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_exact_skill_license_unverified",
+        "repository": "https://github.com/VILA-Lab/FigMirror",
+        "ref": "11631cc31a3ff9f39e0db661c8e08eb480489803",
+        "commit_date": "2026-09-30T14:57:14Z",
+        "skill_repository_path": ".codex/skills/figmirror/SKILL.md",
+        "package_repository_path": ".codex/skills/figmirror",
+        "skill_url": "https://github.com/VILA-Lab/FigMirror/blob/11631cc31a3ff9f39e0db661c8e08eb480489803/.codex/skills/figmirror/SKILL.md",
+        "public_skill_sha256": "444c3472ddb7a4a931c7373bb6968c1708de8de26420fa9689a5ee4aa5e3006e",
+        "license": {
+          "id": null,
+          "path": null,
+          "url": null,
+          "sha256": null,
+          "notes": "Pinned recursive GitHub tree contains only docs/assets/icons/LICENSE-lucide.txt; no package-wide license file verified. Root LICENSE fetch returned 404. Lucide icon licensing does not license this Skill."
+        },
+        "migration_policy": "preserve existing local copy; package redistribution or automatic public install needs a verified package-wide license; separately retain named agent profiles"
+      }
+    },
+    {
+      "id": "vivid-figure-skill",
+      "name": "vivid-figure-skill",
+      "target_dir": "vivid-figure-skill",
+      "status": "unavailable",
+      "reason": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yjz211/vivid-illustration-skill",
+        "ref": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8",
+        "commit_date": "2026-11-22T04:03:29Z",
+        "skill_repository_path": "channels/vivid-figure-skill/SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/channels/vivid-figure-skill/SKILL.md",
+        "public_skill_sha256": "cae5157ec53dc2d2f0b1bc4d282444ae25fb7841d39124517512eabbb85d8fdc",
+        "license": {
+          "id": "Vivid Illustration Skill Personal Non-Commercial License 1.0",
+          "path": "LICENSE",
+          "url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/LICENSE",
+          "sha256": "22398fdf34a77dac7cfbc423bb81813684be8abcd0757cefe3f6831d08fa93cc",
+          "notes": "Personal non-commercial use only. LICENSE prohibits modification, derivatives, secondary development and redistribution without prior written permission, except a private backup copy. Third-party asset/font licenses remain separate."
+        },
+        "migration_policy": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices"
+      }
+    },
+    {
+      "id": "vivid-architecture-diagram-skill",
+      "name": "vivid-architecture-diagram-skill",
+      "target_dir": "vivid-architecture-diagram-skill",
+      "status": "unavailable",
+      "reason": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_exact_skill",
+        "repository": "https://github.com/yjz211/vivid-illustration-skill",
+        "ref": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8",
+        "commit_date": "2026-11-22T04:03:29Z",
+        "skill_repository_path": "channels/vivid-architecture-diagram-skill/SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/channels/vivid-architecture-diagram-skill/SKILL.md",
+        "public_skill_sha256": "07452487eb0f3b6bca6933fe027fa61c024d47363240216279c1795c5553b5ad",
+        "license": {
+          "id": "Vivid Illustration Skill Personal Non-Commercial License 1.0",
+          "path": "LICENSE",
+          "url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/LICENSE",
+          "sha256": "22398fdf34a77dac7cfbc423bb81813684be8abcd0757cefe3f6831d08fa93cc",
+          "notes": "Personal non-commercial use only. LICENSE prohibits modification, derivatives, secondary development and redistribution without prior written permission, except a private backup copy. Third-party asset/font licenses remain separate."
+        },
+        "migration_policy": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices"
+      }
+    },
+    {
+      "id": "vivid-illustration-skill",
+      "name": "vivid-illustration-skill",
+      "target_dir": "vivid-illustration-skill",
+      "status": "unavailable",
+      "reason": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_exact_skill",
+        "repository": "https://github.com/yjz211/vivid-illustration-skill",
+        "ref": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8",
+        "commit_date": "2026-11-22T04:03:29Z",
+        "skill_repository_path": "SKILL.md",
+        "package_repository_path": ".",
+        "skill_url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/SKILL.md",
+        "public_skill_sha256": "126d4400c7b4de351329284576539f4cf0c51f6b39f8c8ac0010c8cef881779f",
+        "license": {
+          "id": "Vivid Illustration Skill Personal Non-Commercial License 1.0",
+          "path": "LICENSE",
+          "url": "https://github.com/yjz211/vivid-illustration-skill/blob/b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8/LICENSE",
+          "sha256": "22398fdf34a77dac7cfbc423bb81813684be8abcd0757cefe3f6831d08fa93cc",
+          "notes": "Personal non-commercial use only. LICENSE prohibits modification, derivatives, secondary development and redistribution without prior written permission, except a private backup copy. Third-party asset/font licenses remain separate."
+        },
+        "migration_policy": "keep complete package and local modifications; do not bundle or redistribute automatically; review actual authorized use and preserve LICENSE/ATTRIBUTION/fonts notices"
+      }
+    },
+    {
+      "id": "paper-illustration-image2",
+      "name": "paper-illustration-image2",
+      "target_dir": "paper-illustration-image2",
+      "status": "unavailable",
+      "reason": "only activate after bridge registration, authentication, native imageGeneration smoke test and actual-output review; install of files alone is insufficient",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-illustration-image2/SKILL.md",
+        "upstream_skill_sha256": "b259aef1df0780f95c9103c4739d80829b52bcc8d5ad581c46f66749c289912f",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "paper-poster-html",
+      "name": "paper-poster-html",
+      "target_dir": "paper-poster-html",
+      "status": "unavailable",
+      "reason": "recover full mainline paper-poster-html resources plus notices; browser/print smoke test before final-PDF claims",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-poster-html/SKILL.md",
+        "upstream_skill_sha256": "7b05cbaa334e59bb9ac3ea290d91e2ccc96eef3f1deb3e8f70fcc310be4a6d13",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed",
+        "third_party_notice_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/paper-poster-html/NOTICE.md",
+        "third_party_license": "posterly MIT; preserve NOTICE and LICENSES/posterly-MIT.txt from mainline owner"
+      }
+    },
+    {
+      "id": "paper-slides",
+      "name": "paper-slides",
+      "target_dir": "paper-slides",
+      "status": "unavailable",
+      "reason": "reconcile local Codex adaptation; probe LaTeX, python-pptx and reviewer capability; render an example deck",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-slides/SKILL.md",
+        "upstream_skill_sha256": "2874fc750a60e847f15e19b2cfd4626687c5aeb2c0042e3bc08da0c634042daf",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "paper-talk",
+      "name": "paper-talk",
+      "target_dir": "paper-talk",
+      "status": "unavailable",
+      "reason": "resolve dependent skills, reviewer/model and export adapters; preserve PASS/WARN/FAIL/NOT_APPLICABLE/BLOCKED/ERROR distinctions",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/paper-talk/SKILL.md",
+        "upstream_skill_sha256": "92010297a6bf7295c6128b8fc17a10390eada5c23de3721a50cd3c05aa61e69c",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "slides-polish",
+      "name": "slides-polish",
+      "target_dir": "slides-polish",
+      "status": "unavailable",
+      "reason": "probe rendering and permitted fresh-agent capability; author task inspector/fix adapter; validate rendered pages and notes integrity",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+        "skill_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/skills-codex/slides-polish/SKILL.md",
+        "upstream_skill_sha256": "e496783d0ba09233ffccf9cce4bb933f62523989746120a52861078d7f453b8d",
+        "license": "MIT",
+        "license_source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "nature-paper2ppt",
+      "name": "nature-paper2ppt",
+      "target_dir": "nature-paper2ppt",
+      "status": "unavailable",
+      "reason": "verify package/source hashes, install minimal Python dependencies, reopen PPTX, separately test optional headless renderer",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/Yuan1z0825/nature-skills",
+        "commit": "3f036d8db022eadd1efb3058a432d69a3f3debad",
+        "skill_source_url": "https://github.com/Yuan1z0825/nature-skills/blob/3f036d8db022eadd1efb3058a432d69a3f3debad/skills/nature-paper2ppt/SKILL.md",
+        "upstream_skill_sha256": "a8d0fd14ca0863602cfc76305467d0f5a6ac2c104abedd7f7e86dfcf46bf04cf",
+        "license": "Apache-2.0",
+        "license_source_url": "https://github.com/Yuan1z0825/nature-skills/blob/3f036d8db022eadd1efb3058a432d69a3f3debad/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "sci-figure",
+      "name": "sci-figure",
+      "target_dir": "sci-figure",
+      "status": "unavailable",
+      "reason": "carry AGPL module notice; clarify contradictory boilerplate; use isolated Python environment and test a known PDF/crop",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/ShZhao27208/Aut_Sci_Write",
+        "commit": "357766f90bd42f4f982d054be55c687c27202f22",
+        "skill_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-figure/SKILL.md",
+        "upstream_skill_sha256": "d459a19e524ed6c354ab03c278789cf8a020394a875ccf1f81b4b328a2f59b53",
+        "license": "AGPL-3.0-or-later per module LICENSE and setup.py; contradictory MIT footer in SKILL",
+        "license_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-figure/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "sci-html",
+      "name": "sci-html",
+      "target_dir": "sci-html",
+      "status": "unavailable",
+      "reason": "include package code/resources and license notices; install declared minimal dependencies; smoke-test real output before activation",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/ShZhao27208/Aut_Sci_Write",
+        "commit": "357766f90bd42f4f982d054be55c687c27202f22",
+        "skill_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-html/SKILL.md",
+        "upstream_skill_sha256": "966b961de980d04ff46359c301d8b578ccaaf60a6d50467e495995ead10120ad",
+        "license": "MIT core; PDF path requires separately installed AGPL-3.0-or-later sci-figure and PyMuPDF licensing",
+        "license_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-html/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "sci-ppt",
+      "name": "sci-ppt",
+      "target_dir": "sci-ppt",
+      "status": "unavailable",
+      "reason": "install module/dependencies; prefer local formula renderer; explicitly gate network/AI modes; create/reopen and render a sample deck",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/ShZhao27208/Aut_Sci_Write",
+        "commit": "357766f90bd42f4f982d054be55c687c27202f22",
+        "skill_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-ppt/SKILL.md",
+        "upstream_skill_sha256": "72af5a87e6aefdcc92b3c0547c56c6fe0f5abb98f927e18b91fd7869482a8e61",
+        "license": "MIT module; PyMuPDF and optional dependencies have separate terms",
+        "license_source_url": "https://github.com/ShZhao27208/Aut_Sci_Write/blob/357766f90bd42f4f982d054be55c687c27202f22/skills/sci-ppt/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "show-me",
+      "name": "show-me",
+      "target_dir": "show-me",
+      "status": "unavailable",
+      "reason": "retain manual-only metadata; replace OS open action with available browser/artifact link adapter",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "repository_url": "https://github.com/humanlayer/skills",
+        "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+        "skill_source_url": "https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md",
+        "upstream_skill_sha256": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100",
+        "license": "MIT",
+        "license_source_url": "https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/LICENSE",
+        "verification": "official GitHub API source bytes and license read; no upstream code executed"
+      }
+    },
+    {
+      "id": "visualize",
+      "name": "visualize",
+      "target_dir": "visualize",
+      "status": "system",
+      "reason": "install through official supported host mechanism, respect proprietary terms; detect host capability; otherwise skip inline mode and use an ordinary plotting backend",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "publisher": "OpenAI",
+        "plugin_version": "1.0.114",
+        "license": "Proprietary",
+        "homepage_url": "https://openai.com/",
+        "support_url": "https://help.openai.com/",
+        "repository_url": null,
+        "commit": null,
+        "verification": "local official bundled plugin metadata read; public repository path could not be fetched and is not asserted"
+      }
+    },
+    {
+      "id": "visualize-network-congestion-heatmap",
+      "name": "visualize-network-congestion-heatmap",
+      "target_dir": "visualize-network-congestion-heatmap",
+      "status": "unavailable",
+      "reason": "obtain provenance/license for local skill/helper snapshot; carry hashes; install/probe versioned SUMO and Python plotting dependencies; do not infer a runnable backend from SKILL presence",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "skill_repository_url": null,
+        "commit": null,
+        "license": "unknown for local SKILL/helper bundle",
+        "verification": "local SKILL and scripts inspected; exact-name web searches did not establish authoritative skill upstream",
+        "backend_docs_url": "https://sumo.dlr.de/docs/Tools/Visualization.html",
+        "backend_repository_url": "https://github.com/eclipse-sumo/sumo",
+        "backend_license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
+        "backend_license_note": "SUMO root LICENSE read as EPL-2.0; this is not a license grant for the local skill bundle. Backend version not pinned/tested in this review."
+      }
+    },
+    {
+      "id": "visualize-trajectories-and-timeseries",
+      "name": "visualize-trajectories-and-timeseries",
+      "target_dir": "visualize-trajectories-and-timeseries",
+      "status": "unavailable",
+      "reason": "obtain provenance/license for local skill/helper snapshot; carry hashes; install/probe versioned SUMO and Python plotting dependencies; do not infer a runnable backend from SKILL presence",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "skill_repository_url": null,
+        "commit": null,
+        "license": "unknown for local SKILL/helper bundle",
+        "verification": "local SKILL and scripts inspected; exact-name web searches did not establish authoritative skill upstream",
+        "backend_docs_url": "https://sumo.dlr.de/docs/Tools/Visualization.html",
+        "backend_repository_url": "https://github.com/eclipse-sumo/sumo",
+        "backend_license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
+        "backend_license_note": "SUMO root LICENSE read as EPL-2.0; this is not a license grant for the local skill bundle. Backend version not pinned/tested in this review."
+      }
+    },
+    {
+      "id": "publish-georeferenced-and-animated-results",
+      "name": "publish-georeferenced-and-animated-results",
+      "target_dir": "publish-georeferenced-and-animated-results",
+      "status": "unavailable",
+      "reason": "obtain provenance/license for local skill/helper snapshot; carry hashes; install/probe versioned SUMO and Python plotting dependencies; do not infer a runnable backend from SKILL presence",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "skill_repository_url": null,
+        "commit": null,
+        "license": "unknown for local SKILL/helper bundle",
+        "verification": "local SKILL and scripts inspected; exact-name web searches did not establish authoritative skill upstream",
+        "backend_docs_url": "https://sumo.dlr.de/docs/Tools/Visualization.html",
+        "backend_repository_url": "https://github.com/eclipse-sumo/sumo",
+        "backend_license_url": "https://github.com/eclipse-sumo/sumo/blob/main/LICENSE",
+        "backend_license_note": "SUMO root LICENSE read as EPL-2.0; this is not a license grant for the local skill bundle. Backend version not pinned/tested in this review."
+      }
+    },
+    {
+      "id": "auto-inspire-paper-graphical-abstract",
+      "name": "auto-inspire-paper-graphical-abstract",
+      "target_dir": "auto-inspire-paper-graphical-abstract",
+      "status": "unavailable",
+      "reason": "retain complete authorized parent package, shared rules and notices; do not substitute a public same-name graphical-abstract prompt",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false,
+          "local_notice": "SKILL.md distribution-notice"
+        },
+        "migration_policy": "retain complete authorized parent package, shared rules and notices; do not substitute a public same-name graphical-abstract prompt"
+      }
+    },
+    {
+      "id": "auto-mover-graphical-abstract",
+      "name": "auto-mover-graphical-abstract",
+      "target_dir": "auto-mover-graphical-abstract",
+      "status": "unavailable",
+      "reason": "retain complete authorized parent package, shared rules and notices; do not substitute a public same-name graphical-abstract prompt",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false,
+          "local_notice": "SKILL.md distribution-notice"
+        },
+        "migration_policy": "retain complete authorized parent package, shared rules and notices; do not substitute a public same-name graphical-abstract prompt"
+      }
+    },
+    {
+      "id": "auto-inspire-paper-research-artifacts",
+      "name": "auto-inspire-paper-research-artifacts",
+      "target_dir": "auto-inspire-paper-research-artifacts",
+      "status": "unavailable",
+      "reason": "preserve complete locally authorized package; no public same-name replacement",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false
+        },
+        "migration_policy": "preserve complete locally authorized package; no public same-name replacement"
+      }
+    },
+    {
+      "id": "auto-mover-artifacts",
+      "name": "auto-mover-artifacts",
+      "target_dir": "auto-mover-artifacts",
+      "status": "unavailable",
+      "reason": "preserve complete locally authorized package; no public same-name replacement",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "no_public_fixed_source_verified_for_bundled_identity",
+        "license": {
+          "id": "authorized-copy-only",
+          "verified": false
+        },
+        "migration_policy": "preserve complete locally authorized package; no public same-name replacement"
+      }
+    },
+    {
+      "id": "cell",
+      "name": "cell",
+      "target_dir": "cell",
+      "status": "unavailable",
+      "reason": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "d2984a3c5526119d33d5816495da2326670fd3eb",
+        "commit_date": "2026-12-02T06:02:06Z",
+        "skill_repository_path": "skills/cell/SKILL.md",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/skills/cell/SKILL.md",
+        "public_skill_sha256": "6e8d99e7450162bd72072a10a63abf17429db8e1254c39c1abedb3f15a195fec",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/LICENSE",
+          "sha256": "cf3cf1d74569900e5704377f0ea1330c1071e4e626985f360ae36e08055c2c71"
+        },
+        "migration_policy": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review"
+      }
+    },
+    {
+      "id": "cell_su7",
+      "name": "cell_su7",
+      "target_dir": "cell_su7",
+      "status": "unavailable",
+      "reason": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "d2984a3c5526119d33d5816495da2326670fd3eb",
+        "commit_date": "2026-12-02T06:02:06Z",
+        "skill_repository_path": "skills/cell_su7/SKILL.md",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/skills/cell_su7/SKILL.md",
+        "public_skill_sha256": "8fc48569afc1c662333fe6183df05deae4666784e900328ee10e2469ba6a9d19",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/LICENSE",
+          "sha256": "cf3cf1d74569900e5704377f0ea1330c1071e4e626985f360ae36e08055c2c71"
+        },
+        "migration_policy": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review"
+      }
+    },
+    {
+      "id": "cell_su8",
+      "name": "cell_su8",
+      "target_dir": "cell_su8",
+      "status": "unavailable",
+      "reason": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "verified_lineage_local_differs",
+        "repository": "https://github.com/yrui-cmd/Cell",
+        "ref": "d2984a3c5526119d33d5816495da2326670fd3eb",
+        "commit_date": "2026-12-02T06:02:06Z",
+        "skill_repository_path": "skills/cell_su8/SKILL.md",
+        "skill_url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/skills/cell_su8/SKILL.md",
+        "public_skill_sha256": "884d197f251d8156b26fb57609cc1dfc70b035a399b3e8703aed8752a9105d4f",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/yrui-cmd/Cell/blob/d2984a3c5526119d33d5816495da2326670fd3eb/LICENSE",
+          "sha256": "cf3cf1d74569900e5704377f0ea1330c1071e4e626985f360ae36e08055c2c71"
+        },
+        "migration_policy": "fixed public source differs from installed local copy; preserve current files and do not auto-update, install hooks, credentials, running jobs or charge requests during routing/migration review"
+      }
+    },
+    {
+      "id": "gwas-csea",
+      "name": "gwas-csea",
+      "target_dir": "gwas-csea",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "Locally authored workflow; no public immutable repository was identified in the inspected SKILL/README.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "gokegg-analysis",
+      "name": "gokegg-analysis",
+      "target_dir": "gokegg-analysis",
+      "status": "unavailable",
+      "reason": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts.",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/gokegg/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/gokegg/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      }
+    },
+    {
+      "id": "gsea",
+      "name": "gsea",
+      "target_dir": "gsea",
+      "status": "unavailable",
+      "reason": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts.",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/gsea/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/gsea/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      }
+    },
+    {
+      "id": "ppi-network-analysis",
+      "name": "ppi-network-analysis",
+      "target_dir": "ppi-network-analysis",
+      "status": "unavailable",
+      "reason": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts.",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/ppi-network-analysis/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/ppi-network-analysis/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      }
+    },
+    {
+      "id": "differential-expression-analysis",
+      "name": "differential-expression-analysis",
+      "target_dir": "differential-expression-analysis",
+      "status": "unavailable",
+      "reason": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts.",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/differential-expression-analysis/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/differential-expression-analysis/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      }
+    },
+    {
+      "id": "wgcna-analysis",
+      "name": "wgcna-analysis",
+      "target_dir": "wgcna-analysis",
+      "status": "unavailable",
+      "reason": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts.",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "pinned_path_and_license_verified_content_match_not_checked",
+        "repository": "https://github.com/aipoch/medical-research-skills",
+        "ref": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a",
+        "commit_date": "2026-11-20T06:00:50Z",
+        "skill_repository_path": "awesome-med-research-skills/Data Analysis/wgcna-analysis/SKILL.md",
+        "skill_url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/awesome-med-research-skills/Data%20Analysis/wgcna-analysis/SKILL.md",
+        "license": {
+          "id": "MIT",
+          "verified": true,
+          "url": "https://github.com/aipoch/medical-research-skills/blob/e12621d6a3bdc8ef2def65d467bcf0590cbf761a/LICENSE",
+          "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596"
+        },
+        "migration_policy": "The recursive tree confirms this immutable path, not byte identity of installed content. Preserve local content; do not install whole repository or run setup scripts."
+      }
+    },
+    {
+      "id": "cellchat-cell-communication",
+      "name": "cellchat-cell-communication",
+      "target_dir": "cellchat-cell-communication",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "Local .sciagent-skills registry and installed copy inspected. https://github.com/jaechang-hits/SciAgent-Skills is named by README; commits API returned 404, so no remote pin is asserted.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "earthquake-mc",
+      "name": "earthquake-mc",
+      "target_dir": "earthquake-mc",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "locflow",
+      "name": "locflow",
+      "target_dir": "locflow",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "analyze-simulation-outputs",
+      "name": "analyze-simulation-outputs",
+      "target_dir": "analyze-simulation-outputs",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "build-macroscopic-fundamental-diagram",
+      "name": "build-macroscopic-fundamental-diagram",
+      "target_dir": "build-macroscopic-fundamental-diagram",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "No immutable public source of this exact installed Skill identity was verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "equiflow",
+      "name": "equiflow",
+      "target_dir": "equiflow",
+      "status": "unavailable",
+      "reason": "preserve the actual local installation and notices; do not replace by a same-name repository",
+      "requires": [],
+      "runtime_requirements": [
+        "Read selected SKILL, required resources and entry constraints; source review is not runtime verification."
+      ],
+      "provenance_review": {
+        "status": "unverified",
+        "reason": "PROVENANCE.yaml cites the paper DOI; no immutable public source and license for this installed wrapper were verified.",
+        "migration_policy": "preserve the actual local installation and notices; do not replace by a same-name repository",
+        "license": {
+          "id": null,
+          "verified": false
+        }
+      }
     }
   ],
   "profiles": {
@@ -1383,9 +2307,97 @@
         "mermaid-diagram",
         "paper-illustration",
         "scientific-visualization",
-        "daxuan-science-assets"
+        "daxuan-science-assets",
+        "daxuan-r-writing"
+      ]
+    },
+    "current_complete": {
+      "description": "Every reviewed local identity. Unavailable/system dependencies remain explicit blockers; all_public installs verified public sources.",
+      "skills": [
+        "easyplot",
+        "nature-figure",
+        "ggplot2-pub",
+        "make-sci-data-figures",
+        "StatsVisual-Skill",
+        "StatsVisual-Skill-Extension",
+        "academic-figure-skill",
+        "plot-from-data",
+        "plot-from-image",
+        "cell-visualization-code",
+        "cell-data-figure",
+        "paper-figure",
+        "ssci-plots",
+        "gwas-figure",
+        "gwas-scrna",
+        "auto-inspire-survival-epi",
+        "auto-inspire-scikit-survival",
+        "auto-inspire-shap",
+        "standardize-sci-images",
+        "daxuan-journal-palette",
+        "sci-color-palettes",
+        "polish-sci-figures",
+        "figure-legend-writer",
+        "result-figure-consistencycheck",
+        "auto-inspire-figures",
+        "auto-mover-figures",
+        "auto-inspire-plot-library",
+        "auto-mover-plot-library",
+        "auto-inspire-scientific-visualization",
+        "journal-ggplot-stylebook",
+        "agent-figure-gallery",
+        "figure-spec",
+        "mermaid-diagram",
+        "imagegen",
+        "paper-illustration",
+        "nature-image2ppt",
+        "auto-inspire-image-to-editable-ppt",
+        "auto-mover-editable-slides",
+        "r-topjournal-plotting",
+        "scipilot-figure-skill",
+        "auto-inspire-statsvisual-skill",
+        "auto-inspire-statsvisual-skill-extension",
+        "cell-cns-figure",
+        "daxuan-r-writing",
+        "daxuan-science-assets",
+        "figmirror",
+        "vivid-figure-skill",
+        "vivid-architecture-diagram-skill",
+        "vivid-illustration-skill",
+        "paper-illustration-image2",
+        "paper-poster-html",
+        "paper-slides",
+        "paper-talk",
+        "slides-polish",
+        "nature-paper2ppt",
+        "sci-figure",
+        "sci-html",
+        "sci-ppt",
+        "show-me",
+        "visualize",
+        "visualize-network-congestion-heatmap",
+        "visualize-trajectories-and-timeseries",
+        "publish-georeferenced-and-animated-results",
+        "auto-inspire-paper-graphical-abstract",
+        "auto-mover-graphical-abstract",
+        "auto-inspire-paper-research-artifacts",
+        "auto-mover-artifacts",
+        "cell",
+        "cell_su7",
+        "cell_su8",
+        "gwas-csea",
+        "gokegg-analysis",
+        "gsea",
+        "ppi-network-analysis",
+        "differential-expression-analysis",
+        "wgcna-analysis",
+        "cellchat-cell-communication",
+        "earthquake-mc",
+        "locflow",
+        "analyze-simulation-outputs",
+        "build-macroscopic-fundamental-diagram",
+        "equiflow"
       ]
     }
   },
-  "updated_on": "2026-11-17"
+  "updated_on": "2026-12-02"
 }

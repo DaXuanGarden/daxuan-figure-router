@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.5.0 — 2026-12-02
+
+- Add bounded runtime budgets, explicit offline wheels, isolated pip configuration/cache, durable runtime status and structured venv creation failures.
+- Restrict setup source-review queues to figure candidates, preserving ordinary non-figure Skills.
+- Remove author-specific filesystem links from the public showcase and historical reports.
+
+### Installed Skill coverage and portable setup
+
+- Review 82 local rendering, reference and helper capabilities across all discovered user/project/plugin roots. Keep 73 version-specific metadata exclusions explicit and unknown sources visible.
+- Bind relocatable routes to reviewed source hashes and allowed paths; index resolved paths once for large libraries. Do not equate discovery with executable backends.
+- Add explicit bootstrap for 22 pinned public sources, existing-install skips, licence receipts and optional isolated Python/R profiles; preserve the original file-only installer.
+- Use small pinned Git trees first and bounded archives as fallback. Reject malformed archives and incomplete runtime preparation; never execute downloaded Skill hooks.
+- Preserve local customized/restricted packages and host dependencies; emit a per-server source review queue and setup report. No public release or remote push is included.
+
 ## 2026-12-02 — Skill feedback and figure reinspection (local, unreleased)
 
 - Preserve the current installed baseline, including local capability-review and atlas improvements absent from the source checkout.

@@ -214,6 +214,14 @@ def catalog_targets(entry: dict[str, Any], roots: list[Path], explicit_roots: bo
         targets.append(mapped_home_path(relative))
         if explicit_roots and not Path(relative).is_absolute():
             targets.extend(root / relative for root in roots if not root.is_file())
+    # Explicit reviewed portable locations, not name-only or hash-only matching.
+    # This lets a verified installation move from .agents/nested packages to a
+    # new Codex skills root without inheriting unreviewed same-name variants.
+    for relative in entry.get("portable_paths", {}):
+        parts = Path(relative).parts
+        if Path(relative).is_absolute() or ".." in parts or "\\" in relative:
+            raise ValueError("portable_paths must stay inside a skill scan root")
+        targets.extend(root / relative for root in roots if not root.is_file())
     return list(dict.fromkeys(absolute(path) for path in targets))
 
 
@@ -233,6 +241,9 @@ def entry_source_state(path: Path, entry: dict[str, Any], digest: str, roots: li
         if relative in entry.get("source_hashes", {})
         and any(same_path(path, target) for target in catalog_targets({"relative_paths": [relative]}, roots, explicit_roots))
     }
+    for relative, hashes in entry.get("portable_paths", {}).items():
+        if any(same_path(path, root / relative) for root in roots if not root.is_file()):
+            expected.update(hashes)
     return "unchanged" if digest in expected else ("changed_since_review" if expected else "untracked")
 
 
@@ -295,7 +306,18 @@ def installation(path: Path, entries: list[dict[str, Any]], digest: str, roots: 
 
 def discover(roots: list[Path], catalog: dict[str, Any], explicit_roots: bool) -> tuple[list[dict[str, Any]], list[dict[str, str]]]:
     paths, warnings = scan_paths(roots)
-    bindings = [(entry, catalog_targets(entry, roots, explicit_roots)) for entry in catalog["entries"]]
+    # Resolve each target once. Comparing every installed path with every card
+    # repeatedly resolves symlinks and becomes costly for large Skill libraries.
+    bindings: dict[Path, dict[str, dict[str, Any]]] = {}
+    def path_keys(path):
+        try:
+            return {path, path.resolve()}
+        except (OSError, RuntimeError):
+            return {path}
+    for entry in catalog["entries"]:
+        for target in catalog_targets(entry, roots, explicit_roots):
+            for key in path_keys(target):
+                bindings.setdefault(key, {})[entry['id']] = entry
     groups: dict[str, dict[str, Any]] = {}
     router_skill = Path(__file__).resolve().parent.parent / "SKILL.md"
     for path in paths:
@@ -310,7 +332,8 @@ def discover(roots: list[Path], catalog: dict[str, Any], explicit_roots: bool) -
         metadata = parse_metadata(raw.decode("utf-8", errors="replace"), path.parent.name)
         if metadata["name"] == "daxuan-figure-router":
             continue
-        entries = [entry for entry, targets in bindings if any(same_path(path, target) for target in targets)]
+        matched = {identifier: entry for key in path_keys(path) for identifier, entry in bindings.get(key, {}).items()}
+        entries = list(matched.values())
         group = groups.setdefault(digest, {
             **metadata, "content_sha256": digest, "installations": [], "catalog_entries": [],
             "aliases": [], "directory_names": [],
