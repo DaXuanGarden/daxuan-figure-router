@@ -36,3 +36,7 @@ jobs:
         run: |
           python examples/review-cycle/render_demo.py --outdir local-reports/ci-smoke
           python scripts/comparison.py check --run local-reports/ci-smoke/comparison
+      - name: Render the five Python gallery examples and check published assets
+        run: |
+          python examples/gallery/render.py --outdir local-reports/gallery-smoke
+          python scripts/gallery_examples.py check

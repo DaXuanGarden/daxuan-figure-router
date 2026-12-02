@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — 2026-12-02
+
+- Replace the small README showcase with six reproducible scientific figure examples in both languages: forest, enrichment, concentric evidence, score matrix, Manhattan and paired observations in R.
+- Remove the unrelated AI-practice footer and its QR asset. Keep the actual author, license and scientific sources.
+- Ship frozen inputs, original Python/R drawing code, native PNG/SVG/PDF exports and displayed-record audits. Five datasets are labelled synthetic; the paired example preserves the public R sleep observations and subject IDs.
+- Add read-only example discovery and source-to-display checks, including paired identity, missing records, changed values, file integrity and editable SVG content. Renderers check actual artist values without recomputing statistics.
+- Add regression coverage and actual Python gallery rendering to CI. Inspect real PNG/PDF/SVG outputs before publishing; checks do not substitute for visual or scientific review.
+
 ## 0.6.0 — 2026-12-02
 
 - Make English the default README and provide a matching Simplified Chinese guide. Remove unrelated biography, donation links, QR assets and inherited profile metadata.

@@ -1,0 +1,7 @@
+record,label,cohort,estimate,lower,upper
+F1,Study A,Discovery,0.24,0.1,0.38
+F2,Study B,Discovery,0.21,0.14,0.28
+F3,Study C,Discovery,0.17,-0.02,0.36
+F4,Study A,Validation,0.42,0.16,0.68
+F5,Study B,Validation,0.34,0.19,0.49
+F6,Study C,Validation,0.29,0.08,0.5

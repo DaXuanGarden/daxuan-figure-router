@@ -9,6 +9,8 @@ Find the right installed Skill for a scientific figure, keep the project's exist
 
 The router discovers Skills in user, project and plugin directories. Its reviewed catalog contains **82 plotting and helper capabilities**. This is a routing directory; the default installation targets the **8 priority Skills** below.
 
+[See the six scientific figure examples](#scientific-figure-examples) · [Reproduce the figures](examples/gallery/README.md)
+
 ## Install and initialize
 
 Requires Python 3.10+, Git and a host that supports Agent Skills. On a fresh machine:
@@ -87,29 +89,69 @@ Use the [comparison workflow](references/comparison-workflow.md) to collect actu
 
 `reviewed_for_delivery` records declared reviews and file-integrity checks. It is not automatic scientific, aesthetic or journal approval. Existing code and language remain the starting point for small edits.
 
-## Examples and verification
+## Scientific figure examples
 
-![Synthetic estimates rendered in an isolated Python environment](showcase/runtime-smoke.png)
+Six independent input tables, with full-width previews, source data and native exports. The first five are explicitly synthetic; the paired example uses public R data. These standalone demos illustrate the workflow; suggested Skill routes do not mean every routed Skill generated the examples.
 
-This [runtime smoke example](showcase/runtime-smoke.md) rendered explicitly synthetic estimates into three layouts and PNG/SVG/PDF. It checks supplied plotting values and the comparison pipeline; its QA remains `unreviewed` until actual review. It does not validate every third-party backend.
+### Supplied effects and confidence intervals
 
-| Example | What it demonstrates |
-|---|---|
-| [Accepted-results comparison](examples/comparison/README.md) | Existing plotting and palette Skills, actual candidates, recorded selection |
-| [Review cycle](examples/review-cycle/README.md) | Frozen files, attributed feedback, revision and review of the new render |
-| [GWAS recipes](examples/gwas/README.md) | Display contracts for completed GWAS/post-GWAS results |
-| [Method evidence](examples/method-evidence/README.md) | Synthetic method counts and comparison of encodings |
-| [Cluster membership](examples/cluster-membership/README.md) | Synthetic membership mapping across aligned panels |
+[![Supplied effects and confidence intervals](examples/gallery/figures/forest.png)](examples/gallery/figures/forest.png)
 
-Run the portable verification suite without installing the catalog's third-party Skills:
+Synthetic · six supplied estimates in two cohorts. Estimate and interval values occupy a separate aligned column.
+
+[Data](examples/gallery/data/forest.csv) · [Source](examples/gallery/render.py) · [SVG](examples/gallery/figures/forest.svg) · [PDF](examples/gallery/figures/forest.pdf)
+
+### Pathway evidence as a dot plot
+
+[![Pathway evidence as a dot plot](examples/gallery/figures/enrichment.png)](examples/gallery/figures/enrichment.png)
+
+Synthetic · all nine supplied terms, including one above q = 0.05. Dot area shows gene count; the dashed reference is q = 0.05. No enrichment or FDR calculation is run.
+
+[Data](examples/gallery/data/enrichment.csv) · [Source](examples/gallery/render.py) · [SVG](examples/gallery/figures/enrichment.svg) · [PDF](examples/gallery/figures/enrichment.pdf)
+
+### Method evidence in concentric rings
+
+[![Method evidence in concentric rings](examples/gallery/figures/circular.png)](examples/gallery/figures/circular.png)
+
+Synthetic · ten fictional gene labels and thirty supplied binary flags. Inner to outer: MAGMA, TWAS, SMR. Flags are associations supplied to the display, not a causal evidence grade.
+
+[Data](examples/gallery/data/circular.csv) · [Source](examples/gallery/render.py) · [SVG](examples/gallery/figures/circular.svg) · [PDF](examples/gallery/figures/circular.pdf)
+
+### Gene-by-tissue score matrix
+
+[![Gene-by-tissue score matrix](examples/gallery/figures/heatmap.png)](examples/gallery/figures/heatmap.png)
+
+Synthetic · all sixty supplied values, with a colour scale centred on zero. The illustration does not estimate tissue enrichment or gene expression.
+
+[Data](examples/gallery/data/heatmap.csv) · [Source](examples/gallery/render.py) · [SVG](examples/gallery/figures/heatmap.svg) · [PDF](examples/gallery/figures/heatmap.pdf)
+
+### Manhattan-style illustration
+
+[![Manhattan-style illustration](examples/gallery/figures/manhattan.png)](examples/gallery/figures/manhattan.png)
+
+Synthetic · 1,540 mock records across 22 illustrative chromosomes. The dashed P = 5 × 10⁻⁸ line is a display reference; no GWAS, LD model or locus annotation is computed.
+
+[Data](examples/gallery/data/manhattan.csv) · [Source](examples/gallery/render.py) · [SVG](examples/gallery/figures/manhattan.svg) · [PDF](examples/gallery/figures/manhattan.pdf)
+
+### Paired public observations, rendered in R
+
+[![Paired public observations, rendered in R](examples/gallery/figures/statistics.png)](examples/gallery/figures/statistics.png)
+
+Public data · R datasets::sleep, ten subjects observed under both drugs. All twenty values show extra sleep relative to control, in hours. Small fixed horizontal offsets separate nearby points; paired IDs and vertical values are unchanged. No P value is computed.
+
+[Data](examples/gallery/data/sleep.csv) · [Source](examples/gallery/statistics.R) · [SVG](examples/gallery/figures/statistics.svg) · [PDF](examples/gallery/figures/statistics.pdf)
+
+[Reproduce all examples and inspect their contracts](examples/gallery/README.md). Open the full-size PNG or vector export for dense labels on a small screen.
+
+## Verification
 
 ```bash
+python3 -B "$ROUTER_SKILL/scripts/gallery_examples.py" list --tag omics
+python3 -B "$ROUTER_SKILL/scripts/gallery_examples.py" check
 python3 -B "$ROUTER_SKILL/scripts/verify.py"
 ```
 
-CI checks Python 3.10/3.13; current results are available through the Tests badge. Tests and synthetic demos do not substitute for checking your scientific inputs and actual exported figures.
-
-The [0.6.0 change report (中文)](reports/core-onboarding-20261202.md) records the source checks and setup scenarios.
+The gallery checker compares displayed records with the source tables, checks recorded hashes and native formats, and keeps synthetic/public provenance explicit. It does not award scientific or aesthetic approval. CI runs Python 3.10/3.13 tests and actual example rendering.
 
 ## Source and execution boundaries
 
@@ -123,7 +165,3 @@ Details: [capability catalog](references/capabilities.json), [entry contracts](r
 ## Author and license
 
 Created and maintained by **Daxuan ([DaXuanGarden](https://github.com/DaXuanGarden))**. Original router code and documentation are licensed under [MIT](LICENSE).
-
-Chinese AI practice notes: WeChat public account **大轩的成长花园**.
-
-<img src="assets/daxuan-profile/daxuan_wechat_qr.png" alt="大轩的成长花园 WeChat public account" width="180" />

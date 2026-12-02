@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "scope": "Six independent examples, not six views of the same dataset. Candidate Skill routes are suggestions, not claims that those Skills produced these exports.",
+  "examples": [
+    {
+      "id": "forest",
+      "title": {
+        "en": "Supplied effect estimates",
+        "zh-CN": "已提供的效应与区间"
+      },
+      "data_kind": "synthetic",
+      "analysis_effect": "none",
+      "route_claim": "illustration_only",
+      "candidate_skills": [
+        "easyplot",
+        "StatsVisual-Skill",
+        "ggplot2-pub"
+      ],
+      "tags": [
+        "forest",
+        "interval",
+        "森林图",
+        "效应"
+      ],
+      "id_columns": [
+        "record"
+      ],
+      "value_columns": [
+        "label",
+        "cohort",
+        "estimate",
+        "lower",
+        "upper"
+      ],
+      "source_records": 6,
+      "source": {
+        "path": "data/forest.csv",
+        "sha256": "2779af21a7784096ec4c7f107b1b9bae82b336a34657d704d6c3301edf27005d"
+      },
+      "renderer": {
+        "path": "render.py",
+        "sha256": "96ba6d4cc9a79bd9f408de42c674387375f1fb9e1b098a40f59d8b9b84d541ea"
+      },
+      "displayed": {
+        "path": "figures/forest-displayed.csv",
+        "sha256": "2779af21a7784096ec4c7f107b1b9bae82b336a34657d704d6c3301edf27005d"
+      },
+      "artifacts": {
+        "png": {
+          "path": "figures/forest.png",
+          "sha256": "2783f491a77748ec1651d5f76bd2b086471540baa0e1b45e540da9ece9676662"
+        },
+        "svg": {
+          "path": "figures/forest.svg",
+          "sha256": "92813d55b420e56f34d1467ec7022f6cb9464c79a6a98eadd59b61098c087159"
+        },
+        "pdf": {
+          "path": "figures/forest.pdf",
+          "sha256": "73d5cf00154fa1e33bd91f9c457e219d647b1082f9afd1f1c3b1226dc033fe86"
+        }
+      },
+      "visual_review": "reviewed_for_showcase; not journal/scientific certification"
+    },
+    {
+      "id": "enrichment",
+      "title": {
+        "en": "Pathway evidence",
+        "zh-CN": "通路证据点图"
+      },
+      "data_kind": "synthetic",
+      "analysis_effect": "none",
+      "route_claim": "illustration_only",
+      "candidate_skills": [
+        "make-sci-data-figures",
+        "gwas-figure"
+      ],
+      "tags": [
+        "enrichment",
+        "pathway",
+        "富集",
+        "omics"
+      ],
+      "id_columns": [
+        "record"
+      ],
+      "value_columns": [
+        "term",
+        "q",
+        "genes"
+      ],
+      "source_records": 9,
+      "source": {
+        "path": "data/enrichment.csv",
+        "sha256": "dc2915c8212db59109fbaf2cfad5e79a377510cd4f7f7c8616e944b13c4341e5"
+      },
+      "renderer": {
+        "path": "render.py",
+        "sha256": "96ba6d4cc9a79bd9f408de42c674387375f1fb9e1b098a40f59d8b9b84d541ea"
+      },
+      "displayed": {
+        "path": "figures/enrichment-displayed.csv",
+        "sha256": "dc2915c8212db59109fbaf2cfad5e79a377510cd4f7f7c8616e944b13c4341e5"
+      },
+      "artifacts": {
+        "png": {
+          "path": "figures/enrichment.png",
+          "sha256": "ee4db53931f9e728e77af0078f6e943dafa5c240596e19579d5f4feb87e2d9d1"
+        },
+        "svg": {
+          "path": "figures/enrichment.svg",
+          "sha256": "667026e1f463557833dedacb3fbc12b6e9456f93837ef8b97d2a206ae104db15"
+        },
+        "pdf": {
+          "path": "figures/enrichment.pdf",
+          "sha256": "1c7e30fcddcd23411fdb1f34830a270eadd843fcbba695624c80cd8f68b99c2b"
+        }
+      },
+      "visual_review": "reviewed_for_showcase; not journal/scientific certification"
+    },
+    {
+      "id": "circular",
+      "title": {
+        "en": "Method evidence in rings",
+        "zh-CN": "方法证据环形图"
+      },
+      "data_kind": "synthetic",
+      "analysis_effect": "none",
+      "route_claim": "illustration_only",
+      "candidate_skills": [
+        "gwas-figure",
+        "easyplot"
+      ],
+      "tags": [
+        "circular",
+        "evidence",
+        "环形",
+        "证据",
+        "omics"
+      ],
+      "id_columns": [
+        "record"
+      ],
+      "value_columns": [
+        "gene",
+        "method",
+        "support"
+      ],
+      "source_records": 30,
+      "source": {
+        "path": "data/circular.csv",
+        "sha256": "cacd8417498397f832f27cdd557f76d6ab2758585843c91edad5ca62c2941dc8"
+      },
+      "renderer": {
+        "path": "render.py",
+        "sha256": "96ba6d4cc9a79bd9f408de42c674387375f1fb9e1b098a40f59d8b9b84d541ea"
+      },
+      "displayed": {
+        "path": "figures/circular-displayed.csv",
+        "sha256": "cacd8417498397f832f27cdd557f76d6ab2758585843c91edad5ca62c2941dc8"
+      },
+      "artifacts": {
+        "png": {
+          "path": "figures/circular.png",
+          "sha256": "a911d467b3be91f686c92226289864d23dd4a187def967494f025c4adc8506ab"
+        },
+        "svg": {
+          "path": "figures/circular.svg",
+          "sha256": "57db7941ab83e3fb768b6feb80495d6a04d0cae4bd166c2ce50343baf326a8ff"
+        },
+        "pdf": {
+          "path": "figures/circular.pdf",
+          "sha256": "bb8ce8036fd93fd91d99900b4a35cff8d293fcea5e86821100ab14a3b80ca6dc"
+        }
+      },
+      "visual_review": "reviewed_for_showcase; not journal/scientific certification"
+    },
+    {
+      "id": "heatmap",
+      "title": {
+        "en": "Gene-by-tissue matrix",
+        "zh-CN": "基因与组织矩阵"
+      },
+      "data_kind": "synthetic",
+      "analysis_effect": "none",
+      "route_claim": "illustration_only",
+      "candidate_skills": [
+        "easyplot",
+        "academic-figure-skill"
+      ],
+      "tags": [
+        "heatmap",
+        "matrix",
+        "gene",
+        "tissue",
+        "热图",
+        "组织",
+        "omics"
+      ],
+      "id_columns": [
+        "record"
+      ],
+      "value_columns": [
+        "gene",
+        "tissue",
+        "score"
+      ],
+      "source_records": 60,
+      "source": {
+        "path": "data/heatmap.csv",
+        "sha256": "4acc27d7fa94b87c5871a98fbf7d99ac83b4f02b06f094fd5ded5dc34b70a906"
+      },
+      "renderer": {
+        "path": "render.py",
+        "sha256": "96ba6d4cc9a79bd9f408de42c674387375f1fb9e1b098a40f59d8b9b84d541ea"
+      },
+      "displayed": {
+        "path": "figures/heatmap-displayed.csv",
+        "sha256": "4acc27d7fa94b87c5871a98fbf7d99ac83b4f02b06f094fd5ded5dc34b70a906"
+      },
+      "artifacts": {
+        "png": {
+          "path": "figures/heatmap.png",
+          "sha256": "2fed3537973c3b8ef4bccce99675f7d0165afce7dbb80c071ce5d475cfb51b3c"
+        },
+        "svg": {
+          "path": "figures/heatmap.svg",
+          "sha256": "153ce2ea42abe04e0cb3b66c3e3e2e4ee07b01eaa1d6189829f2bc9724d1dd05"
+        },
+        "pdf": {
+          "path": "figures/heatmap.pdf",
+          "sha256": "fd7c555a27302c2b2d781b0c029bdc5ec5025f2a9e4b535d501acd79f1744d7e"
+        }
+      },
+      "visual_review": "reviewed_for_showcase; not journal/scientific certification"
+    },
+    {
+      "id": "manhattan",
+      "title": {
+        "en": "Manhattan-style illustration",
+        "zh-CN": "Manhattan 样式示例"
+      },
+      "data_kind": "synthetic",
+      "analysis_effect": "none",
+      "route_claim": "illustration_only",
+      "candidate_skills": [
+        "gwas-figure",
+        "make-sci-data-figures"
+      ],
+      "tags": [
+        "manhattan",
+        "GWAS",
+        "曼哈顿"
+      ],
+      "id_columns": [
+        "record"
+      ],
+      "value_columns": [
+        "chromosome",
+        "position",
+        "p",
+        "label"
+      ],
+      "source_records": 1540,
+      "source": {
+        "path": "data/manhattan.csv",
+        "sha256": "985441a0fada535c4cc75b3d84a43af2131596324c87504b455e4fa93f2331c1"
+      },
+      "renderer": {
+        "path": "render.py",
+        "sha256": "96ba6d4cc9a79bd9f408de42c674387375f1fb9e1b098a40f59d8b9b84d541ea"
+      },
+      "displayed": {
+        "path": "figures/manhattan-displayed.csv",
+        "sha256": "985441a0fada535c4cc75b3d84a43af2131596324c87504b455e4fa93f2331c1"
+      },
+      "artifacts": {
+        "png": {
+          "path": "figures/manhattan.png",
+          "sha256": "14c038e665504bf23b96d8d469c8372b8f8fc3cd03912babcf8800fa58156616"
+        },
+        "svg": {
+          "path": "figures/manhattan.svg",
+          "sha256": "e12d96f5a00c2a01fea757f3b9f6ca2b5f73a2597028d0c74618c1d7fbe856bb"
+        },
+        "pdf": {
+          "path": "figures/manhattan.pdf",
+          "sha256": "92b4fcd19178785c798144809d0dbfd8ebfe38d2d4f42a6496a4e7534935b544"
+        }
+      },
+      "visual_review": "reviewed_for_showcase; not journal/scientific certification"
+    },
+    {
+      "id": "paired",
+      "title": {
+        "en": "Public paired observations",
+        "zh-CN": "公开配对观测"
+      },
+      "data_kind": "public_observations",
+      "analysis_effect": "none",
+      "route_claim": "illustration_only",
+      "candidate_skills": [
+        "StatsVisual-Skill",
+        "ggplot2-pub"
+      ],
+      "tags": [
+        "paired",
+        "clinical",
+        "配对",
+        "重复观测"
+      ],
+      "id_columns": [
+        "ID",
+        "group"
+      ],
+      "value_columns": [
+        "extra"
+      ],
+      "source_records": 20,
+      "source": {
+        "path": "data/sleep.csv",
+        "sha256": "c45604d3160d61f40535c8773b1762e120e47b824d95521950ea54ca17516fd9"
+      },
+      "renderer": {
+        "path": "statistics.R",
+        "sha256": "8e64409ee4128f6736a785947fdb3e3ad8ba030c8343e6db5c65905bc4d3af1b"
+      },
+      "displayed": {
+        "path": "figures/paired-values.csv",
+        "sha256": "eb9958589b8685a924352df85c9a37f62f643cdbeba5e19bfb4645a75547d16d"
+      },
+      "artifacts": {
+        "png": {
+          "path": "figures/statistics.png",
+          "sha256": "1d6272ba6496f4e6f16980aaa2c7c8c31f78ad427425b5b5b4b250934cdcc11a"
+        },
+        "svg": {
+          "path": "figures/statistics.svg",
+          "sha256": "727ea6171159ff30983d5ba4fd31b509b19ee2ff77588879c848d5df5ad2bdf4"
+        },
+        "pdf": {
+          "path": "figures/statistics.pdf",
+          "sha256": "4b152304b05e4fb267e7194fff8fd804285a31ff31496996e7c2e5ae359a2e50"
+        }
+      },
+      "visual_review": "reviewed_for_showcase; not journal/scientific certification",
+      "source_url": "https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/sleep.html",
+      "display_layout": "paired_wide"
+    }
+  ]
+}

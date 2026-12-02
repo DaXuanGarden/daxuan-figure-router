@@ -1,0 +1,5 @@
+# Frozen CSV fixtures and audits use the CSV writer's standard CRLF endings.
+examples/gallery/data/*.csv whitespace=cr-at-eol
+examples/gallery/figures/*.csv whitespace=cr-at-eol
+# Keep native SVG path formatting from the Matplotlib / svglite exporters.
+examples/gallery/figures/*.svg whitespace=-blank-at-eol

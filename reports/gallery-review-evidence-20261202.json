@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "review_status": "complete_no_blocking_showcase_issue_found",
+  "independent_reviewer": true,
+  "examples": [
+    {
+      "id": "forest",
+      "source_csv": "examples/gallery/data/forest.csv",
+      "input_rows": 6,
+      "input_sha256": "2779af21a7784096ec4c7f107b1b9bae82b336a34657d704d6c3301edf27005d",
+      "actual_png_visually_read": true,
+      "visual_result": "No unresolved clipping or label collision found in v2. Labels and encodings readable in the actual PNG; no marketing titles.",
+      "assets": {
+        "png": {
+          "path": "examples/gallery/figures/forest.png",
+          "sha256": "2783f491a77748ec1651d5f76bd2b086471540baa0e1b45e540da9ece9676662"
+        },
+        "svg": {
+          "path": "examples/gallery/figures/forest.svg",
+          "sha256": "92813d55b420e56f34d1467ec7022f6cb9464c79a6a98eadd59b61098c087159"
+        },
+        "pdf": {
+          "path": "examples/gallery/figures/forest.pdf",
+          "sha256": "73d5cf00154fa1e33bd91f9c457e219d647b1082f9afd1f1c3b1226dc033fe86"
+        }
+      },
+      "svg_mapping": {
+        "marks": 6,
+        "mapping": "Six supplied point estimates, lower/upper endpoints and numeric CI labels; reference zero for illustrative additive effects.",
+        "svg_coordinate_max_error_pt": 4.729839133688074e-07
+      }
+    },
+    {
+      "id": "enrichment",
+      "source_csv": "examples/gallery/data/enrichment.csv",
+      "input_rows": 9,
+      "input_sha256": "dc2915c8212db59109fbaf2cfad5e79a377510cd4f7f7c8616e944b13c4341e5",
+      "actual_png_visually_read": true,
+      "visual_result": "No unresolved clipping or label collision found in v2. Labels and encodings readable in the actual PNG; no marketing titles.",
+      "assets": {
+        "png": {
+          "path": "examples/gallery/figures/enrichment.png",
+          "sha256": "ee4db53931f9e728e77af0078f6e943dafa5c240596e19579d5f4feb87e2d9d1"
+        },
+        "svg": {
+          "path": "examples/gallery/figures/enrichment.svg",
+          "sha256": "667026e1f463557833dedacb3fbc12b6e9456f93837ef8b97d2a206ae104db15"
+        },
+        "pdf": {
+          "path": "examples/gallery/figures/enrichment.pdf",
+          "sha256": "1c7e30fcddcd23411fdb1f34830a270eadd843fcbba695624c80cd8f68b99c2b"
+        }
+      },
+      "svg_mapping": {
+        "marks": 9,
+        "mapping": "Every supplied q maps to -log10(q); scatter area is 6 times supplied gene count; ordering by supplied q only.",
+        "svg_coordinate_max_error_pt": 4.774514081873349e-07,
+        "svg_gene_count_from_marker_area_max_error": 2.707312660277239e-06
+      }
+    },
+    {
+      "id": "circular",
+      "source_csv": "examples/gallery/data/circular.csv",
+      "input_rows": 30,
+      "input_sha256": "cacd8417498397f832f27cdd557f76d6ab2758585843c91edad5ca62c2941dc8",
+      "actual_png_visually_read": true,
+      "visual_result": "Final repository PNG and in-memory PDF render read: no ring/label collision or clipping; Not flagged correctly describes supplied zero flags without a biological detection claim.",
+      "assets": {
+        "png": {
+          "path": "examples/gallery/figures/circular.png",
+          "sha256": "a911d467b3be91f686c92226289864d23dd4a187def967494f025c4adc8506ab"
+        },
+        "svg": {
+          "path": "examples/gallery/figures/circular.svg",
+          "sha256": "57db7941ab83e3fb768b6feb80495d6a04d0cae4bd166c2ce50343baf326a8ff"
+        },
+        "pdf": {
+          "path": "examples/gallery/figures/circular.pdf",
+          "sha256": "bb8ce8036fd93fd91d99900b4a35cff8d293fcea5e86821100ab14a3b80ca6dc"
+        }
+      },
+      "svg_mapping": {
+        "marks": 30,
+        "mapping": "10 genes × 3 methods; all 30 actual sector fills match supplied binary support; method identity is MAGMA/TWAS/SMR, not causal rank.",
+        "svg_fill_mismatches": 0
+      }
+    },
+    {
+      "id": "heatmap",
+      "source_csv": "examples/gallery/data/heatmap.csv",
+      "input_rows": 60,
+      "input_sha256": "4acc27d7fa94b87c5871a98fbf7d99ac83b4f02b06f094fd5ded5dc34b70a906",
+      "actual_png_visually_read": true,
+      "visual_result": "No unresolved clipping or label collision found in v2. Labels and encodings readable in the actual PNG; no marketing titles.",
+      "assets": {
+        "png": {
+          "path": "examples/gallery/figures/heatmap.png",
+          "sha256": "2fed3537973c3b8ef4bccce99675f7d0165afce7dbb80c071ce5d475cfb51b3c"
+        },
+        "svg": {
+          "path": "examples/gallery/figures/heatmap.svg",
+          "sha256": "153ce2ea42abe04e0cb3b66c3e3e2e4ee07b01eaa1d6189829f2bc9724d1dd05"
+        },
+        "pdf": {
+          "path": "examples/gallery/figures/heatmap.pdf",
+          "sha256": "fd7c555a27302c2b2d781b0c029bdc5ec5025f2a9e4b535d501acd79f1744d7e"
+        }
+      },
+      "svg_mapping": {
+        "marks": 60,
+        "mapping": "6 tissues × 10 genes; all 60 actual cell fills match supplied illustrative Z scores under the declared centered diverging scale.",
+        "svg_fill_mismatches": 0
+      }
+    },
+    {
+      "id": "manhattan",
+      "source_csv": "examples/gallery/data/manhattan.csv",
+      "input_rows": 1540,
+      "input_sha256": "985441a0fada535c4cc75b3d84a43af2131596324c87504b455e4fa93f2331c1",
+      "actual_png_visually_read": true,
+      "visual_result": "No unresolved clipping or label collision found in v2. Labels and encodings readable in the actual PNG; no marketing titles.",
+      "assets": {
+        "png": {
+          "path": "examples/gallery/figures/manhattan.png",
+          "sha256": "14c038e665504bf23b96d8d469c8372b8f8fc3cd03912babcf8800fa58156616"
+        },
+        "svg": {
+          "path": "examples/gallery/figures/manhattan.svg",
+          "sha256": "e12d96f5a00c2a01fea757f3b9f6ca2b5f73a2597028d0c74618c1d7fbe856bb"
+        },
+        "pdf": {
+          "path": "examples/gallery/figures/manhattan.pdf",
+          "sha256": "92b4fcd19178785c798144809d0dbfd8ebfe38d2d4f42a6496a4e7534935b544"
+        }
+      },
+      "svg_mapping": {
+        "marks": 1540,
+        "highlight_overlays": 3,
+        "mapping": "22 chromosomes × 70 supplied records; exact illustrative coordinate offsets and -log10(P) preserved. The three highlights overplot existing records.",
+        "svg_coordinate_max_error_pt": 4.99941833709272e-07
+      }
+    },
+    {
+      "id": "sleep_paired_observations",
+      "source_csv": "examples/gallery/data/sleep.csv",
+      "input_rows": 20,
+      "input_sha256": "c45604d3160d61f40535c8773b1762e120e47b824d95521950ea54ca17516fd9",
+      "actual_png_visually_read": true,
+      "visual_result": "Drug 1/Drug 2 labels and hours relative to control are clear; nearby observations are separated; negative and zero observations remain; no clipping or significance annotations found.",
+      "assets": {
+        "png": {
+          "path": "examples/gallery/figures/statistics.png",
+          "sha256": "1d6272ba6496f4e6f16980aaa2c7c8c31f78ad427425b5b5b4b250934cdcc11a"
+        },
+        "svg": {
+          "path": "examples/gallery/figures/statistics.svg",
+          "sha256": "727ea6171159ff30983d5ba4fd31b509b19ee2ff77588879c848d5df5ad2bdf4"
+        },
+        "pdf": {
+          "path": "examples/gallery/figures/statistics.pdf",
+          "sha256": "4b152304b05e4fb267e7194fff8fd804285a31ff31496996e7c2e5ae359a2e50"
+        }
+      },
+      "svg_mapping": {
+        "circles": 20,
+        "paired_polylines": 10,
+        "all_20_y_positions_equal_v1": true,
+        "all_paired_line_endpoints_match_points": true,
+        "same_fixed_horizontal_offset_under_each_drug": true,
+        "pair_x_spacing_pt_range": [
+          213.15999999999997,
+          213.17000000000002
+        ],
+        "max_v1_source_value_mapping_rounding_error_pt": 0.0200000000000351
+      }
+    }
+  ],
+  "source_and_export_catalog": "../examples/gallery/catalog.json",
+  "verification_performed": {
+    "actual_png_visual_review": [
+      "examples/gallery/figures/forest.png",
+      "examples/gallery/figures/enrichment.png",
+      "examples/gallery/figures/circular.png",
+      "examples/gallery/figures/heatmap.png",
+      "examples/gallery/figures/manhattan.png",
+      "examples/gallery/figures/statistics.png"
+    ],
+    "native_pdf_review": "All six final PDFs opened, text/page boxes extracted and rasterized in memory at 144 dpi. Five raster outputs equal the previously reviewed v2 render; the final circular PDF was also displayed and visually read. All PDFs contain zero embedded raster images.",
+    "svg_mapping": "Explicit source-to-mark checks: 6 forest estimates/intervals, 9 enrichment positions and areas, 30 circular flags, 60 heatmap cell fills, 1540 Manhattan positions/P values; R SVG contains 20 exact-y points and 10 preserved paired lines. Final SVG signatures retain these mappings.",
+    "base_R_public_data_comparison": "Actual Rscript --vanilla read-only equality check against datasets::sleep passed: 20 observations, 10 pairs. No inference was run.",
+    "gallery_checker": "Actually ran python3 -B scripts/gallery_examples.py check; exit 0, six source/display/hash/native-format contracts passed. Checker source was inspected before execution.",
+    "full_test_suite": "Not run by this independent reviewer. CI status was not used as a substitute for image/data inspection."
+  },
+  "scope_limit": "Actual inspection of six examples, not certification of every routed Skill or scientific inference"
+}

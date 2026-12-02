@@ -275,6 +275,23 @@ Vivid 需保留父包，FigMirror 另需 Agent 配置，官方插件需对应宿
 一键命令和完整边界见 [新服务器安装与适配](references/portable-setup.md)；
 底层仅安装文件的接口仍见 [skill-bootstrap.md](references/skill-bootstrap.md)。
 
+## 查找可复现的绘图示例
+
+需要看实际图、输入字段或可运行代码时，按图型检索本仓库的独立示例：
+
+```text
+python <本技能目录>/scripts/gallery_examples.py list --tag omics
+python <本技能目录>/scripts/gallery_examples.py list --tag paired
+python <本技能目录>/scripts/gallery_examples.py check
+```
+
+六个示例的 CSV、源代码、原生 PNG/SVG/PDF 与复现命令见
+[示例项目](examples/gallery/README.md)。保留源值、实验单位、配对 ID 和显示阈值；
+按实际任务选择 Skill 和入口。示例中的候选路由只提供导航，不证明对应 Skill 已被执行。
+这六份独立输入不能冒充同一数据的六种候选，也不能替代用户的真实结果。
+`check` 核对已发布文件及源表与显示记录，不评判美观；维护示例后须重跑 renderer、
+核对实际图形中的值，并读图检查标签、图例及裁切，再更新目录中的文件 hash。
+
 维护公开文档时，以英文 `README.md` 为默认入口，中文保持在 `README.zh-CN.md`，
 两份命令与安装范围必须一致。作者署名沿用本仓库实际作者；不自动插入第三方个人介绍、
 打赏二维码或资料页。代码和资源的必要许可证、版权通知及可核实来源单独保留。

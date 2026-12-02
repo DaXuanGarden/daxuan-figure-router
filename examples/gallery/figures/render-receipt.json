@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic",
+  "analysis_effect": "none",
+  "canvas_mm": [
+    160,
+    100
+  ],
+  "font": "DejaVu Sans",
+  "examples": [
+    {
+      "id": "forest",
+      "rows": 6,
+      "source_sha256": "2779af21a7784096ec4c7f107b1b9bae82b336a34657d704d6c3301edf27005d",
+      "artist_values_checked": true,
+      "qa": "unreviewed",
+      "files": {
+        "png": {
+          "path": "forest.png",
+          "sha256": "2783f491a77748ec1651d5f76bd2b086471540baa0e1b45e540da9ece9676662"
+        },
+        "svg": {
+          "path": "forest.svg",
+          "sha256": "92813d55b420e56f34d1467ec7022f6cb9464c79a6a98eadd59b61098c087159"
+        },
+        "pdf": {
+          "path": "forest.pdf",
+          "sha256": "73d5cf00154fa1e33bd91f9c457e219d647b1082f9afd1f1c3b1226dc033fe86"
+        }
+      }
+    },
+    {
+      "id": "enrichment",
+      "rows": 9,
+      "source_sha256": "dc2915c8212db59109fbaf2cfad5e79a377510cd4f7f7c8616e944b13c4341e5",
+      "artist_values_checked": true,
+      "qa": "unreviewed",
+      "files": {
+        "png": {
+          "path": "enrichment.png",
+          "sha256": "ee4db53931f9e728e77af0078f6e943dafa5c240596e19579d5f4feb87e2d9d1"
+        },
+        "svg": {
+          "path": "enrichment.svg",
+          "sha256": "667026e1f463557833dedacb3fbc12b6e9456f93837ef8b97d2a206ae104db15"
+        },
+        "pdf": {
+          "path": "enrichment.pdf",
+          "sha256": "1c7e30fcddcd23411fdb1f34830a270eadd843fcbba695624c80cd8f68b99c2b"
+        }
+      }
+    },
+    {
+      "id": "circular",
+      "rows": 30,
+      "source_sha256": "cacd8417498397f832f27cdd557f76d6ab2758585843c91edad5ca62c2941dc8",
+      "artist_values_checked": true,
+      "qa": "unreviewed",
+      "files": {
+        "png": {
+          "path": "circular.png",
+          "sha256": "a911d467b3be91f686c92226289864d23dd4a187def967494f025c4adc8506ab"
+        },
+        "svg": {
+          "path": "circular.svg",
+          "sha256": "57db7941ab83e3fb768b6feb80495d6a04d0cae4bd166c2ce50343baf326a8ff"
+        },
+        "pdf": {
+          "path": "circular.pdf",
+          "sha256": "bb8ce8036fd93fd91d99900b4a35cff8d293fcea5e86821100ab14a3b80ca6dc"
+        }
+      }
+    },
+    {
+      "id": "heatmap",
+      "rows": 60,
+      "source_sha256": "4acc27d7fa94b87c5871a98fbf7d99ac83b4f02b06f094fd5ded5dc34b70a906",
+      "artist_values_checked": true,
+      "qa": "unreviewed",
+      "files": {
+        "png": {
+          "path": "heatmap.png",
+          "sha256": "2fed3537973c3b8ef4bccce99675f7d0165afce7dbb80c071ce5d475cfb51b3c"
+        },
+        "svg": {
+          "path": "heatmap.svg",
+          "sha256": "153ce2ea42abe04e0cb3b66c3e3e2e4ee07b01eaa1d6189829f2bc9724d1dd05"
+        },
+        "pdf": {
+          "path": "heatmap.pdf",
+          "sha256": "fd7c555a27302c2b2d781b0c029bdc5ec5025f2a9e4b535d501acd79f1744d7e"
+        }
+      }
+    },
+    {
+      "id": "manhattan",
+      "rows": 1540,
+      "source_sha256": "985441a0fada535c4cc75b3d84a43af2131596324c87504b455e4fa93f2331c1",
+      "artist_values_checked": true,
+      "qa": "unreviewed",
+      "files": {
+        "png": {
+          "path": "manhattan.png",
+          "sha256": "14c038e665504bf23b96d8d469c8372b8f8fc3cd03912babcf8800fa58156616"
+        },
+        "svg": {
+          "path": "manhattan.svg",
+          "sha256": "e12d96f5a00c2a01fea757f3b9f6ca2b5f73a2597028d0c74618c1d7fbe856bb"
+        },
+        "pdf": {
+          "path": "manhattan.pdf",
+          "sha256": "92b4fcd19178785c798144809d0dbfd8ebfe38d2d4f42a6496a4e7534935b544"
+        }
+      }
+    }
+  ]
+}

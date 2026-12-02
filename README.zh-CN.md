@@ -9,6 +9,8 @@
 
 路由器发现用户、项目及插件目录中的 Skill。已审阅目录包含 **82 项绘图与辅助能力**；这是路由目录，默认安装目标是下面的 **8 项优先 Skill**。
 
+[查看六类科研绘图示例](#科研绘图示例) · [复现这些图片](examples/gallery/README.md)
+
 ## 安装与初始化
 
 需要 Python 3.10+、Git，以及支持 Agent Skills 的宿主。在新机器上执行：
@@ -87,29 +89,69 @@ python3 "$ROUTER_SKILL/scripts/skill_index.py" doctor
 
 `reviewed_for_delivery` 表示所声明复核与文件完整性检查完成，不是自动科学、审美或期刊认证。小改图从已有代码和语言继续。
 
-## 示例与验证
+## 科研绘图示例
 
-![独立 Python 环境生成的合成估计图](showcase/runtime-smoke.png)
+六份独立输入，逐图提供完整预览、源数据与矢量导出。前五例明确使用合成数据，配对图使用 R 公开数据。它们是可复现的工作流示例；推荐路由不表示全部第三方 Skill 都已执行。
 
-[运行环境验证示例](showcase/runtime-smoke.md)将明确标注的合成估计绘制为三种布局及 PNG/SVG/PDF，核对输入绘图值和比较链路；实际审阅前，QA 保持 `unreviewed`。它不验证全部第三方后端。
+### 已提供的效应与置信区间
 
-| 示例 | 展示内容 |
-|---|---|
-| [已接受结果的候选比较](examples/comparison/README.md) | 已有绘图与配色 Skill、真实候选、选择记录 |
-| [评审循环](examples/review-cycle/README.md) | 冻结文件、归属明确的意见、修改与新图复核 |
-| [GWAS 配方](examples/gwas/README.md) | 已完成 GWAS/post-GWAS 结果的展示合同 |
-| [方法证据图](examples/method-evidence/README.md) | 合成方法计数与不同表达的比较 |
-| [簇成员图](examples/cluster-membership/README.md) | 合成成员映射与对齐面板 |
+[![已提供的效应与置信区间](examples/gallery/figures/forest.png)](examples/gallery/figures/forest.png)
 
-无需安装目录中的第三方 Skill，即可运行可移植验证：
+合成数据：两个队列的六组估计。数值与置信区间放在独立对齐列，保留原始区间。
+
+[数据](examples/gallery/data/forest.csv) · [代码](examples/gallery/render.py) · [SVG](examples/gallery/figures/forest.svg) · [PDF](examples/gallery/figures/forest.pdf)
+
+### 通路证据点图
+
+[![通路证据点图](examples/gallery/figures/enrichment.png)](examples/gallery/figures/enrichment.png)
+
+合成数据：保留全部九个条目，包括 q > 0.05 的条目。点面积表示基因数，虚线为 q = 0.05；不重算富集或 FDR。
+
+[数据](examples/gallery/data/enrichment.csv) · [代码](examples/gallery/render.py) · [SVG](examples/gallery/figures/enrichment.svg) · [PDF](examples/gallery/figures/enrichment.pdf)
+
+### 方法证据环形图
+
+[![方法证据环形图](examples/gallery/figures/circular.png)](examples/gallery/figures/circular.png)
+
+合成数据：十个虚构基因标识、三十个给定标志。由内到外为 MAGMA、TWAS、SMR，展示方法标志而非因果证据等级。
+
+[数据](examples/gallery/data/circular.csv) · [代码](examples/gallery/render.py) · [SVG](examples/gallery/figures/circular.svg) · [PDF](examples/gallery/figures/circular.pdf)
+
+### 基因与组织的分数矩阵
+
+[![基因与组织的分数矩阵](examples/gallery/figures/heatmap.png)](examples/gallery/figures/heatmap.png)
+
+合成数据：完整展示六十个给定值，色标以零为中心；示例不计算组织富集或基因表达。
+
+[数据](examples/gallery/data/heatmap.csv) · [代码](examples/gallery/render.py) · [SVG](examples/gallery/figures/heatmap.svg) · [PDF](examples/gallery/figures/heatmap.pdf)
+
+### Manhattan 样式示例
+
+[![Manhattan 样式示例](examples/gallery/figures/manhattan.png)](examples/gallery/figures/manhattan.png)
+
+合成数据：二十二个示意染色体、1,540 条模拟记录。P = 5 × 10⁻⁸ 虚线仅为展示参考，不运行 GWAS、LD 模型或位点注释。
+
+[数据](examples/gallery/data/manhattan.csv) · [代码](examples/gallery/render.py) · [SVG](examples/gallery/figures/manhattan.svg) · [PDF](examples/gallery/figures/manhattan.pdf)
+
+### R 绘制的公开配对观测
+
+[![R 绘制的公开配对观测](examples/gallery/figures/statistics.png)](examples/gallery/figures/statistics.png)
+
+公开数据：R datasets::sleep，同十名受试者的两药观测。二十个原始值均为相对对照增加的睡眠小时数；固定微小水平偏移分开近邻点，配对身份和纵轴值不变，不计算 P 值。
+
+[数据](examples/gallery/data/sleep.csv) · [代码](examples/gallery/statistics.R) · [SVG](examples/gallery/figures/statistics.svg) · [PDF](examples/gallery/figures/statistics.pdf)
+
+[复现全部示例并查看输入合同](examples/gallery/README.md)。小屏幕查看密集标签时，可打开完整 PNG 或矢量导出。
+
+## 验证
 
 ```bash
+python3 -B "$ROUTER_SKILL/scripts/gallery_examples.py" list --tag omics
+python3 -B "$ROUTER_SKILL/scripts/gallery_examples.py" check
 python3 -B "$ROUTER_SKILL/scripts/verify.py"
 ```
 
-CI 检查 Python 3.10/3.13，当前结果见顶部 Tests 徽章。测试和合成示例不能替代对科研输入和实际导出图的核验。
-
-[0.6.0 改进报告](reports/core-onboarding-20261202.md)记录来源核实与初始化场景。
+画廊检查器逐项比较绘图记录与源表，核对文件哈希和原生格式，并保留合成/公开来源说明；不会自动授予科学或审美认证。CI 运行 Python 3.10/3.13 测试及实际示例渲染。
 
 ## 来源与执行边界
 
@@ -123,7 +165,3 @@ CI 检查 Python 3.10/3.13，当前结果见顶部 Tests 徽章。测试和合�
 ## 作者与许可证
 
 由 **Daxuan（[DaXuanGarden](https://github.com/DaXuanGarden)）** 开发与维护。路由器原创代码和文档采用 [MIT](LICENSE) 许可证。
-
-中文 AI 实践分享：公众号 **大轩的成长花园**。
-
-<img src="assets/daxuan-profile/daxuan_wechat_qr.png" alt="大轩的成长花园公众号" width="180" />

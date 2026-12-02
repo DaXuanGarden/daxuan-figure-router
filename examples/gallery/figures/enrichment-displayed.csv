@@ -1,0 +1,10 @@
+record,term,q,genes
+E1,RNA processing,3e-05,24
+E2,Synaptic signalling,0.0002,18
+E3,Lipid metabolism,0.0007,16
+E4,Vesicle transport,0.0015,12
+E5,Cellular stress response,0.004,22
+E6,Mitochondrial function,0.012,10
+E7,Protein localisation,0.021,8
+E8,Circadian regulation,0.037,7
+E9,Membrane organisation,0.08,6
