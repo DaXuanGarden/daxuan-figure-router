@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "input_state": "accepted_binary_calls",
+  "analysis_effect": "counts_only",
+  "unit": "gene",
+  "group": "pair",
+  "methods": [
+    "MAGMA",
+    "TWAS",
+    "SMR"
+  ],
+  "observations": 8,
+  "global_unique_by_method": {
+    "MAGMA": 2,
+    "TWAS": 3,
+    "SMR": 2
+  },
+  "stacking": {
+    "method_counts_are_disjoint": false,
+    "valid_segments": [
+      "exact_patterns",
+      "support_counts"
+    ],
+    "zero_support": "retained separately; disclose if omitted from a plot"
+  },
+  "groups": [
+    {
+      "group": "pair-1",
+      "denominator": 4,
+      "union": 3,
+      "method_counts": {
+        "MAGMA": 2,
+        "TWAS": 3,
+        "SMR": 1
+      },
+      "exact_patterns": {
+        "000": 1,
+        "010": 1,
+        "110": 1,
+        "111": 1
+      },
+      "support_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "overlapping_method_sum": 6
+    },
+    {
+      "group": "pair-2",
+      "denominator": 4,
+      "union": 2,
+      "method_counts": {
+        "MAGMA": 1,
+        "TWAS": 2,
+        "SMR": 2
+      },
+      "exact_patterns": {
+        "000": 2,
+        "011": 1,
+        "111": 1
+      },
+      "support_counts": {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      "overlapping_method_sum": 5
+    }
+  ]
+}

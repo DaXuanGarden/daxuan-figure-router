@@ -119,6 +119,80 @@ class ComparisonTests(unittest.TestCase):
         self.receipts(qa)
         self.assemble()
 
+    def declared_brief(self, mode="alternative_forms"):
+        value = copy.deepcopy(self.brief_value)
+        value["comparison_mode"] = mode
+        value["variants"][0]["encoding"] = {
+            "mark": "point_interval", "layout": "grouped_rows",
+            "statistic": "effect_estimate", "uncertainty": "supplied_interval"}
+        value["variants"][1]["encoding"] = {
+            "mark": "point_interval", "layout": "small_multiples",
+            "statistic": "effect_estimate", "uncertainty": "supplied_interval"}
+        return value
+
+    def test_declared_forms_survive_plan_collection_and_gallery(self):
+        self.write(self.brief, self.declared_brief())
+        self.ready()
+        self.assertEqual(self.plan_value["comparison_mode"], "alternative_forms")
+        self.assertEqual(self.plan_value["variants"][0]["encoding"]["uncertainty"], "supplied_interval")
+        self.assertIn("small_multiples", (self.run / "gallery.html").read_text())
+        self.assertTrue(self.cli("check", "--run", self.run)["ok"])
+
+    def test_alternative_forms_rejects_palette_only_and_missing_encoding(self):
+        for missing in (False, True):
+            with self.subTest(missing=missing):
+                value = self.declared_brief()
+                if missing:
+                    value["variants"][1].pop("encoding")
+                else:
+                    value["variants"][1]["encoding"] = copy.deepcopy(value["variants"][0]["encoding"])
+                    value["variants"][1]["style_family"] = "different-palette"
+                self.write(self.brief, value)
+                self.cli("plan", "--brief", self.brief, "--outdir", self.run, code=2)
+                self.assertFalse(self.run.exists())
+
+    def test_style_only_permits_same_encoding_when_explicit(self):
+        value = self.declared_brief("style_only")
+        value["variants"][1]["encoding"] = copy.deepcopy(value["variants"][0]["encoding"])
+        value["variants"][1].update(form=value["variants"][0]["form"], style_family="different-palette")
+        self.write(self.brief, value)
+        self.plan()
+        self.assertEqual(self.plan_value["comparison_mode"], "style_only")
+
+    def test_p_value_displays_cannot_masquerade_as_effect_forests(self):
+        for form, mark, uncertainty in (("forest", "point", "none"),
+                                         ("significance plot", "interval", "none"),
+                                         ("significance plot", "point", "supplied_interval"),
+                                         ("森林图", "point", "none")):
+            with self.subTest(form=form, mark=mark, uncertainty=uncertainty):
+                value = self.declared_brief()
+                value["variants"][0]["form"] = form
+                value["variants"][0]["encoding"] = {"mark": mark, "layout": "ranked_rows",
+                                                         "statistic": "p_value", "uncertainty": uncertainty}
+                self.write(self.brief, value)
+                self.cli("plan", "--brief", self.brief, "--outdir", self.run, code=2)
+                self.assertFalse(self.run.exists())
+
+    def test_forest_requires_supplied_intervals_and_valid_modes(self):
+        for mutate in (
+            lambda value: value.update(comparison_mode="new-pretty-forms"),
+            lambda value: value["variants"][0]["encoding"].update(uncertainty="none"),
+            lambda value: value["variants"][0]["encoding"].update(statistic="made_up_pseudo_effect"),
+        ):
+            value = self.declared_brief()
+            mutate(value)
+            self.write(self.brief, value)
+            self.cli("plan", "--brief", self.brief, "--outdir", self.run, code=2)
+            self.assertFalse(self.run.exists())
+
+    def test_p_only_lollipop_and_matrix_are_valid_alternatives(self):
+        value = self.declared_brief()
+        for variant, mark, layout in zip(value["variants"], ("lollipop", "point"), ("ranked_rows", "matrix")):
+            variant["form"] = "significance " + layout
+            variant["encoding"] = {"mark": mark, "layout": layout, "statistic": "p_value", "uncertainty": "none"}
+        self.write(self.brief, value)
+        self.plan()
+
     def test_complete_cli_offline_gallery_and_append_only_selection(self):
         original_data = self.input.read_bytes()
         self.ready()

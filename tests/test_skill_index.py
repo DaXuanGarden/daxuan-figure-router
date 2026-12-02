@@ -283,6 +283,34 @@ class SkillIndexTests(unittest.TestCase):
                              for candidate in detailed["candidates"] for item in candidate["evidence"]))
         self.assertEqual(self.run_cli("search", "完全无法命中的独特词句")["candidates"], [])
 
+    def test_compact_subplot_chinese_terms_retrieve_layout_editors(self):
+        self.skill("compact-plot", "compact-plot", "Existing R/ggplot2 plotting and compact subplot editing")
+        self.skill("imagegen", "imagegen", "Directly generate images from prompts or edit an existing image")
+        self.write_catalog([
+            self.entry("compact-plot", "compact-plot", domains=["general"],
+                       languages=["R"], intents=["edit"], task_tags=[
+                           "edit-code", "compact-layout", "subplot", "whitespace",
+                           "label-overlap", "legend-layout"]),
+            self.entry("imagegen", "imagegen", domains=["general"],
+                       languages=["any"], intents=["create"], task_tags=["image-generation"]),
+        ])
+        result = self.run_cli(
+            "search", "已有 R 子图需要收紧，减少留白，避免组织标签和图例重叠，保留结果",
+            "--language", "R", "--intent", "edit", "--role", "primary"
+        )
+        self.assertEqual(result["candidates"][0]["id"], "compact-plot")
+        self.assertIn("compact", result["query_terms"])
+        self.assertIn("subplot", result["query_terms"])
+        self.assertIn("whitespace", result["query_terms"])
+        self.assertIn("label-overlap", result["query_terms"])
+        self.assertIn("legend-layout", result["query_terms"])
+        english = self.run_cli(
+            "search", "Tighten an existing R plot for a subplot; reduce whitespace and prevent direct labels and legend overlap",
+            "--language", "R", "--intent", "edit", "--role", "primary"
+        )
+        self.assertEqual(english["candidates"][0]["id"], "compact-plot")
+        self.assertNotIn("imagegen", [item["id"] for item in english["candidates"]])
+
     def test_entry_points_check_actual_source_without_runtime_claims(self):
         skill = self.skill("renderer", "renderer", "forest rendering")
         code = skill.parent / "renderer.R"
@@ -304,6 +332,68 @@ class SkillIndexTests(unittest.TestCase):
         missing = self.run_cli("show", "renderer")["candidates"][0]["entry_points"][0]
         self.assertEqual(missing["source_state"], "missing")
         self.assertFalse(missing["exists"])
+
+    def test_review_packet_is_bounded_read_only_and_never_promotes_unknown_skill(self):
+        skill = self.skill("new-plot", "new-plot", "matplotlib data figures", "# Workflow\n## Render\n")
+        scripts = skill.parent / "scripts"
+        scripts.mkdir()
+        sentinel = self.base / "must-not-exist"
+        for i in range(15):
+            (scripts / f"plot{i:02}.py").write_text(f"open({str(sentinel)!r}, 'w').write('executed')")
+        # Source-authored symlinks must not expand the packet's scope.
+        (skill.parent / "references").symlink_to(self.base, target_is_directory=True)
+        (scripts / "outside.py").symlink_to(skill)
+        before = self.catalog.read_bytes()
+        result = self.run_cli("review", "new-plot")
+        packet = result["review_packets"][0]
+        self.assertFalse(packet["automatic_promotion"])
+        self.assertEqual(packet["runtime"], "untested")
+        install = packet["installations"][0]
+        self.assertEqual(install["current_sha256"], hashlib.sha256(skill.read_bytes()).hexdigest())
+        self.assertEqual(install["headings"], ["Workflow", "Render"])
+        inventory = install["resource_inventory"]
+        self.assertEqual(len(inventory), 1)
+        self.assertEqual(inventory[0]["total_files"], 15)
+        self.assertEqual(len(inventory[0]["sample_paths"]), 12)
+        self.assertTrue(inventory[0]["truncated"])
+        self.assertFalse(sentinel.exists())
+        self.assertEqual(before, self.catalog.read_bytes())
+        self.assertEqual(result["candidates"][0]["registration"], "unreviewed")
+        self.assertFalse(self.run_cli("search", "new-plot", "--language", "python")["candidates"])
+
+    def test_review_keeps_distinct_same_name_sources_and_current_change_state(self):
+        first = self.skill("one", "same-name", "forest renderer")
+        self.skill("two", "same-name", "heatmap renderer")
+        self.write_catalog([self.entry("one", "one")])
+        first.write_text(first.read_text() + "\n## New behaviour\n")
+        result = self.run_cli("review", "same-name")
+        self.assertTrue(result["ambiguous"])
+        self.assertEqual(len(result["review_packets"]), 2)
+        states = {p["installations"][0]["source_state"] for p in result["review_packets"]}
+        self.assertEqual(states, {"changed_since_review", "untracked"})
+        missing = self.run_cli("review", "missing-skill")
+        self.assertEqual(missing["review_packets"], [])
+
+    def test_review_bounds_long_text_matches_and_duplicate_installations(self):
+        for i in range(12):
+            self.skill(f"distinct-{i:02}", "same-name", "x" * 100_000,
+                       "# " + "y" * 100_000 + f"\n## Variant {i}\n")
+        result = self.run_cli("review", "same-name", "--limit", "1", "--review-limit", "1", "--details")
+        self.assertTrue(result["ambiguous"])
+        self.assertEqual(result["total_matches"], 12)
+        self.assertTrue(result["matches_truncated"])
+        self.assertEqual(len(result["review_packets"]), 1)
+        install = result["review_packets"][0]["installations"][0]
+        self.assertEqual(len(install["metadata"]["description"]), 1200)
+        self.assertEqual(len(install["headings"][0]), 240)
+        self.assertTrue(install["headings_truncated"])
+        self.assertLess(len(json.dumps(result)), 12_000)
+        for i in range(6):
+            self.skill(f"copy-{i}", "copied", "identical content")
+        packet = self.run_cli("review", "copied")["review_packets"][0]
+        self.assertEqual(packet["total_installations"], 6)
+        self.assertEqual(len(packet["installations"]), 3)
+        self.assertTrue(packet["installations_truncated"])
 
     def test_reviewed_representative_does_not_point_to_unregistered_content_copy(self):
         first = self.skill("a-unregistered", "renderer", "forest renderer")

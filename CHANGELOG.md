@@ -1,5 +1,65 @@
 # Changelog
 
+## 2026-12-02 — Skill feedback and figure reinspection (local, unreleased)
+
+- Preserve the current installed baseline, including local capability-review and atlas improvements absent from the source checkout.
+- Add one bounded review cycle after existing same-data comparisons: scientific, layout, palette and export responsibilities; explicit decisions; actual rerender receipts; version-bound same-role reinspection.
+- Keep accepted feedback distinct from resolved findings, blocked environments distinct from author rejection, and delivery review distinct from author acceptance or publication certification.
+- Copy real inputs, figures and code into portable review directories and generate relative-link before/after reports; never execute rendering/statistical commands or publish automatically.
+- Keep source and scientific records frozen; require current preview inspection declarations, and inspect supplied native exports for export sign-off. Declarations and hashes do not prove visual correctness.
+
+## 2026-11-17 — Source review for newly installed plotting skills (local)
+
+- Add a read-only `skill_index.py review` packet with current source hashes, bounded headings/resource/entry inventories, explicit ambiguity and truncation. It never executes, registers or promotes discovered skills.
+- Read and register SciPilot's Python data-figure and QA entry contracts; refresh the changed journal-palette source after reading its current rules. Preserve existing R renderers and established manuscript category colours.
+- Keep source review, task-specific runtime evidence and actual artwork inspection separate. A hash match remains `runtime: untested` in discovery results.
+- Add three disposable-tree regressions covering non-execution, stale/same-name sources, long text and bounded duplicate output. Portable verification passes 158 tests; this is not a scientific or visual-quality certificate.
+- Record SciPilot's distribution identity as unavailable for automatic installation until immutable revision and licence evidence are verified; the already installed skill remains usable after source review.
+
+## 2026-11-16 — Complete result atlases and rendered-record coverage (local)
+
+- Separate the complete result universe from the fixed cohort used for same-data alternatives; require explicit database coverage, zero-result states and subset counts.
+- Add readable results tables, inline/static previews and linked native-vector pages so TSV or local HTML is not the sole delivery route.
+- Add a bounded 4–6 form exploration option for explicit comprehensive requests, retaining the 12-candidate ceiling and scientific/statistical boundaries.
+- Add `display_coverage.py` with regression cases for omitted records, duplicate pages, changed FDR, unknown IDs and unexplained zero-result sources. PASS covers records and values only, not appearance or author acceptance.
+- This is an author-requested local maintenance change; no automatic Skill mutation, upstream analysis or GitHub publishing is enabled.
+
+## 2026-11-12 — Executable evidence-brief gate (unreleased)
+
+- Add `scripts/evidence_brief.py` for article-level evidence-plate contracts.
+- Validate the hero question, unit, denominator, panel roles, overlapping-method stacking rules and display-only analysis boundary without reading or recomputing scientific results.
+- Add synthetic example and regression tests for unit changes, hero-panel uniqueness, unsafe stacking and style-only references.
+
+## 2026-11-12 — Article-level evidence-plate contract (unreleased)
+
+- Add an article-level panel contract for multi-method evidence figures: one hero question per panel, explicit unit/denominator, one variable per visual channel, and separate mechanism/tissue panels when their unit changes.
+- Map the contract to the LST–CVD A1 figure and record anti-patterns for duplicated legends, stacked overlapping methods, mixed tissue/method units, oversized gaps, and frames that include labels.
+- Cite the open full text used for the design audit; the reference is style-only and cannot supply data, thresholds, or scientific claims.
+- Preserve the prior evidence-design reference as `reports/baseline-evidence-design-20261112.md` for bounded rollback.
+
+## 2026-11-11 — Local evidence-design refinement (unreleased)
+
+- Separate method identity, support count and trait-category colour roles.
+- Add executable checks and explicit missing/duplicate/order counterexamples.
+- Preserve accepted statistics; require actual candidate renders and source-to-mark checks.
+- Passing checks does not establish author aesthetic acceptance.
+
+
+## 2026-11-10 — same-data alternatives with explicit visual semantics
+
+- Trigger real comparisons for requests to simplify a figure or show different attractive forms; default to three purposeful candidates before refinement.
+- Add backward-compatible `comparison_mode` and optional per-variant `encoding` declarations to the existing collector; alternative forms reject repeated encodings while explicit style-only comparisons allow them.
+- Separate P-only significance plots from effect/interval forests and require supplied intervals for declared effect forests; the collector does not compute or invent statistics.
+- Show declared encoding in the existing offline gallery and retain the frozen data/analysis contracts, author choice, and actual-artwork review requirements.
+
+## 2026-11-10 — traceable multi-trait cluster membership
+
+- Preserve accepted plots while making row-wise SNP–trait membership easier to trace with neutral reading guides.
+- Add an explicit cluster/region, exact-member-set and evidence-separation handoff; cluster PP never substitutes for candidate-SNP fine-mapping support.
+- Add a standalone source/display contract validator, positive and failure regression cases, and an explicitly synthetic SVG/interactive HTML example.
+- Keep model fitting, thresholds, publication claims and actual artwork inspection outside the data validator's PASS.
+
+
 ## v0.3.0 — Bounded figure evolution (local development)
 
 - Add `scripts/evolution.py` for append-only references, author choices, failure reasons and
@@ -14,14 +74,6 @@
 - Clarify Daxuan as the author and maintainer in the package metadata, license, SKILL, and README.
 - Add the author's public-account section and a valid PNG QR asset for 「大轩的成长花园」.
 - Keep the separate 「关于向阳乔木」 public profile while making its relationship to the repository explicit.
-
-## 2026-11-10 — traceable multi-trait cluster membership
-
-- Preserve accepted plots while making row-wise SNP–trait membership easier to trace with neutral reading guides.
-- Add an explicit cluster/region, exact-member-set and evidence-separation handoff; cluster PP never substitutes for candidate-SNP fine-mapping support.
-- Add a standalone source/display contract validator, positive and failure regression cases, and an explicitly synthetic SVG/interactive HTML example.
-- Keep model fitting, thresholds, publication claims and actual artwork inspection outside the data validator's PASS.
-
 
 ## Unreleased — GWAS figure contracts
 
@@ -59,6 +111,16 @@ Initial release of the local scientific figure skill router.
 
 The capability cards are a reference snapshot. Referenced third-party skills and assets are not bundled. Routing scores retrieve candidates; the agent must read the selected skill and apply task constraints before execution. Scientific figure backends are not certified as runnable by this release.
 # Unreleased
+
+- 2026-11-12: add an article-inspired gene-evidence architecture for MAGMA/TWAS/SMR,
+  separating gene×outcome, gene×tissue and locus×trait units and defining method, support-grade,
+  outcome-category and PLACO+/coloc overlay encodings.
+
+- 2026-11-09: add a local-genetic-architecture revision contract covering h² versus P-value
+  tracks, negative moment estimates, annotation-only label thresholds, unique join keys,
+  continuous category strips, native-vector composition, and explicit correction audits.
+  This is a documentation improvement requested by the author; no upstream analysis or
+  automatic evolution/publishing behavior is added.
 
 - Added GWAS figure recipes for global genetic correlation, PLACO+/coloc shared loci,
   gene-level results and MR, including evidence-layer and annotation boundaries.

@@ -3,8 +3,8 @@
   "reviewed_on": "2026-11-02",
   "scope": "Verified optional Skill-file sources for colleague installation. No source mapping authorizes package managers, setup hooks, model calls or replacement of existing skills.",
   "curated_catalog": "references/capabilities.json",
-  "curated_entry_count": 39,
-  "curated_installed_path_count": 40,
+  "curated_entry_count": 40,
+  "curated_installed_path_count": 41,
   "provenance_notes": [
     "Sources are pinned public upstream packages. Exact local SKILL matches and upstream variants are distinguished explicitly.",
     "Root license/attribution files in include_repo_files are preserved by the installer beneath .skill-bundle/repository without replacing a skill-owned license.",
@@ -1301,6 +1301,25 @@
           "LICENSE": "d5069ba6d38de63fb78da8a7e68e7080d36cbb2f84dac4ac0cc1b947fb1e6d47"
         }
       }
+    },
+    {
+      "id": "scipilot-figure-skill",
+      "name": "scipilot-figure-skill",
+      "target_dir": "scipilot-figure-skill",
+      "status": "unavailable",
+      "reason": "Local source and selected entry points were reviewed. A public upstream was identified, but immutable installer revision and license bytes were not verified in this capability review; automatic installation remains disabled.",
+      "requires": [],
+      "runtime_requirements": [
+        "Use the existing local installation; verify Python dependencies, actual selected entry points and output files separately."
+      ],
+      "curated": true,
+      "optional": false,
+      "local_contract_review_required": true,
+      "provenance": {
+        "candidate_repository_url": "https://github.com/Haojae/scipilot-figure-skill",
+        "installation_verified": false,
+        "local_review_date": "2026-11-17"
+      }
     }
   ],
   "profiles": {
@@ -1367,5 +1386,6 @@
         "daxuan-science-assets"
       ]
     }
-  }
+  },
+  "updated_on": "2026-11-17"
 }

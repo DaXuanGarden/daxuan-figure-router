@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Same data. Distinct views.</title>
+  <desc id="desc">Figure-router improvement report: three purposeful alternatives, 123 passing unit tests, and 17 matching records in actual artwork. Engineering review, not publication certification. Author selection pending.</desc>
+  <rect width="1400" height="820" fill="#ffffff"/>
+  <rect x="54" y="54" width="1292" height="712" rx="20" fill="#f7fafc" stroke="#d8e1e8" stroke-width="2"/>
+  <rect x="54" y="54" width="12" height="712" rx="6" fill="#3e7eab"/>
+  <g font-family="Arial, sans-serif" fill="#172a3a">
+    <text x="108" y="120" font-size="20" letter-spacing="2">DAXUAN FIGURE ROUTER · 2026-11-10</text>
+    <text x="108" y="198" font-size="58">Same data. Distinct views.</text>
+    <text x="108" y="245" font-size="25" fill="#4a5e6d">Render first. Compare honestly. Let the author choose.</text>
+    <path d="M108 282H1290" stroke="#d8e1e8" stroke-width="2"/>
+    <text x="108" y="366" font-size="66" fill="#3e7eab">3</text>
+    <text x="108" y="406" font-size="22">purposeful alternatives</text>
+    <text x="530" y="366" font-size="66" fill="#3e7eab">123</text>
+    <text x="530" y="406" font-size="22">passing unit tests</text>
+    <text x="965" y="366" font-size="66" fill="#3e7eab">17</text>
+    <text x="965" y="406" font-size="22">matching study records</text>
+    <text x="108" y="485" font-size="25">A · Estimates + intervals</text>
+    <text x="108" y="530" font-size="25">B · P-value lollipop</text>
+    <text x="108" y="575" font-size="25">C · Tissue–outcome matrix</text>
+    <text x="660" y="485" font-size="22">Same source data and FDR family</text>
+    <text x="660" y="530" font-size="22">Colour-only changes labelled as style</text>
+    <text x="660" y="575" font-size="22">P values never presented as effect CIs</text>
+    <path d="M108 622H1290" stroke="#d8e1e8" stroke-width="2"/>
+    <text x="108" y="668" font-size="20">Engineering estimate: 72 → 85 / 100 · subjective and scoped</text>
+    <text x="108" y="711" font-size="18" fill="#526777">Actual artwork reviewed. Author choice pending. This card is not publication certification.</text>
+  </g>
+</svg>

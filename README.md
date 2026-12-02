@@ -11,6 +11,42 @@ Route installed scientific figure skills, preserve existing code and language ch
 
 处理本机技能的发现、选择和交接。已有代码的小修改直接沿用；新图按输入状态、语言、领域、图型和输出要求选主技能；配色、模板和终检只在需要时加入。
 
+新装技能或来源更新后，`python scripts/skill_index.py review <名称>` 生成有界、只读的核验包。精读当前来源后再登记能力；检索命中、实际运行和成图审阅分别留证。[核验与回放流程](references/new-skill-review.md)已覆盖新增的 SciPilot 及更新后的配色技能。
+
+同一份数据想看不同画法：先给 3 个差别明确的真实方案，锁定原始数值和统计定义，再让作者选方向精修；支持图型比较，也支持显式的纯样式比较。
+
+综合多个 Skill 打磨一张图时，用[评审与修改复核](references/review-and-refinement.md)：让科学、版式、配色和导出各负责自己的问题，记录建议为何采纳、修改了哪版、是否重新看图解决。一个绘图者统一修改，保留原代码与语言。小改图继续走短路线。
+
+```bash
+python scripts/review_cycle.py init --run comparison-run --id candidate-a --outdir review-a
+# 由实际审阅者和绘图者依流程添加意见、取舍和新渲染后：
+python scripts/review_cycle.py check --run review-a --for-delivery
+python scripts/review_cycle.py report --run review-a
+```
+
+生成离线修改前后对照页和问题清单；`reviewed_for_delivery` 是所声明复核及文件核验完成，不是自动审美或期刊认证。示例见 [review-cycle](examples/review-cycle/README.md)。
+
+## 多方法证据图，不再反复换一种单色
+
+先核对方法计数是否重叠，再实际比较分组柱、互斥堆积和固定方法位置的证据标记。
+继承同论文的性状分类色，方法身份与证据等级各用合适的编码；删除冗余标题以收紧版式。
+[设计合同与计数命令](references/evidence-design.md)提供可执行入口；不会重新计算 FDR。
+
+参考高水平论文组织 MAGMA/TWAS/SMR 基因证据时，使用[文章式基因证据架构](references/article-inspired-gene-evidence.md)：先区分 `gene×outcome`、`gene×tissue` 和 `locus×trait`，再把方法交集、重复基因、组织证据和共定位区域拆成不同面板。该适配器只迁移证据组织方式，不迁移参考文章的统计阈值或科学结论。
+
+证据图进入绘图前，可用文章级 brief 校验单位、分母和方法重叠：
+
+```bash
+python scripts/evidence_brief.py validate \
+  --brief examples/evidence-plate/evidence-brief.json --json
+```
+
+这个检查只验证展示合同，不读取或重算研究结果。
+
+![Synthetic method-count comparison](examples/method-evidence/preview.svg)
+
+[可复现的合成示例](examples/method-evidence/README.md)：颜色代表方法身份或支持等级，计数从实际二值输入生成；不是研究结果。
+
 ## 让“共享哪些性状”沿同一行读清楚
 
 保留已认可的点阵和 PP 棒棒糖，用中性隔行带引导横向阅读；区域/簇、候选 SNP、成员集合及基因证据分别追溯到来源。路由器负责交接和数据映射核验，实际 R/Python 绘图代码继续沿用。
@@ -103,6 +139,7 @@ R 使用 `r_starter`；单项可用 `--skill easyplot`。默认不下载全部�
 用 $daxuan-figure-router 看看这份数据适合画什么图，然后完成绘图。
 用 $daxuan-figure-router 修改这份 R 森林图脚本，只调整字号和配色。
 用 $daxuan-figure-router 给已有 TWAS 结果选择合适的绘图技能，保留 R。
+用 $daxuan-figure-router 把这份组织富集结果简化，给我 3 种明显不同的实际图，保留相同数据和 FDR。
 ```
 
 自动技能选择保持启用。已安装的技能通常会在新会话中发现，也可以用绝对路径引用本目录的 `SKILL.md`。
@@ -112,8 +149,6 @@ R 使用 `r_starter`；单项可用 `--skill easyplot`。默认不下载全部�
 ## 验证
 
 ```bash
-python3 scripts/validate_skill.py .
-python3 scripts/trigger_eval.py . --cases evals/trigger_cases.json
 python3 scripts/figure_brief.py validate --brief path/to/brief.json --check-paths
 python3 scripts/verify.py
 ```
@@ -132,7 +167,7 @@ GWAS/MTAG/PLACO+/coloc/MR 等已完成结果的图形合同、候选图比较和
 
 ## 同一数据的候选图
 
-作者要求“给几种形式/样式比较”时，使用 [comparison workflow](references/comparison-workflow.md)：先冻结输入与科学合同，再由已有绘图 Skill 生成真实 PNG/SVG/PDF，最后用离线 gallery 供作者选择。默认只生成 4–6 个有理由的候选；不同图型、版式和色板分开记录，颜色变化不会伪装成新的科学表达。一个可运行的 accepted-results forest 示例见 [showcase](showcase/README.md)。
+作者要求“给几种形式/样式比较”时，使用 [comparison workflow](references/comparison-workflow.md)：先冻结输入与科学合同，再由已有绘图 Skill 生成真实 PNG/SVG/PDF，最后用离线 gallery 供作者选择。默认先给 **3 个**差别明确的方案，选中后再精修；不同图型、版式和色板分开记录。新 brief 以 `comparison_mode: alternative_forms` 及候选 `encoding` 声明差异，仅换色时使用 `style_only`。P-only 显著性图不会伪装为效应森林图。一个可运行的 accepted-results forest 示例见 [showcase](showcase/README.md)。
 
 ```bash
 python "$ROUTER_SKILL/scripts/comparison.py" plan --brief brief.json --outdir comparison-run
@@ -143,6 +178,8 @@ python "$ROUTER_SKILL/scripts/comparison.py" select --run comparison-run --id ca
 ```
 
 `comparison.py` 不执行 JSON 中任意命令；阻塞候选、未审阅和 QA 失败都保留原因。选择记录只表示待精修，不代表投稿就绪。
+
+要求“全部结果、多尝试几种图型”时，另遵循 [完整结果图册合同](references/result-atlas.md)：先列出所有数据库和零显著来源，再固定可比较的记录集合；可生成 4–6 种有不同阅读用途的真实表达，并交付可阅读的完整表、静态预览和矢量图。页数、颜色或导出格式不计为新图型。使用 `scripts/display_coverage.py --manifest coverage_manifest.json --out coverage_report.json` 核对每页实际绘图记录、原始 P/q 和未显示范围；覆盖通过不等同于视觉审阅通过。
 
 ## 有边界的灵感与自进化（C 版）
 
@@ -209,6 +246,8 @@ python "$ROUTER_SKILL/scripts/skill_index.py" doctor
 用户点名技能时优先用 `show` 无过滤查找。带过滤的查询把新装、迁移或源文档更新后命中的未知能力单列为有界 `review_candidates`，默认最多3项，可用 `--review-limit` 调整。这些候选需要复读原文，**不代表语言兼容或可以执行**；旧卡片不再作为当前能力的筛选依据。已核验且明确不兼容的能力不会混入这个分支。
 
 `vocabulary` 展示实际可用的领域、任务标签和意图。`generic`→`general`、`clinical`→`medical` 有明确别名映射；未知领域或标签给出诊断。普通forest/map词不自动证明GWAS领域，常见中文图词会提取检索词，英文独立词优先于子串命中。
+
+已有图要求“收紧/紧凑/减少留白”时，可用 `紧凑子图 compact subplot whitespace 标签避让 图例布局` 检索；这类改图先保留结果合同，再按最终物理尺寸减重复标注和空隙。子图不默认缩小字号；完整结果可放在配套表中，避免将所有名称挤入主图。
 
 `--language` 约束要继续编辑/生成的数据图源代码。配色、QA、PPT重建和参考检索使用对应 `--intent`，避免把R源图的语言限制错误套到所有助手。后端与SVG/PPTX等输出形式分别记录。
 

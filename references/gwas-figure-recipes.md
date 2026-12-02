@@ -53,6 +53,12 @@ causal gene。布局去重、lead-locus grouping 和标签避让只能作为 dis
 三者使用同一输入快照和同一行顺序。改变显著性阈值、重新排序或只保留显著性行属于新的
 科学合同，不能作为“样式候选”静默发生。
 
+### Local genetic architecture
+
+局部 Manhattan、区域 × 性状矩阵和 h² 辅助轨道的统计量及标注合同见
+[local-genetic-architecture.md](local-genetic-architecture.md)。类别连续色条、标签筛选、
+区域基因背景、跨方法支持以及全局/局部组图均需保留原始证据边界。
+
 ### PLACO+ 与 coloc/shared loci
 
 推荐采用三层证据编码：

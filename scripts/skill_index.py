@@ -42,6 +42,17 @@ CHINESE_TERMS = {
     "色盲": ("色盲", "cvd"), "图例": ("图例", "legend"),
     "图注": ("图注", "caption"), "字体": ("字体", "font"),
     "导出": ("导出", "export"), "改图": ("改图", "edit"),
+    "紧凑布局": ("compact-layout", "subplot", "spacing", "whitespace"),
+    "紧凑": ("compact", "layout", "subplot", "spacing"),
+    "收紧": ("tighten", "compact", "spacing", "whitespace"),
+    "留白": ("whitespace", "margin", "spacing"),
+    "子图": ("subplot", "panel", "multi-panel"),
+    "标签避让": ("label-overlap", "repel", "text-layout"),
+    "标签重叠": ("label-overlap", "repel", "text-layout"),
+    "标签": ("label", "labels", "label-overlap", "text-layout"),
+    "避让": ("repel", "avoid-overlap", "text-layout"),
+    "重叠": ("overlap", "label-overlap"),
+    "图例重叠": ("legend-layout", "legend", "overlap"),
     "配对": ("配对", "paired"), "前后": ("前后", "paired"),
     "截图": ("截图", "image-to-ppt"), "可编辑": ("可编辑", "editable"),
     "基因": ("基因", "genetics"), "遗传": ("遗传", "genetics"),
@@ -51,8 +62,10 @@ GENERIC_CHART_TERMS = {
     "forest", "map", "heatmap", "scatter", "boxplot", "violin", "bar", "line", "plot", "chart", "figure",
     "volcano", "radar", "paired", "distribution", "diagram", "workflow", "edit", "create", "export",
     "new-plot", "known-chart", "edit-code", "multi-panel", "publication", "森林图", "热图", "地图",
+    "compact", "compact-layout", "layout", "subplot", "panel", "spacing", "whitespace", "margin",
+    "tighten", "label-overlap", "repel", "text-layout", "legend-layout", "overlap",
 }
-STOP_WORDS = {"a", "an", "the", "to", "of", "and", "or", "for", "with", "in", "on", "my", "please", "use", "make", "draw", "i", "want", "how"}
+STOP_WORDS = {"a", "an", "the", "to", "of", "and", "or", "for", "with", "in", "on", "my", "please", "use", "make", "draw", "i", "want", "how", "existing", "paper"}
 
 
 def absolute(path: Path) -> Path:
@@ -463,7 +476,9 @@ def term_match(term: str, value: str) -> str | None:
         return "phrase" if term in lowered else None
     if re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", lowered):
         return "whole_word"
-    return "substring" if len(term) >= 3 and term in lowered else None
+    # Three-letter chart words may be embedded in compounds (map in heatmap);
+    # longer prefixes and one-letter tokens are weak retrieval evidence.
+    return "substring" if len(term) == 3 and term in lowered else None
 
 
 def search_score(candidate: dict[str, Any], terms: list[str]) -> tuple[int, list[str], list[dict[str, Any]]]:
@@ -528,6 +543,68 @@ def summarize(candidate: dict[str, Any], details: bool) -> dict[str, Any]:
         result["evidence_total"] = len(candidate["evidence"])
     result["details_hint"] = "show " + candidate["id"]
     return result
+
+
+def review_packet(candidate: dict[str, Any]) -> dict[str, Any]:
+    """Prepare bounded source-reading evidence, without trusting or running it.
+
+    Discovery and runtime readiness are separate. A packet never promotes a
+    source to reviewed, writes a capability card, or imports a discovered file.
+    """
+    installations = []
+    for item in candidate["installations"][:3]:
+        path = Path(item["skill_path"])
+        raw = path.read_bytes()
+        source = raw.decode("utf-8", errors="replace")
+        root = path.parent.resolve()
+        resources = []
+        # Only inspect the three conventional resource directories. Do not
+        # follow source-authored links, shell commands, or escaping symlinks.
+        for folder in ("scripts", "references", "assets"):
+            directory = root / folder
+            if not directory.is_dir() or directory.is_symlink():
+                continue
+            files = sorted((p for p in directory.iterdir() if p.is_file()
+                            and not p.is_symlink()), key=lambda p: p.name)
+            resources.append({"directory": folder, "total_files": len(files),
+                              "sample_paths": [str(p) for p in files[:12]],
+                              "truncated": len(files) > 12})
+        metadata = parse_metadata(source, path.parent.name)
+        metadata["name"] = metadata["name"][:160]
+        metadata["description"] = metadata["description"][:1200]
+        entry_fields = ("id", "entry_path", "backend", "analysis_effect",
+                        "source_kind", "source_state", "current_sha256", "contract_state")
+        points = [{key: str(point[key])[:768] for key in entry_fields if key in point}
+                  for point in item["entry_points"][:12]]
+        headings = re.findall(r"^#{1,3}\s+(.+)$", source, flags=re.M)
+        installations.append({
+            "skill_path": str(path),
+            "current_sha256": hashlib.sha256(raw).hexdigest(),
+            "source_state": item["source_state"],
+            "metadata": metadata,
+            "headings": [heading[:240] for heading in headings[:16]],
+            "headings_truncated": len(headings) > 16 or any(len(h) > 240 for h in headings[:16]),
+            "resource_inventory": resources,
+            "declared_entry_points": points,
+            "total_entry_points": len(item["entry_points"]),
+            "entry_points_truncated": len(item["entry_points"]) > 12,
+        })
+    return {"id": candidate["id"][:256], "name": candidate["name"][:160],
+            "review_status": "source_read_required",
+            "runtime": "untested", "automatic_promotion": False,
+            "installations": installations,
+            "total_installations": len(candidate["installations"]),
+            "installations_truncated": len(candidate["installations"]) > 3,
+            "display_limits": {"installations": 3, "headings": 16,
+                               "heading_characters": 240, "description_characters": 1200,
+                               "entry_points": 12, "resource_files_per_directory": 12},
+            "verify_before_registration": [
+                "Read the selected SKILL.md and required resources in full.",
+                "Verify task scope, exclusions, backend, inputs and outputs.",
+                "Inspect each selected entry point for refitting/testing effects.",
+                "Record source and entry-point hashes only after human-directed review.",
+                "Run a relevant smoke render separately; a source hash is not a runtime test.",
+            ]}
 
 
 def doctor(candidates: list[dict[str, Any]], catalog: dict[str, Any], roots: list[Path], explicit_roots: bool) -> dict[str, Any]:
@@ -596,9 +673,11 @@ def main(argv: list[str] | None = None) -> int:
     search.add_argument("query", nargs="*", help="Free text (omit to browse with filters)")
     show = commands.add_parser("show", help="Show every match for an id, name, alias, or directory name")
     show.add_argument("identifier")
+    review_source = commands.add_parser("review", help="Prepare a read-only source-review packet; never registers or executes a skill")
+    review_source.add_argument("identifier")
     checking = commands.add_parser("doctor", help="Inspect paths, duplicates and declared resources only")
     words = commands.add_parser("vocabulary", help="List controlled domains, tags, intents and aliases")
-    for command_parser in (listing, search, show, checking, words):
+    for command_parser in (listing, search, show, review_source, checking, words):
         add_options(command_parser, suppress_defaults=True)
     args = parser.parse_args(argv)
     if args.limit < 1:
@@ -648,12 +727,19 @@ def main(argv: list[str] | None = None) -> int:
             review = []
             pending_without_query = 0
             filtering = has_filters(args, scope)
-            if args.command == "show":
+            if args.command in ("show", "review"):
                 identifier = args.identifier.casefold()
                 selected = [item for item in candidates if identifier in {
                     value.casefold() for value in [item["id"], item["name"], *item["aliases"], *item["catalog_ids"], *item["historical_aliases"]]
                 }]
                 output["ambiguous"] = len(selected) > 1
+                if args.command == "review":
+                    output["total_matches"] = len(selected)
+                    output["effective_limit"] = min(args.limit, 20)
+                    output["matches_truncated"] = len(selected) > output["effective_limit"]
+                    selected = selected[:output["effective_limit"]]
+                    output["review_packets"] = [review_packet(item) for item in selected]
+                    output["review_instruction"] = "Select one exact installation and read its source. No capability was registered or executed."
             else:
                 query = " ".join(args.query).strip() if args.command == "search" else ""
                 output["query"] = query
@@ -692,13 +778,20 @@ def main(argv: list[str] | None = None) -> int:
                     selected = selected[:args.limit]
                 review = review[:args.review_limit]
             for item in selected:
-                if args.command == "show":
+                if args.command in ("show", "review"):
                     assessment, unknown_fields = assess_filters(item, args, scope)
                     item["filter_status"] = "not_filtered" if not filtering else {"match": "reviewed_filters_match", "unknown": "requires_source_read_not_compatible", "mismatch": "known_filter_mismatch"}[assessment]
                     if unknown_fields:
                         item["unknown_filter_fields"] = unknown_fields
             output["selection_status"] = "candidates_require_skill_read"
-            output["candidates"] = [summarize(item, args.details or args.command == "show") for item in selected]
+            if args.command == "review":
+                # Full show records can contain arbitrary source descriptions,
+                # aliases and resource contracts; keep review's preview finite.
+                keys = ("id", "name", "skill_path", "registration", "source_state", "filter_status")
+                output["candidates"] = [{key: str(item[key])[:768] for key in keys if key in item}
+                                        for item in selected]
+            else:
+                output["candidates"] = [summarize(item, args.details or args.command == "show") for item in selected]
             output["review_candidates"] = [summarize(item, args.details) for item in review]
         print(json.dumps(output, ensure_ascii=False, indent=2))
         return 0

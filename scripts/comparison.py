@@ -33,6 +33,10 @@ MAX_PNG = 128 * 1024 * 1024
 MAX_PIXELS = 64_000_000
 MAX_RAW_PNG = 256 * 1024 * 1024
 LANGUAGES = {"r": "R", "python": "python", "matlab": "matlab", "any": "any"}
+COMPARISON_MODES = {"alternative_forms", "style_only"}
+STATISTICS = {"p_value", "adjusted_p_value", "effect_estimate", "observations", "counts",
+              "matrix_values", "relationships", "other"}
+UNCERTAINTY = {"none", "supplied_interval", "supplied_distribution", "not_applicable"}
 
 
 class ComparisonError(ValueError):
@@ -150,9 +154,31 @@ def verify_seal(value, field, label):
     require(digest_bytes(canonical(unsigned)) == stored, f"{label} seal changed: {field}")
 
 
-def validate_variants(values):
+def validate_encoding(value, identifier, form):
+    """Check declared visual semantics, not the truth of a renderer's mapping."""
+    value = object_value(value, f"{identifier}.encoding", nonempty=True)
+    item = {key: text_value(value.get(key), f"{identifier}.encoding.{key}", limit=160)
+            for key in ("mark", "layout", "statistic", "uncertainty")}
+    require(item["statistic"] in STATISTICS, f"{identifier}.encoding.statistic is unsupported")
+    require(item["uncertainty"] in UNCERTAINTY, f"{identifier}.encoding.uncertainty is unsupported")
+    is_forest = "forest" in form.casefold() or "森林" in form
+    mark = item["mark"].casefold()
+    is_interval = "interval" in mark or "errorbar" in mark.replace("_", "").replace("-", "")
+    if item["statistic"] in {"p_value", "adjusted_p_value"}:
+        require(not is_forest and not is_interval and item["uncertainty"] == "none",
+                f"{identifier}: P-only displays must be named significance/dot/lollipop/matrix plots; "
+                "P values are not effect estimates or confidence intervals")
+    if is_forest and item["statistic"] == "effect_estimate":
+        require(item["uncertainty"] == "supplied_interval",
+                f"{identifier}: an effect forest requires supplied intervals; do not invent uncertainty")
+    return item
+
+
+def validate_variants(values, comparison_mode=None):
+    require(comparison_mode is None or isinstance(comparison_mode, str) and comparison_mode in COMPARISON_MODES,
+            "comparison_mode must be alternative_forms or style_only")
     require(isinstance(values, list) and 2 <= len(values) <= 12, "Brief requires 2–12 variants")
-    ids, pairs, result = set(), set(), []
+    ids, pairs, encodings, result = set(), set(), set(), []
     for index, value in enumerate(values):
         object_value(value, f"variants[{index}]")
         identifier = value.get("id")
@@ -173,6 +199,15 @@ def validate_variants(values):
                 item[key] = text_value(value[key], f"{identifier}.{key}")
         if "style_parameters" in value:
             item["style_parameters"] = object_value(value["style_parameters"], f"{identifier}.style_parameters")
+        if "encoding" in value:
+            item["encoding"] = validate_encoding(value["encoding"], identifier, item["form"])
+        if comparison_mode == "alternative_forms":
+            require("encoding" in item, f"{identifier}: alternative_forms requires an encoding declaration")
+            signature = tuple(item["encoding"][key].strip().casefold()
+                              for key in ("mark", "layout", "statistic", "uncertainty"))
+            require(signature not in encodings,
+                    f"{identifier}: repeated encoding; palette/font/title changes belong in style_only mode")
+            encodings.add(signature)
         result.append(item)
     return result
 
@@ -187,7 +222,8 @@ def plan_command(brief_path, outdir):
     brief = object_value(read_json(brief_path), "Brief")
     require(brief.get("schema_version") == SCHEMA, "Unsupported brief schema_version")
     title = text_value(brief.get("title"), "title")
-    variants = validate_variants(brief.get("variants"))
+    comparison_mode = brief.get("comparison_mode")
+    variants = validate_variants(brief.get("variants"), comparison_mode)
     data_contract = object_value(brief.get("data_contract"), "data_contract", nonempty=True)
     chosen_language, size = language(brief.get("language")), canvas(brief.get("canvas_mm"))
     source = source_file(brief.get("input_file"), brief_path.parent)
@@ -199,6 +235,8 @@ def plan_command(brief_path, outdir):
               "variants": variants, "input_file": "inputs/data" + suffix,
               "data_sha256": digest_file(source), "analysis_file": "inputs/analysis.json" if baseline else None,
               "analysis_sha256": digest_bytes(canonical(analysis)) if baseline else None}
+    if comparison_mode is not None:
+        result["comparison_mode"] = comparison_mode
     result["science_sha256"] = science_hash(result)
     result = sealed(result, "plan_sha256")
     outdir = outdir.absolute()
@@ -225,7 +263,7 @@ def read_plan(path):
     value = read_json(path)
     verify_seal(value, "plan_sha256", "Plan")
     require(value.get("schema_version") == SCHEMA and value.get("kind") == "figure_comparison_plan", "Unsupported plan")
-    validate_variants(value.get("variants"))
+    validate_variants(value.get("variants"), value.get("comparison_mode"))
     language(value.get("language"))
     canvas(value.get("canvas_mm"))
     object_value(value.get("data_contract"), "data_contract", nonempty=True)
@@ -485,6 +523,10 @@ def gallery_html(plan, variants, issues):
         parts = [f'<article id="{item["id"]}"><h2>{escape(item["title"])}</h2>', f'<p class="status">{escape(status)}</p>',
                  f'<p><b>Form:</b> {escape(item["form"])} · <b>Style:</b> {escape(item["style_family"])}</p>',
                  f'<p>{escape(item["rationale"])}</p>', f'<p><b>Renderer:</b> {escape(item["primary_skill"] or "existing project code")}<br><b>Helpers:</b> {escape(", ".join(item["helpers"]) or "none")}</p>']
+        if "encoding" in item:
+            encoding = item["encoding"]
+            parts.append('<p><b>Encoding:</b> ' + escape(" · ".join(encoding[key] for key in
+                         ("mark", "layout", "statistic", "uncertainty"))) + '</p>')
         if "preview" in item:
             preview = item["preview"]
             parts.append(f'<a href="{escape(preview["path"])}" target="_blank" rel="noopener"><img src="{escape(preview["path"])}" alt="{escape(item["title"])}" loading="lazy" width="{preview["png"]["width"]}" height="{preview["png"]["height"]}"></a>')

@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic CLI contract replay; not blind LLM or aesthetic evaluation",
+  "synthetic_records": 2,
+  "scripts": {
+    "current": {
+      "sha256": "8ef40940ee73e699ef0688f047e690bdff39961c898a474b777161bd4fe4493b"
+    },
+    "baseline": {
+      "sha256": "e2f8d7bf2d3abf09b517cf2b447eb27f31e1ee6025305bdb582b6db452aa7192"
+    }
+  },
+  "cases": [
+    {
+      "case": "distinct_forms_not_only_palettes",
+      "typical_request": "同一数据给不同形式，不只是换颜色",
+      "expected_current_accept": false,
+      "current": {
+        "accepted": false,
+        "exit_code": 2,
+        "reason": "B: repeated encoding; palette/font/title changes belong in style_only mode"
+      },
+      "baseline": {
+        "accepted": true,
+        "exit_code": 0
+      },
+      "current_matches_expected": true
+    },
+    {
+      "case": "p_only_not_effect_forest",
+      "typical_request": "只有组织和 P 值，给简单图，不伪造森林图",
+      "expected_current_accept": false,
+      "current": {
+        "accepted": false,
+        "exit_code": 2,
+        "reason": "A: P-only displays must be named significance/dot/lollipop/matrix plots; P values are not effect estimates or confidence intervals"
+      },
+      "baseline": {
+        "accepted": true,
+        "exit_code": 0
+      },
+      "current_matches_expected": true
+    },
+    {
+      "case": "honest_three_encodings",
+      "typical_request": "同一记录给真实森林图、P 值棒棒糖和点阵",
+      "expected_current_accept": true,
+      "current": {
+        "accepted": true,
+        "exit_code": 0
+      },
+      "baseline": {
+        "accepted": true,
+        "exit_code": 0
+      },
+      "current_matches_expected": true
+    }
+  ],
+  "pass": true
+}

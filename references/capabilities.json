@@ -26,6 +26,11 @@
         "known-chart",
         "choose-chart",
         "multi-panel",
+        "compact-layout",
+        "subplot",
+        "whitespace",
+        "label-overlap",
+        "legend-layout",
         "散点",
         "箱线",
         "小提琴",
@@ -49,7 +54,7 @@
         "世界地图",
         "研究区定位图"
       ],
-      "when": "常规表格数据绘图、保留既有代码做局部修改；支持单图/自包含组图，以及按真实经纬度绘制中国站点、预测与研究区定位地图。",
+      "when": "常规表格数据绘图、保留既有代码做局部修改；支持单图/自包含组图、紧凑子图排版、留白控制、标签避让与图例布局，以及按真实经纬度绘制中国站点、预测与研究区定位地图。",
       "avoid": "已有明确领域单元或作者指定其他技能时，不覆盖它们。",
       "resource_checks": [
         {
@@ -189,11 +194,16 @@
         "edit-code",
         "ggplot2",
         "known-chart",
+        "compact-layout",
+        "subplot",
+        "whitespace",
+        "label-overlap",
+        "legend-layout",
         "中文字体",
         "CJK",
         "vector-export"
       ],
-      "when": "R/ggplot2 的新图、已有 R 图小改、中文字体与导出修复。",
+      "when": "R/ggplot2 的新图、已有 R 图小改、紧凑子图布局、留白压缩、标签避让、图例整理、中文字体与导出修复。",
       "avoid": "不因调用本技能把 Python/MATLAB 图重写为 R。",
       "resource_checks": [
         {
@@ -1325,9 +1335,9 @@
           "required": true
         }
       ],
-      "notes": "只向主绘图技能交付明确 HEX/连续色阶及映射，不接管数据或统计。",
+      "notes": "只向主绘图技能交付明确 HEX/连续色阶及映射，不接管数据或统计。 已复读更新版：随机抽卡/图片提色只在用户请求时启动；已确认分类色优先继承，不能为调色重置整图。",
       "source_hashes": {
-        ".codex/skills/daxuan-journal-palette/SKILL.md": "f08ad0dcf573e91adf74288651a24109a6e911c5d1b559e261c8d4d8924fc237"
+        ".codex/skills/daxuan-journal-palette/SKILL.md": "7a55ec4d1d3767b196c50f88971d9f12026cbb2a453edc949b59791c127395a8"
       },
       "backends": [
         "language-independent"
@@ -1414,6 +1424,11 @@
       "task_tags": [
         "final-qa",
         "multi-panel",
+        "subplot-qa",
+        "compact-layout",
+        "whitespace",
+        "text-overlap",
+        "legend-layout",
         "font",
         "clipping",
         "vector-export",
@@ -1422,7 +1437,7 @@
         "导出",
         "可编辑性"
       ],
-      "when": "已有图件需检查最终物理尺寸、标签遮挡、字体、矢量编辑性、拼图或来源可迁移性。",
+      "when": "已有图件或紧凑子图需按最终物理尺寸检查留白、标签遮挡、图例完整性、字体、矢量编辑性、拼图或来源可迁移性。",
       "avoid": "主技能已经覆盖的检查不机械重复；Matplotlib 专用做法不强制重写 R 源码。",
       "resource_checks": [
         {
@@ -2310,7 +2325,174 @@
       "intents": [
         "reference"
       ]
+    },
+    {
+      "id": "scipilot-figure-skill",
+      "name": "scipilot-figure-skill",
+      "aliases": [
+        "scipilot",
+        "科研数据可视化顾问"
+      ],
+      "relative_paths": [
+        ".codex/skills/scipilot-figure-skill/SKILL.md"
+      ],
+      "role": "primary",
+      "family": "scipilot-figure",
+      "languages": [
+        "Python"
+      ],
+      "backends": [
+        "Python"
+      ],
+      "domains": [
+        "general"
+      ],
+      "intents": [
+        "create",
+        "edit",
+        "choose",
+        "qa"
+      ],
+      "task_tags": [
+        "new-plot",
+        "edit-code",
+        "choose-chart",
+        "multi-panel",
+        "compact-layout",
+        "legend-layout",
+        "whitespace",
+        "heatmap",
+        "bubble",
+        "matplotlib",
+        "seaborn",
+        "plotly",
+        "final-qa",
+        "vector-export",
+        "图例",
+        "子图",
+        "留白",
+        "组织气泡图"
+      ],
+      "when": "Python 数据图的图型判断、已有多面板修图、PNG 读图与程序 QA；可单独借用已核验的导出/检查函数。",
+      "avoid": "不负责流程/机制示意；不因 QA 将 R 原图改成 Python；不把描述统计计数当独立实验样本或重新检验已验收结果。",
+      "outputs": [
+        "PDF",
+        "SVG",
+        "PNG",
+        "EPS",
+        "data-profile",
+        "audit-report"
+      ],
+      "notes": "已读当前 SKILL 与所用入口；profile_data 是描述性剖析，其自动选图建议需按实验单位判断。check_figure 对 Type0 字体可能给出误报，须读取实际嵌入字体。检索核验不等于运行通过。",
+      "source_hashes": {
+        ".codex/skills/scipilot-figure-skill/SKILL.md": "79e7438109306d40638728ba8adaadf7312d486215189b320e157ab2e382adcc"
+      },
+      "resource_checks": [
+        {
+          "path": "references/visual_review.md",
+          "required": true
+        },
+        {
+          "path": "references/viz_pitfalls.md",
+          "required": true
+        },
+        {
+          "path": "references/chart_selection.md",
+          "required": true
+        },
+        {
+          "path": "scripts/visual_qa.py",
+          "required": true
+        },
+        {
+          "path": "scripts/check_figure.py",
+          "required": true
+        }
+      ],
+      "entry_points": [
+        {
+          "id": "profile_data",
+          "entry_path": "scripts/profile_data.py",
+          "backend": "Python",
+          "input_kind": "accepted_results",
+          "required_inputs": [
+            "CSV/Excel/DataFrame",
+            "explicit unit and grouping metadata"
+          ],
+          "analysis_effect": "none",
+          "outputs": [
+            "descriptive profile"
+          ],
+          "source_sha256": "d8a2a72c2607c390f2d3ed1508209d515ad4fbf833fa1602ab9da519b3596ec4",
+          "constraints": [
+            "Selective function use; preserve the accepted source language and numerical results.",
+            "File presence/hash is not runtime validation."
+          ],
+          "source_kind": "generic_template"
+        },
+        {
+          "id": "setup_style",
+          "entry_path": "scripts/setup_style.py",
+          "backend": "Python",
+          "input_kind": "plot_style",
+          "required_inputs": [
+            "Matplotlib runtime",
+            "existing project style overrides"
+          ],
+          "analysis_effect": "none",
+          "outputs": [
+            "Matplotlib rcParams"
+          ],
+          "source_sha256": "d58ef81684577bb605a92733dd2ca48ade03b4f819b3d255fd62f319be7fea82",
+          "constraints": [
+            "Selective function use; preserve the accepted source language and numerical results.",
+            "File presence/hash is not runtime validation."
+          ],
+          "source_kind": "generic_template"
+        },
+        {
+          "id": "visual_qa",
+          "entry_path": "scripts/visual_qa.py",
+          "backend": "Python",
+          "input_kind": "figure_object_or_file",
+          "required_inputs": [
+            "Matplotlib figure or rendered PDF/PNG",
+            "preview output path"
+          ],
+          "analysis_effect": "none",
+          "outputs": [
+            "PNG preview",
+            "layout warnings"
+          ],
+          "source_sha256": "67675709e523c76e2748d50749de7bc6332f07df865379b26d024321fb40120f",
+          "constraints": [
+            "Selective function use; preserve the accepted source language and numerical results.",
+            "File presence/hash is not runtime validation."
+          ],
+          "source_kind": "generic_template"
+        },
+        {
+          "id": "check_figure",
+          "entry_path": "scripts/check_figure.py",
+          "backend": "Python",
+          "input_kind": "figure_file",
+          "required_inputs": [
+            "existing PDF/SVG/PNG",
+            "target physical dimensions and DPI"
+          ],
+          "analysis_effect": "none",
+          "outputs": [
+            "read-only audit"
+          ],
+          "source_sha256": "861191858ff47c5af5247f08d0759b14956a2a7e7d8eafcc6b414d37b9d70f06",
+          "constraints": [
+            "Selective function use; preserve the accepted source language and numerical results.",
+            "File presence/hash is not runtime validation."
+          ],
+          "source_kind": "generic_template"
+        }
+      ]
     }
   ],
-  "reviewed_on": "2026-11-01"
+  "reviewed_on": "2026-11-17"
 }

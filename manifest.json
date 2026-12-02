@@ -1,10 +1,10 @@
 {
   "name": "daxuan-figure-router",
-  "version": "0.3.1",
+  "version": "0.4.0-dev",
   "owner": "Daxuan",
   "author": "Daxuan",
   "github_owner": "DaXuanGarden",
-  "updated_at": "2026-11-10",
+  "updated_at": "2026-12-02",
   "status": "active",
   "maturity_tier": "library",
   "lifecycle_stage": "library",
@@ -17,7 +17,13 @@
     "x": "https://x.com/vista8",
     "github": "https://github.com/joeseesun/"
   },
-  "target_platforms": ["openai", "claude", "generic", "agent-skills-compatible", "vscode"],
+  "target_platforms": [
+    "openai",
+    "claude",
+    "generic",
+    "agent-skills-compatible",
+    "vscode"
+  ],
   "release_gates": [
     "prior_art_research",
     "generalization_gate",
@@ -28,7 +34,8 @@
     "portable_unit_tests",
     "output_evidence_boundary",
     "human_selection_before_production",
-    "bounded_evolution_memory_check"
+    "bounded_evolution_memory_check",
+    "version_bound_review_cycle"
   ],
   "trust_boundary": {
     "remote_code_execution": "forbidden",

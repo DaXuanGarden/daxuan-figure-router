@@ -1,0 +1,64 @@
+{
+  "review_type": "independent source-table and actual raster review",
+  "status": "pass_with_minor_polish",
+  "image_review": {
+    "A": "17 rows visible, no clipping/overlap, two explicit linear axes 0-8 and 0-60. Need typeset literal 10^-9 and call coefficient conditional in caption; no implicit OR/fold.",
+    "B": "Clear single evidence axis 0-8, all17 visible, P-only column correct. Best reading fit for this author request; it is a P-value lollipop, not effect forest.",
+    "C": "17 dots in 8-by-10 grid; colorbar and labels visible without overlap. Blank cells fully tested but FDR-negative as caption states. Six outcome columns omitted explicitly; acceptable significant-only summary."
+  },
+  "source_checks": {
+    "A_minimal_forest": {
+      "n_records": 17,
+      "record_set_matches": true,
+      "source_values_match_rtol_1e_12": true,
+      "max_relative_errors": {
+        "Coefficient": 1.3363428769241339e-16,
+        "Coefficient_std_error": 1.6874695973739933e-16,
+        "Coefficient_P_value": 0.0,
+        "FDR_BH_database": 0.0
+      }
+    },
+    "B_P_value_lollipop": {
+      "n_records": 17,
+      "record_set_matches": true,
+      "source_values_match_rtol_1e_12": true,
+      "max_relative_errors": {
+        "Coefficient": 1.3363428769241339e-16,
+        "Coefficient_std_error": 1.6874695973739933e-16,
+        "Coefficient_P_value": 0.0,
+        "FDR_BH_database": 0.0
+      }
+    },
+    "C_tissue_outcome_matrix": {
+      "n_records": 17,
+      "record_set_matches": true,
+      "source_values_match_rtol_1e_12": true,
+      "max_relative_errors": {
+        "Coefficient": 1.3363428769241339e-16,
+        "Coefficient_std_error": 1.6874695973739933e-16,
+        "Coefficient_P_value": 0.0,
+        "FDR_BH_database": 0.0
+      }
+    }
+  },
+  "matrix_blank_cell_checks": {
+    "grid_cells": 80,
+    "supported": 17,
+    "tested_non_significant_blank_cells": 63,
+    "missing": 0
+  },
+  "scientific_contract": {
+    "FDR_family": "17 original traits x 53 GTEx annotations = 901",
+    "analysis_effect": "none",
+    "same17_records": true,
+    "P_single_sided_native": true,
+    "CI_two_sided_pointwise_Wald": true,
+    "causal_claims": "none"
+  },
+  "style_contrast": "A point/CI; B lollipop significance; C matrix membership. These differ in structure and scientific reading, not just palette.",
+  "author_choice": "pending; reviewer suggests B for easier readability, A for uncertainty, C for recurrence pattern",
+  "minor_polish": [
+    "Typeset A units as actual superscript (root already working on this).",
+    "Keep semantics caption accessible: B/C significance is not magnitude, A unstandardized across traits."
+  ]
+}

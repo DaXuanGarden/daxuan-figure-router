@@ -1,0 +1,47 @@
+{
+  "schema_version": "evidence-brief.v1",
+  "project": "synthetic gene evidence plate",
+  "hero_question": "Which genes receive support across trait pairs?",
+  "unit": "gene×trait-pair",
+  "denominator": {"value": 20, "label": "20 candidate genes"},
+  "data_status": "accepted-results",
+  "methods": ["MAGMA", "TWAS", "SMR"],
+  "methods_overlap": true,
+  "primary_encoding": {
+    "support_grade": "central point lightness, 0-3 methods",
+    "method_identity": "fixed outer arcs",
+    "trait_category": "bottom category strip"
+  },
+  "panels": [
+    {
+      "id": "hero",
+      "role": "hero",
+      "unit": "gene×trait-pair",
+      "question": "Which genes receive support in each trait pair?",
+      "statistic": "support_count",
+      "denominator": {"value": 20, "label": "genes per trait pair"},
+      "encoding": {
+        "support_grade": "point lightness",
+        "method_identity": "outer arcs",
+        "trait_category": "bottom strip"
+      }
+    },
+    {
+      "id": "trait_summary",
+      "role": "summary",
+      "unit": "trait-pair",
+      "unit_change_declared": true,
+      "question": "Which trait pairs have more three-method consensus?",
+      "statistic": "all_methods_gene_count",
+      "denominator": {"value": 20, "label": "genes per trait pair"},
+      "encoding": {
+        "support_grade": "aligned count track",
+        "method_identity": "not encoded",
+        "trait_category": "shared category strip"
+      }
+    }
+  ],
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13443626/",
+  "claim_scope": "style-only",
+  "analysis_effect": "none"
+}
